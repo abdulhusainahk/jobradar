@@ -420,6 +420,72 @@
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5442048008"
       }
     },
+    "Atlassian::27536": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 20,
+        "company": "Atlassian",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 12,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "27536",
+        "location": "San Francisco - United States -   San Francisco, California 94104 United States; Remote - Remote",
+        "posted_ts": 1796329680.0,
+        "seniority": "",
+        "tier": "Product · Blr/EU (iCIMS JSON)",
+        "title": "Infrastructure Engineer, DX",
+        "url": "https://careers-americas.icims.com/jobs/27536/infrastructure-engineer%2c-dx/job"
+      }
+    },
+    "Atlassian::29221": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 10,
+        "company": "Atlassian",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 8,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "29221",
+        "location": "San Francisco - United States -   San Francisco, California 94104 United States; Remote - Remote",
+        "posted_ts": 1796416560.0,
+        "seniority": "Senior",
+        "tier": "Product · Blr/EU (iCIMS JSON)",
+        "title": "Senior Solution Consultant, Cloud Platform Development and Integration",
+        "url": "https://careers-americas.icims.com/jobs/29221/senior-solution-consultant%2c-cloud-platform-development-and-integration/job"
+      }
+    },
     "Atlassian::30177": {
       "channels": [
         "telegram",
@@ -1210,6 +1276,77 @@
         "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6277263004"
       }
     },
+    "HelloFresh::8366501": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "uncertain",
+        "ai_note": "This is a platform and infrastructure-heavy data platform role focusing on Kafka, AWS, Kubernetes, and Terraform, which aligns well with the candidate's core infrastructure skills.",
+        "ai_relevance": "relevant",
+        "ai_score": 85,
+        "company": "HelloFresh",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "Infrastructure As Code",
+            "Kubernetes",
+            "Provisioning",
+            "Terraform",
+            "AWS"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "8366501",
+        "location": "Warszawa, Masovian Voivodeship, Poland",
+        "posted_ts": 1796118547.0,
+        "seniority": "Senior",
+        "tier": "Berlin · Food-tech",
+        "title": "Senior Data Platform Engineer, Intelligent Platforms",
+        "url": "https://careers.hellofresh.com/global/en/job/8366501?gh_jid=8366501"
+      }
+    },
+    "J.P. Morgan::210799136": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "company": "J.P. Morgan",
+        "exp_note": "",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "AWS"
+          ],
+          "monitoring_only": false,
+          "score": 33,
+          "tier": "🟡 Moderate fit"
+        },
+        "id": "210799136",
+        "location": "Bengaluru, Karnataka, India",
+        "posted_ts": 1796601600.0,
+        "seniority": "",
+        "tier": "Finance GCC · Mumbai HQ",
+        "title": "Infrastructure Engineer III – (Ribbon SBC ,VoIP, Cloud Automation & DevOps)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799136"
+      }
+    },
     "J.P. Morgan::210800440": {
       "channels": [
         "telegram",
@@ -1384,6 +1521,39 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809554"
       }
     },
+    "J.P. Morgan::210810302": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "company": "J.P. Morgan",
+        "exp_note": "",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Container",
+            "Kubernetes",
+            "Terraform",
+            "AWS"
+          ],
+          "monitoring_only": false,
+          "score": 63,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "210810302",
+        "location": "Bengaluru, Karnataka, India",
+        "posted_ts": 1796601600.0,
+        "seniority": "",
+        "tier": "Finance GCC · Mumbai HQ",
+        "title": "Site Reliability Engineer II",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810302"
+      }
+    },
     "J.P. Morgan::210810729": {
       "channels": [
         "telegram",
@@ -1451,6 +1621,40 @@
         "tier": "Finance GCC · Mumbai HQ",
         "title": "Lead Software Engineer - Java Springboot with Cloud Platform",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811930"
+      }
+    },
+    "J.P. Morgan::210814290": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "company": "J.P. Morgan",
+        "exp_note": "",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "CI/CD",
+            "AWS",
+            "Azure",
+            "GCP"
+          ],
+          "monitoring_only": false,
+          "score": 60,
+          "tier": "🟡 Moderate fit"
+        },
+        "id": "210814290",
+        "location": "Hyderabad, Telangana, India",
+        "posted_ts": 1796601600.0,
+        "seniority": "",
+        "tier": "Finance GCC · Mumbai HQ",
+        "title": "Infrastructure Engineer III - Professional Services",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814290"
       }
     },
     "Mastercard::R-294727": {
@@ -1938,6 +2142,94 @@
         "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007130"
       }
     },
+    "PhonePe::1000000000008041": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role is a solid SRE position focusing on cloud infrastructure, automation, and reliability at PhonePe. The candidate has 6 years of experience, fitting well within the 4 to 8 years requirement, and is located in Bangalore, matching the job location.",
+        "ai_relevance": "relevant",
+        "ai_score": 85,
+        "company": "PhonePe",
+        "country_code": "in",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Ansible",
+            "Automation",
+            "Configuration Management",
+            "Container",
+            "Docker",
+            "IaC",
+            "Infrastructure As Code",
+            "Terraform",
+            "Azure"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "1000000000008041",
+        "location": "Bengaluru, Karnataka, India",
+        "posted_ts": 1796625342.195,
+        "seniority": "",
+        "tier": "Fintech · Blr",
+        "title": "Site Reliability Engineer (4 to 8 Years) - Azure",
+        "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008041"
+      }
+    },
+    "PhonePe::1000000000008047": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role is a solid SRE and cloud infrastructure position focusing heavily on Azure, Terraform, Linux, networking, and automation, matching the candidate's core expertise.",
+        "ai_relevance": "relevant",
+        "ai_score": 90,
+        "company": "PhonePe",
+        "country_code": "in",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Ansible",
+            "Automation",
+            "Configuration Management",
+            "Container",
+            "Docker",
+            "IaC",
+            "Infrastructure As Code",
+            "Terraform",
+            "Azure"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "1000000000008047",
+        "location": "Bengaluru, Karnataka, India",
+        "posted_ts": 1796625348.46,
+        "seniority": "",
+        "tier": "Fintech · Blr",
+        "title": "Site Reliability Engineer (4 to 8 Years) - Azure",
+        "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008047"
+      }
+    },
     "Salesforce::JR346752": {
       "channels": [
         "telegram",
@@ -2324,23 +2616,37 @@
       "signature": "2c0864c9831a803a8a6e4e07c6a43cb508bc97ba14dbfc88282733794025db02"
     },
     "Adyen::7684222": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Senior Platform/CI/CD Engineer focusing heavily on mobile app tooling (Android/iOS builds, Gradle, Xcode), and is located in Chicago, US, which violates the candidate's regional preferences.",
+        "ai_relevance": "relevant",
+        "ai_score": 45
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "0db57bdebf3991ca95a33cbc3d542c6025be77ce273eee44e34e87b87cf2b4f3",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342904+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692342+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 5+ yrs",
+      "reason": "The role is a Senior Platform/CI/CD Engineer focusing heavily on mobile app tooling (Android/iOS builds, Gradle, Xcode), and is located in Chicago, US, which violates the candidate's regional preferences.",
       "signature": "01a0f53f0fd251335f5999d2600096c539364877d4d57d3ce9fe8629f9de6fd7"
     },
     "Adyen::7939712": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a Go-To-Market (GTM) Forward Deployed Engineer role focused on internal tools, sales/marketing systems integration, and SaaS administration in New York, which does not match infrastructure automation, SRE, or platform engineering.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "4353b1cedd36309dd703fb77ae7a9d18a1fabdde5f18b1674efa7755f29eb2f5",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342887+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692323+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a Go-To-Market (GTM) Forward Deployed Engineer role focused on internal tools, sales/marketing systems integration, and SaaS administration in New York, which does not match infrastructure automation, SRE, or platform engineering.",
       "signature": "0fc23806cd89a70c3f64638bfccbc1f8d6d1a1319ac9ba1cba7abe15e2e29dfd"
     },
     "Adyen::8227085": {
@@ -2361,13 +2667,20 @@
       "signature": "8765364bc723b3f04758446ca15e5ce415f321d728b62c81032f8476443967e3"
     },
     "Adyen::8255695": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a strong match for container infrastructure and platform engineering, but the location is in San Francisco, USA, while the candidate's enabled regions are India, UAE, and Europe, resulting in an out-of-band location mismatch.",
+        "ai_relevance": "relevant",
+        "ai_score": 45
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "b79bc6f33626c4f807afe44094681f15881dbdf0e25a99ea54bf34445bc4e0a8",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342921+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692362+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a strong match for container infrastructure and platform engineering, but the location is in San Francisco, USA, while the candidate's enabled regions are India, UAE, and Europe, resulting in an out-of-band location mismatch.",
       "signature": "0e72ff1197db43e00f09769207f31156843efa72163171930daf1e650631064d"
     },
     "Adyen::8379238": {
@@ -2507,53 +2820,88 @@
       "signature": "4c0b11af83b2e7e5051f0316b15949e01e2081f4e4e504cef4966e6e56a29af0"
     },
     "Amazon::10578161": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a Product Manager role (Sr Product Manager, Technical), not an infrastructure or engineering role. Additionally, the location is Singapore (SGP), which falls outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 0
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "e344cd14c8882004f272be53debecdb5e8763b5c4c780eedad29b7329b246c32",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342153+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691565+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a Product Manager role (Sr Product Manager, Technical), not an infrastructure or engineering role. Additionally, the location is Singapore (SGP), which falls outside the candidate's enabled regions.",
       "signature": "68457c2a34bcd48b8a3a6246c83b0136080580e6e5ab1ed5e6a795c5a5325777"
     },
     "Amazon::10578997": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Forward Deployed Software Engineering / AI application delivery role focusing on software programming, customer-facing delivery, and AI application development rather than infrastructure automation or platform engineering. Furthermore, the location is Singapore (SGP), which falls outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "e3e7e6964d3306ce7d501a72f87c41ad252da8a21f582853de9a27bcaf5d4f39",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342170+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691586+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a Forward Deployed Software Engineering / AI application delivery role focusing on software programming, customer-facing delivery, and AI application development rather than infrastructure automation or platform engineering. Furthermore, the location is Singapore (SGP), which falls outside the candidate's enabled regions.",
       "signature": "f707b0cc6cacec93e7409372f8089cc91e1b6b49483716181f71fd74cbc53ecf"
     },
     "Amazon::10578998": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a Forward Deployed Software Engineer role focused on building full-stack AI applications, RAG pipelines, and customer-facing software rather than infrastructure automation, Kubernetes, or SRE platform engineering. Additionally, the location is in Brazil, which is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "ebf600ad1b54daa2d2b2198ccc16a159656456da7377dac603a123380b9d6b24",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342118+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691526+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a Forward Deployed Software Engineer role focused on building full-stack AI applications, RAG pipelines, and customer-facing software rather than infrastructure automation, Kubernetes, or SRE platform engineering. Additionally, the location is in Brazil, which is outside the candidate's enabled regions.",
       "signature": "79ab24690ac943b20921e1a5719ea1916bb301174db36b02a8fdbe692cacd5fd"
     },
     "Amazon::10579001": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a forward-deployed software/AI systems development engineering position requiring 30-50% travel and full-stack/software development languages like React, TypeScript, and Python, rather than core infrastructure automation, Kubernetes, or SRE work. Additionally, the location is Sao Paulo, Brazil, which does not match the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "7fa8e08ef5a839ef7b0f100ae50bf61d67ddf36e40c15c1fc193eb8051475d51",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342135+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691545+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a forward-deployed software/AI systems development engineering position requiring 30-50% travel and full-stack/software development languages like React, TypeScript, and Python, rather than core infrastructure automation, Kubernetes, or SRE work. Additionally, the location is Sao Paulo, Brazil, which does not match the candidate's enabled regions.",
       "signature": "b39183ef60d4195751cf17e2a477d9f9b2e00ceb1547a2e3481f639565fce73b"
     },
     "Amazon::10582029": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role is a Forward Deployed Software Engineer role focused on building AI applications, writing production-grade software, and customer-facing delivery rather than infrastructure automation, SRE, or platform engineering.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "880ff92b716886fea15f1f741db22ee7a332765a35f066a499140382bad0b742",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341933+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691328+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a Forward Deployed Software Engineer role focused on building AI applications, writing production-grade software, and customer-facing delivery rather than infrastructure automation, SRE, or platform engineering.",
       "signature": "6237026ae5b540ebbc3e62a227b66287c3de606ee6121aca9e2ac9949b916e4f"
     },
     "Amazon::10582716": {
@@ -2591,23 +2939,37 @@
       "signature": "5e690116f3adfb74ca8010e2d547ec3c24b2a52c2711cba104d331cc13822c9c"
     },
     "Amazon::10584792": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Forward Deployed Software/AI Engineer role focusing on customer-facing software delivery, AI application architecture, and business outcomes rather than infrastructure automation, SRE, or Kubernetes platform engineering. Additionally, the location is Singapore, which is outside the enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 30
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "a5052a8b7d761ecd6c2ed799fe73dc60347ce7190234cb01489d5650f38922db",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342081+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691486+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a Forward Deployed Software/AI Engineer role focusing on customer-facing software delivery, AI application architecture, and business outcomes rather than infrastructure automation, SRE, or Kubernetes platform engineering. Additionally, the location is Singapore, which is outside the enabled regions.",
       "signature": "a4a0fba1e876f793705705e68ce2ba553689d8ce6c2f2ab70bbcf7274e1d92b2"
     },
     "Amazon::10584793": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Forward Deployed Software Engineer position focusing on building full-stack AI/ML application software, RAG pipelines, and client-facing feature development rather than core infrastructure automation, Kubernetes, or SRE platform work. Additionally, the location is Singapore (SGP), which falls outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "d3403a41164051453806c3c3441c3fe060d0c3a42b7a9d7dd153256ff891994f",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342062+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691466+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 3+ yrs",
+      "reason": "The role is a Forward Deployed Software Engineer position focusing on building full-stack AI/ML application software, RAG pipelines, and client-facing feature development rather than core infrastructure automation, Kubernetes, or SRE platform work. Additionally, the location is Singapore (SGP), which falls outside the candidate's enabled regions.",
       "signature": "0fd63dd38332b8c0b0f4712518a2e7f0dbb09067159ecc1e974253dcc136b4a4"
     },
     "Amazon::10585257": {
@@ -2679,23 +3041,37 @@
       "signature": "8dad686f4017bd629e646349e3ba28daf011b2a7e8acca1d3558f03a45a8a40a"
     },
     "Amazon::10585971": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a forward-deployed software development and AI application architecture position rather than an infrastructure automation, SRE, or Kubernetes platform role. Furthermore, the location (Melbourne, Australia) is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "016c6f6568435c84dcfb99c2730e3cb226b2ae367a5f9d41fc9177500ffc5de1",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341952+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691349+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a forward-deployed software development and AI application architecture position rather than an infrastructure automation, SRE, or Kubernetes platform role. Furthermore, the location (Melbourne, Australia) is outside the candidate's enabled regions.",
       "signature": "cf4c16ef8dcf8ad90046af6597ce61613d0fe60d2287735ff63d9a5783c6fb61"
     },
     "Amazon::10585972": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a software development and AI application-focused Forward Deployed Engineer role rather than infrastructure automation, SRE, or platform engineering. Additionally, the location is Seoul, South Korea, which falls outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "c39edbe866d0bca2a02a139ac1d963128f708d67940e910eed5091ab99996e3d",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342043+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691447+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 3+ yrs",
+      "reason": "This is a software development and AI application-focused Forward Deployed Engineer role rather than infrastructure automation, SRE, or platform engineering. Additionally, the location is Seoul, South Korea, which falls outside the candidate's enabled regions.",
       "signature": "9e6dfdca203cc68b016f1eb58ef8533ffc13da482a7d9e4dadfbcc35fb0fb3df"
     },
     "Amazon::10586711": {
@@ -2743,23 +3119,37 @@
       "signature": "0d898f7d35315d62c04cb3d67426f6849c5b21882cb2a970ae21ef1be0cb85ee"
     },
     "Amazon::10589838": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Forward Deployed Engineer focusing heavily on software development, AI-powered production systems, and customer-facing application delivery rather than core infrastructure, Kubernetes, or platform engineering. Furthermore, the location is in Seoul, South Korea, which is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "88daf1f1bc7c85f0513f7ec894968efc47506be13f3db1ab3993ecf7923d312c",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342026+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691428+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a Forward Deployed Engineer focusing heavily on software development, AI-powered production systems, and customer-facing application delivery rather than core infrastructure, Kubernetes, or platform engineering. Furthermore, the location is in Seoul, South Korea, which is outside the candidate's enabled regions.",
       "signature": "075277462ec3f71de6c05d5fdd42a1258024d716a152e8db3683e4e56c557e51"
     },
     "Amazon::10589840": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a forward deployed software engineering role focused on building AI applications, retrieval pipelines, and full-stack/agentic workflows rather than infrastructure, SRE, or platform engineering. Furthermore, the location (Melbourne, Australia) is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "db6e0d944d2b50cfb84c2aa53d45df602a1c9dd06a8f1171a835b538f4f4353f",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341970+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691368+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 3+ yrs",
+      "reason": "This is a forward deployed software engineering role focused on building AI applications, retrieval pipelines, and full-stack/agentic workflows rather than infrastructure, SRE, or platform engineering. Furthermore, the location (Melbourne, Australia) is outside the candidate's enabled regions.",
       "signature": "734095a0ad6406393b026c977253d9923dc9a44e3dd505c68245cd46643756c2"
     },
     "Amazon::10590740": {
@@ -2824,13 +3214,20 @@
       "signature": "f03ee00c33a7b5bd255cde322f610c3e364bd5e6092c728580aaf9c070410e06"
     },
     "Amazon::10592680": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Forward Deployed Software Development Engineer (SDE) position focused on application-level AI development, customer facing delivery, and software coding in Tokyo, Japan, rather than an infrastructure automation, SRE, or platform engineering role. Furthermore, the location is outside the enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "7de9b005afdb537e3f7dc9dd4d56685a31baeb8a8b1e713ce1a05d79ac781173",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342007+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691408+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a Forward Deployed Software Development Engineer (SDE) position focused on application-level AI development, customer facing delivery, and software coding in Tokyo, Japan, rather than an infrastructure automation, SRE, or platform engineering role. Furthermore, the location is outside the enabled regions.",
       "signature": "cd7ebd33ac40e8e4da72a4181eb6afa93a8578c8d2a5abbb490fc1a41000a351"
     },
     "Amazon::10593055": {
@@ -2861,33 +3258,54 @@
       "signature": "3d951daa6bbfb0bb41988db5de042d7a6f2a2b4b1335105d8584dc5a9472696b"
     },
     "Amazon::10593210": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a customer-facing Forward Deployed Software Development Engineer position focusing on AI application development and client delivery in Tokyo, Japan, rather than core infrastructure engineering, platform operations, or SRE.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "340824ba4f76e1506f910aaa2bbfed09d122d92428b6da2e6e637ea6a778bf8f",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342186+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691604+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a customer-facing Forward Deployed Software Development Engineer position focusing on AI application development and client delivery in Tokyo, Japan, rather than core infrastructure engineering, platform operations, or SRE.",
       "signature": "2d8982e8fc91d403c9c65449e5ac6eb174c10001c05795bfd069e71d08412045"
     },
     "Amazon::10593211": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a forward-deployed software development and AI engineering role focusing on application systems, multi-agent orchestration, and software delivery, rather than core DevOps, SRE, or infrastructure automation. Additionally, the location is Tokyo, Japan, which falls outside the candidate's enabled regions, and the job description requires business-level Japanese.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "24557845a54643d8835ff7bddadc669cdf127f25bc7f5218c67fa1d1bf0c0120",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341989+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691389+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a forward-deployed software development and AI engineering role focusing on application systems, multi-agent orchestration, and software delivery, rather than core DevOps, SRE, or infrastructure automation. Additionally, the location is Tokyo, Japan, which falls outside the candidate's enabled regions, and the job description requires business-level Japanese.",
       "signature": "87b43c2e5e75d3b21456610d5bf71803f317f9fa5165b72601fedf4856fa076a"
     },
     "Amazon::10594515": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a leadership and general management role for a forward deployed engineering team (FDE Geo Leader), focusing heavily on commercial strategy, executive communication, data science leadership, and team management rather than core DevOps, SRE, or infrastructure platform engineering. Furthermore, the location is in Sao Paulo, Brazil, which is outside the enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 30
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "4f97ab2e76cf6d952fe30259d45a518fa14c2eb5c2d4bf8d2650deda38c51299",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342099+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691506+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a leadership and general management role for a forward deployed engineering team (FDE Geo Leader), focusing heavily on commercial strategy, executive communication, data science leadership, and team management rather than core DevOps, SRE, or infrastructure platform engineering. Furthermore, the location is in Sao Paulo, Brazil, which is outside the enabled regions.",
       "signature": "ce99b6b41bd6a2975dff5130d62f9b245e507df6a8ab13093e3e562b8f862059"
     },
     "Amazon::10595488": {
@@ -2952,13 +3370,20 @@
       "signature": "f43b4d31521055b4f8322f78587ce4e779448fb33344ab84081286217bf73041"
     },
     "Amazon::10603982": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a software development / full-stack / AI application development position rather than infrastructure, SRE, or platform engineering. Furthermore, the location is Seoul, South Korea, which does not match the allowed regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "2b24498b010d273b01078a27a54532f36d9e8cca7b111efaab0fad2112099950",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341900+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691289+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a software development / full-stack / AI application development position rather than infrastructure, SRE, or platform engineering. Furthermore, the location is Seoul, South Korea, which does not match the allowed regions.",
       "signature": "7bc556454de57520e8463fa3970d3c4cc15d0f8220ca3bd9339b7d2ac41f0001"
     },
     "Amazon::10604686": {
@@ -2979,123 +3404,207 @@
       "signature": "a6c92f4c1ceb4f81f947bade286f64339fd56d28b86d4a2425743f90439358d2"
     },
     "Amazon::10606798": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a Product Manager (Technical, AWS Forward Deployed Engineering) role, not an infrastructure engineering, DevOps, or SRE role. Furthermore, the location is Sydney, Australia, which is outside the candidate's preferred regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "3a121c6028fc1a540f2f53d4d9fa18e4a9bbe60c6fa9520df7c39de8ebd91257",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341862+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691225+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a Product Manager (Technical, AWS Forward Deployed Engineering) role, not an infrastructure engineering, DevOps, or SRE role. Furthermore, the location is Sydney, Australia, which is outside the candidate's preferred regions.",
       "signature": "c6f347c3bcfd0b52dd0d07da9b495c9ffe05b9e5047b3cd8eac056c27847a740"
     },
     "Amazon::10606807": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a Product Manager role, not an infrastructure engineering, DevOps, or SRE role. Furthermore, the location is Melbourne, Australia, which falls outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "e7af40caf8152ff5d7fb41a3aa1187060e8012584f0f92d2a153ad75f5b9d5d6",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341881+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691262+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a Product Manager role, not an infrastructure engineering, DevOps, or SRE role. Furthermore, the location is Melbourne, Australia, which falls outside the candidate's enabled regions.",
       "signature": "70848827dbcd830536fe2afa50e5204f9541a5135c1ae44667768edc59d57c87"
     },
     "Amazon::10609758": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a hardware/mechanical reliability engineering role focused on consumer products and manufacturing, not software, cloud, DevOps, or SRE.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 0
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "909921190fe9505faa3f270f5f64b1536373ae7ea2ad3ee0b8ce0715a4430366",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341614+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.690906+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a hardware/mechanical reliability engineering role focused on consumer products and manufacturing, not software, cloud, DevOps, or SRE.",
       "signature": "66d9709cbd631f3e432fdb0d12fedd8e4c2dc646dafcb9534abec32c462df8f1"
     },
     "Amazon::10613601": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a forward-deployed software development and AI application role focusing on agentic workflows and customer delivery rather than core infrastructure engineering, Kubernetes platforms, or DevOps/SRE operations.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "f6237f96067e1420e1439e02ed899a6ce393e691b9e3d2a451a48b654cc64fb9",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341843+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691204+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a forward-deployed software development and AI application role focusing on agentic workflows and customer delivery rather than core infrastructure engineering, Kubernetes platforms, or DevOps/SRE operations.",
       "signature": "894a02f0b14569947749475a37300e358d5864499a5758b55c7a95a8fb74c2e0"
     },
     "Amazon::10613605": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role is a forward-deployed software development and AI application architecture position rather than a core DevOps, SRE, or infrastructure platform engineering role. It focuses heavily on customer-facing software delivery, AI-powered applications, and business outcomes rather than infrastructure automation.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "a1ef221aafb65c64be0990188484fbdeb9e255a793d74952005e36da61219473",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341807+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691162+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a forward-deployed software development and AI application architecture position rather than a core DevOps, SRE, or infrastructure platform engineering role. It focuses heavily on customer-facing software delivery, AI-powered applications, and business outcomes rather than infrastructure automation.",
       "signature": "5eea0d1480e6bb36a91dcd77961c797db1b0b61da88e6b6a2cc7f5991077fa83"
     },
     "Amazon::10615396": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a Forward Deployed Software Engineer role focusing on customer-facing software application development, AI agent implementation, and business solution delivery rather than core infrastructure automation, Kubernetes platforms, or SRE operations.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "fa41a94867feaeb7e420a593c126a6e081da101d81112e4c8a7b31b17d32a1b4",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341755+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691102+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a Forward Deployed Software Engineer role focusing on customer-facing software application development, AI agent implementation, and business solution delivery rather than core infrastructure automation, Kubernetes platforms, or SRE operations.",
       "signature": "df993b57339448df4de2c4fe3b123ae2f6e111b8fa0a669ee421df37463a5ead"
     },
     "Amazon::10615811": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role focuses on forward-deployed AI software development, multi-agent orchestration, and customer-facing delivery rather than infrastructure automation, SRE, or platform engineering.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "c3a68c15be17fa0842bc1a7518acc7983c7c5d6eb07c0be4ab965341e847ac73",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341737+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691081+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role focuses on forward-deployed AI software development, multi-agent orchestration, and customer-facing delivery rather than infrastructure automation, SRE, or platform engineering.",
       "signature": "ef1222bf8d9655487b6666a07b696b216507023cd10a4fbe25a696e60316daa0"
     },
     "Amazon::10615829": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a Forward Deployed Software Engineer role focused on building full-stack AI applications, agentic workflows, and client-facing software delivery rather than core infrastructure automation, Kubernetes, or SRE work.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "3e50527e7c9bb200b5cf16ff28aad53596701d963061e8e7d63fdfce5bc09d1a",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341718+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691059+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a Forward Deployed Software Engineer role focused on building full-stack AI applications, agentic workflows, and client-facing software delivery rather than core infrastructure automation, Kubernetes, or SRE work.",
       "signature": "d865f5c2f0831533c3ed4f0810683e2766041d3da7e7ab301f3ff5667c5f9e14"
     },
     "Amazon::10615836": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role is a Forward Deployed Software Engineer focusing on application-level AI systems development, multi-agent orchestration, RAG pipelines, and writing production software/code in Python/TypeScript, rather than core infrastructure, DevOps, SRE, or Kubernetes platform engineering.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "5bea71722919648fe707854cd62489163181113ca2439baedc4290f6be4a7dcf",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341698+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691035+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a Forward Deployed Software Engineer focusing on application-level AI systems development, multi-agent orchestration, RAG pipelines, and writing production software/code in Python/TypeScript, rather than core infrastructure, DevOps, SRE, or Kubernetes platform engineering.",
       "signature": "ea4a8d98302eec08427fc823374d58fe2a8f8580fb091810d03bbd43f07a9eb3"
     },
     "Amazon::10615907": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a Forward Deployed Software Engineer role focusing on customer-facing application development, AI agent orchestration, and business outcomes rather than core infrastructure, Kubernetes, or SRE responsibilities.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "c3a68c15be17fa0842bc1a7518acc7983c7c5d6eb07c0be4ab965341e847ac73",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341679+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691006+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a Forward Deployed Software Engineer role focusing on customer-facing application development, AI agent orchestration, and business outcomes rather than core infrastructure, Kubernetes, or SRE responsibilities.",
       "signature": "5a0963ba400af34263d20e04fd791b53a91da4142fea7179a1c09a66cf47f858"
     },
     "Amazon::10616512": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Forward Deployed Software Engineer position focused on full-stack application development, AI/agentic workflows, and customer-facing delivery rather than dedicated infrastructure automation, Kubernetes platforms, or SRE responsibilities. Additionally, the location is Sao Paulo, Brazil, which falls outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 20
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "0d75c726ad21b1e9b875cabd8cb320fb8161d928d75bfb282f804786362109ea",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341790+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691141+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a Forward Deployed Software Engineer position focused on full-stack application development, AI/agentic workflows, and customer-facing delivery rather than dedicated infrastructure automation, Kubernetes platforms, or SRE responsibilities. Additionally, the location is Sao Paulo, Brazil, which falls outside the candidate's enabled regions.",
       "signature": "a2147f9f49f6e2b82781f35f56fecfb8a1322aaba43aeb4d96087ead2fb2fd70"
     },
     "Amazon::10616513": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a forward-deployed software/solutions engineering position requiring extensive travel in Brazil (Sao Paulo), which falls outside the candidate's enabled regions and preferences for infrastructure-focused roles.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 30
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "3221c3152d3be740c420db8c0f9f3b5fb4a673e2ad23ed240737a12ff3f88f01",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341773+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691122+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a forward-deployed software/solutions engineering position requiring extensive travel in Brazil (Sao Paulo), which falls outside the candidate's enabled regions and preferences for infrastructure-focused roles.",
       "signature": "913ab47f3fc5f1ca21bf538f988c52f63f4395e32664cd7a1799020b010289cc"
     },
     "Amazon::10617389": {
@@ -3167,43 +3676,71 @@
       "signature": "5f83903aaabcc16de35cfc277f38510a91eac24a0ae10d3b3943b5af85973437"
     },
     "Amazon::10619738": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a Forward Deployed Software Engineering role focused on building application-layer AI systems (multi-agent orchestration, enterprise retrieval systems) and writing production-grade software in Java/C++/C#, rather than infrastructure automation, Kubernetes, or SRE platform work.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "9793d34fa50478430d6b882530f83b8e0895311298eb252f293d4f3e17dc2c15",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341649+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.690976+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a Forward Deployed Software Engineering role focused on building application-layer AI systems (multi-agent orchestration, enterprise retrieval systems) and writing production-grade software in Java/C++/C#, rather than infrastructure automation, Kubernetes, or SRE platform work.",
       "signature": "54d075ecd8e4413a1f037f352ea91090e93d75eb9309cd95c832a818fe51dc82"
     },
     "Amazon::10619740": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a Forward Deployed Software Engineer role focused on building AI applications and customer-facing delivery rather than infrastructure, SRE, or platform engineering, making it a mismatch for infrastructure automation preferences.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "51696de8f371a08dfb9c66c0381583ad016af7138191733bf64bdfade150b95c",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341826+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691184+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a Forward Deployed Software Engineer role focused on building AI applications and customer-facing delivery rather than infrastructure, SRE, or platform engineering, making it a mismatch for infrastructure automation preferences.",
       "signature": "35ba7856139a2f3ff239f293835cca82614206af6ae2d5455509ad8e37f5cf9e"
     },
     "Amazon::10619742": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The job description is for a Senior Product Manager, Technical role focused on product management, customer discovery, and scoping, rather than an infrastructure automation, SRE, or platform engineering role.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "3b4cbdc93120828df8998c873bbb902ab6d5071c97c64e47cec8646c94666c75",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341631+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.690943+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The job description is for a Senior Product Manager, Technical role focused on product management, customer discovery, and scoping, rather than an infrastructure automation, SRE, or platform engineering role.",
       "signature": "85d5e44eefe86d08853ca6aa13ea651bc0add5b9bf20c808dc06f1eb7affa4fd"
     },
     "Amazon::10619743": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a Senior Product Manager role rather than a DevOps, SRE, or platform engineering position.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "a4d5de7a1657c164f1e7e465e0579fa89120e482f55b4aba7ba61167b90f3f14",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.341916+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691309+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a Senior Product Manager role rather than a DevOps, SRE, or platform engineering position.",
       "signature": "9c77e49c350cf260cbca1d882736f627e58919508e94bb223b83b1f608c107f5"
     },
     "Amazon::3147063": {
@@ -3580,25 +4117,22 @@
       "reason": "The job description requires the candidate to be in office 4-5 days a week in San Francisco, New York City, or Seattle, which does not match the candidate's preferred locations in India or enabled regions.",
       "signature": "fb25e21f06fb257bd8a7a71434ed89b546d9a47a45cf6d75dd49364e7d72e394"
     },
-    "Atlassian::27536": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
-      "jd_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342257+00:00",
+    "Anthropic::5499347008": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is located in San Francisco, New York City, or Seattle, which does not match the candidate's preferred regions (India, UAE, Europe).",
+        "ai_relevance": "relevant",
+        "ai_score": 45
+      },
+      "at": "2026-12-07T14:16:36+00:00",
+      "jd_hash": "0573bfc9c2d6a6b97520610aebeeedc826f23739bb606d44ed2e0f90b09c1daa",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.690833+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
-      "signature": "68486f9d53567ec23b7b2e94f579ef72085850551d78b2b2903b5eb2e0a602bf"
-    },
-    "Atlassian::29221": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
-      "jd_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342270+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
-      "signature": "e12b2e4299f662916f37cff8cdbeac7e83fd6242eaca4d7b1ec3ca7e8367631b"
+      "reason": "The role is located in San Francisco, New York City, or Seattle, which does not match the candidate's preferred regions (India, UAE, Europe).",
+      "signature": "9e615d977ad38b322c5901354622f3ccd0e36bfa2963f57c8ebbf8ae499c1deb"
     },
     "Barclays::JR-0000040669": {
       "ai_assessment": {
@@ -4077,41 +4611,62 @@
       "signature": "a3b38eede60397e39c9449b749be3ba25b0da608b786654ed6334129822851ee"
     },
     "Celonis::8016389003": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This role is a Value Engineering/Sales Engineering position focused on business transformation, consulting, and customer value realization, not infrastructure automation, DevOps, SRE, or platform engineering. Furthermore, the location is Madrid, Spain / Brazil.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "a697efb1082180b20b0949020125934409b7e816184819c080f1c22fbae1eb64",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342960+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692403+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This role is a Value Engineering/Sales Engineering position focused on business transformation, consulting, and customer value realization, not infrastructure automation, DevOps, SRE, or platform engineering. Furthermore, the location is Madrid, Spain / Brazil.",
       "signature": "6268cc84793443e71b0c00cfd89fb098f10379d515628e2c2fdd28f42767ab71"
     },
     "Celonis::8198943003": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This role is a Forward Deployed / Value Engineer position focused on business process mining, SaaS product consulting, and customer workshops rather than DevOps, SRE, or infrastructure engineering. Additionally, it requires native-level German language proficiency.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "e2b2cf0388f549fb2f9dc0a74c115fc790c3c57c328be40842d38d5e7beabf47",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342938+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692380+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This role is a Forward Deployed / Value Engineer position focused on business process mining, SaaS product consulting, and customer workshops rather than DevOps, SRE, or infrastructure engineering. Additionally, it requires native-level German language proficiency.",
       "signature": "6180d03c422da7fd66da3fc99d5c5d67d015d266a8004de45828b3e2798aca93"
     },
     "Celonis::8200166003": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a customer-facing Value Engineer/Forward Deployed Business Consulting role focused on business process mining and SaaS sales, not an infrastructure, SRE, or DevOps engineering role.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "7c62254c25c886022ad1ee29cedabf4286b9487d9ba6b4071e745f5a669e497a",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342980+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692425+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a customer-facing Value Engineer/Forward Deployed Business Consulting role focused on business process mining and SaaS sales, not an infrastructure, SRE, or DevOps engineering role.",
       "signature": "a37c4a9d41b5870af7639fc28b659c5145a75fc49978078a488a8033a7e3eaa9"
     },
     "Citi::859038498233": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "e39b3224f8e0fd640eded794d1ae6e6021be4cf13309e60d3dfb8be2997af280",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343296+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692730+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "🎓 needs 12+ yrs — above your band",
       "signature": "2e96e52e12d4ffa90990d085925516f783db0700a5f07bc16786622e4d1a9b6f"
@@ -4152,20 +4707,20 @@
     },
     "Citi::859038867027": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "b9050a8de962e0284ea72245bcbf7f74591ea8c20751934535af642b9b5ae964",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343279+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692712+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "🎓 needs 15+ yrs — above your band",
       "signature": "bd89caabe041c4892b6f763c475af64d6b01e53e868b715116b9dbd5675ae7b0"
     },
     "Citi::859039217847": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "43f7b6f3bb1ab6f4b89aa9825ea8648d62e43da546e92ad521d2db125147e9e9",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343261+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692695+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "🎓 needs 13–18 yrs — above your band",
       "signature": "edd7f91a280478bc2409fec373925a172dd88cb3ce1958f7adbcef736f131fa3"
@@ -6039,10 +6594,10 @@
     },
     "Deliveroo::8206345": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "528baf7d84b479ea5ff2da8e33dfca5256d56c19ed6d6bdc91f81197e66fae6d",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343059+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692489+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Heuristic matching rejected this role",
       "signature": "3f30587457a2d9625a4211568d4cf15d0021ea41449e256a85c67a4535be804f"
@@ -7032,16 +7587,6 @@
       "reason": "The role focuses on forward-deployed AI application engineering and building GenAI solutions rather than core DevOps, SRE, or platform engineering infrastructure. Additionally, the location in Poland is outside the enabled regions.",
       "signature": "8cef0a5e5780f00dce031b4f0e56297ee33d6b9add9c60eea9f1da04a076ec86"
     },
-    "HelloFresh::8366501": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
-      "jd_hash": "e2a696df48ce99217694e903d13f429b1ede0c37f214d78fcf20f4a96dee9171",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343002+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
-      "signature": "42e41a981cfa844c43f2fa98e3eb45e39ef2bab25e5c0c1134c0fbeb22240ee6"
-    },
     "InMobi::8420110": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -7109,23 +7654,6 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Trader voice/telephony support role (SIP, VoIP, IPC, hoots, L3 troubleshooting), not infrastructure automation, cloud or Kubernetes platform work. London is allowed; 5+ years falls within band.",
       "signature": "37a334ec9ad4ef1d8118ed82dfda1ffab7a1aacdc2fbb22db77ac3fd8304c969"
-    },
-    "J.P. Morgan::210799136": {
-      "ai_assessment": {
-        "ai_decision": "reject",
-        "ai_experience_fit": "within_band",
-        "ai_location_fit": "allowed",
-        "ai_note": "The core of the role is VoIP and telecom engineering: Ribbon SBC, PSX routing, SIP/PRI migration and carrier work. That is a niche voice-network specialism the candidate lacks. The DevOps, AWS and config-as-code parts are secondary. The 5+ years and Bengaluru location both fit, and the employer is a bank rather than a product company.",
-        "ai_relevance": "irrelevant",
-        "ai_score": 25
-      },
-      "at": "2026-11-12T01:15:31+00:00",
-      "jd_hash": "daa97da6072a56f825391af36018f85f73cec8826104148f7b9b270eb72ce67b",
-      "mode": "ai",
-      "next_review_at": "2026-11-19T01:15:31.999152+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The core of the role is VoIP and telecom engineering: Ribbon SBC, PSX routing, SIP/PRI migration and carrier work. That is a niche voice-network specialism the candidate lacks. The DevOps, AWS and config-as-code parts are secondary. The 5+ years and Bengaluru location both fit, and the employer is a bank rather than a product company.",
-      "signature": "9036df6db26289cd46f0cf23c23e384f46182a5859a63a986c248b15f1178a73"
     },
     "J.P. Morgan::210800030": {
       "ai_assessment": {
@@ -7333,20 +7861,20 @@
     },
     "J.P. Morgan::210803732": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "7dabfbc1a8b38411243b1b8415552fc44c951f369f16a24bb91c48341ccb7fe7",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343226+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692659+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Heuristic matching rejected this role",
       "signature": "e4d9b8abf4c79ab9fa9881217d1a3efa862a71a9f5bae2b9c4961f5bf909dd20"
     },
     "J.P. Morgan::210804053": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "679a1c2bfaadc8efb47fb284a017824ab99489c27d1ed674e2c441f106a5be5b",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343211+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692644+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Heuristic matching rejected this role",
       "signature": "4100a2e86c0396d8aa33c0070c9f88bb405025f5062a8d30e8645701f9c19a29"
@@ -7370,10 +7898,10 @@
     },
     "J.P. Morgan::210805717": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "83f02088932795a6338e75a2ab3ee7d00b8e3ccb5ab52a7dcfc1ee4538bfa346",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343179+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692614+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Heuristic matching rejected this role",
       "signature": "8522111a1902902a6dcf41bcfe7e4c2c85e85a01aa7326a8506004e16475e431"
@@ -7431,10 +7959,10 @@
     },
     "J.P. Morgan::210807411": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "9d42be3a0038140b3dce95e4ca5289aba664f3b03e191cc5f88849bc76e9545f",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343086+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692519+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Heuristic matching rejected this role",
       "signature": "7cec5c34d7da09fb28b174873505a46a4738e965481c9d589400d9b7c279be58"
@@ -7475,10 +8003,10 @@
     },
     "J.P. Morgan::210808222": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "6118f7b2f87bf2270ca11fdacd1c532f6b7b1f2ea1a789bf63767a69a88a0f20",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343195+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692629+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Heuristic matching rejected this role",
       "signature": "34173f3e3674e7421f0fefd9c857fff70ad919808a8bfc6ebab5e1acc2ff1683"
@@ -7502,10 +8030,10 @@
     },
     "J.P. Morgan::210809267": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "27eb56b1ff1b660d301b23ccf1a70e875fe8b2a2dd78444e464621eb4ba80bb6",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343102+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692535+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "🎓 7+ yrs",
       "signature": "6a779a8ebeb12cec5ce6d25156b5e025d14fcc8f8b20b913d993e0cb3173b410"
@@ -7546,40 +8074,40 @@
     },
     "J.P. Morgan::210810422": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "d5c92fdc380529906200e0cc17c5b6e0bc9e8e92664cd23fc0a532747dc8f4b9",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343150+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692584+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "🎓 10+ yrs",
       "signature": "667b73d85d630511f7ee67543fb4125da321fe795b72691f65cc03629012ba55"
     },
     "J.P. Morgan::210810439": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "b1f786edbfeaa0ae603fecc4adb78b7b34014409ad8aa9aa433fa1cb28e7dd78",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343137+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692571+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "🎓 2+ yrs",
       "signature": "c5040e5a70e8886ea335ebdca1302f5ae194e4b422f4eb2b1fe6ac8fc9af3153"
     },
     "J.P. Morgan::210810467": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "5e2992d1fa383086c9eca422cb39d5c2bf0db02778241c11d04e149e974fc33e",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343165+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692600+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "🎓 7+ yrs",
       "signature": "3bf9c0c02a9f47d84afbb738057d62493341e6c1f7922030f5c9e5215b1ffa82"
     },
     "J.P. Morgan::210811118": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "a527fa3d5fe7f91b9aac37192d9b208945044c126ff4a7cf5511ed42f0019967",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343117+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692551+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Heuristic matching rejected this role",
       "signature": "b414e6dca2bca1e9758484194b8ad603d2cf9662846a1c5bab32eb35ae965ed0"
@@ -7925,13 +8453,20 @@
       "signature": "190a3b0a9e8748058921f3ba0d2ba4d6fa17e2b5522a84cd343a09127e121a10"
     },
     "Microsoft::1970393556945429": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is for a Principal Software/Forward Deployed Engineer focusing on general software solutions and customer engagement rather than infrastructure, Kubernetes, or SRE/platform engineering. Furthermore, the location is Tokyo, Japan, which falls outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "89e5c57985ff0bc98fd5fb2be19a175874022b0335960e75b0263e77fa6c9a7a",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342239+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691663+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is for a Principal Software/Forward Deployed Engineer focusing on general software solutions and customer engagement rather than infrastructure, Kubernetes, or SRE/platform engineering. Furthermore, the location is Tokyo, Japan, which falls outside the candidate's enabled regions.",
       "signature": "b247683fff32b82a94adc606e4b390bdad98dbba96cd1520e3c70c033365dcf0"
     },
     "Microsoft::1970393556997609": {
@@ -8009,13 +8544,20 @@
       "signature": "986d71892f51fdd4d0d4b80bf8b79ff06a7378b1e12121bc91bb3d98e18f8532"
     },
     "Microsoft::1970393557046973": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role focuses on building software applications (AI agents and agentic systems for operations) rather than infrastructure automation or SRE/platform engineering. Furthermore, the location is Shanghai, China, which falls outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 40
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "af16985a4bc9505e6dd07ee4350707fd6931c11d85690526d4e9906b2ea13e96",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342204+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691624+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role focuses on building software applications (AI agents and agentic systems for operations) rather than infrastructure automation or SRE/platform engineering. Furthermore, the location is Shanghai, China, which falls outside the candidate's enabled regions.",
       "signature": "a7148d4d762e5fe53922c94585c3fb39a7acef33c0902d275ac16dfe1e1000be"
     },
     "Microsoft::1970393557047481": {
@@ -8131,13 +8673,20 @@
       "signature": "f480d292e5f1ac489bff0c6ecb9866509c41b1947346f19b88055dd8f9eec7ac"
     },
     "Microsoft::1970393557106849": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Solution Engineer (technical sales/consulting) focused on customer engagements, demos, and pre-sales, whereas the candidate seeks infrastructure automation and engineering roles. Furthermore, the location is Bangkok, Thailand, which is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "54774f2ce4eb6c533f22221e4019378e91a679ec25496011fc28c5cd9578bb5e",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342222+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691643+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a Solution Engineer (technical sales/consulting) focused on customer engagements, demos, and pre-sales, whereas the candidate seeks infrastructure automation and engineering roles. Furthermore, the location is Bangkok, Thailand, which is outside the candidate's enabled regions.",
       "signature": "256137990fe58862216fb047cebde4537c0907f0aa909c5dab0b3aa21f0d8f78"
     },
     "MongoDB::8153137": {
@@ -8227,10 +8776,10 @@
     },
     "Morgan Stanley::549801185670": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "41b39b644b96424ddc4a6d1806aa2bbec52f359a0fdd702716b7a2343a9e4723",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343240+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692674+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Heuristic matching rejected this role",
       "signature": "e7ac5109a8711fad234a1b9e326042893206648d84927b9dcfe381afe56c51d4"
@@ -9718,10 +10267,10 @@
     },
     "PayPal::274923651019": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "99f40b1494e5483121ef7158d83e005cd86dbd9a9a864558c1a335743706f113",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343315+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692749+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "🎓 3+ yrs",
       "signature": "894c0ddfdfa1af2144075111812e0f1dd8e31fffe2aeb6ebfadb4895b8e76f0e"
@@ -10016,23 +10565,37 @@
       "signature": "0e7c2ada1300f69f6d88525d4a3d4f7d9e65a815721c6207f274ae6abe454175"
     },
     "Salesforce::JR349216": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a customer-facing Sales/Delivery Forward Deployed Engineer position focused on full-stack application development, AI agent implementation, data pipelines, and sales support rather than core infrastructure, Kubernetes, or DevOps platform automation. Additionally, the location is Switzerland, which is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "ad92d192044786af8deef522349e094aae5a6dcf7ba5e873ad71c1d3d6783f4d",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342680+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692108+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a customer-facing Sales/Delivery Forward Deployed Engineer position focused on full-stack application development, AI agent implementation, data pipelines, and sales support rather than core infrastructure, Kubernetes, or DevOps platform automation. Additionally, the location is Switzerland, which is outside the candidate's enabled regions.",
       "signature": "389878ffb103f42ccbfb90f06fb4ec881cf9be1dce61f1e763d2538eefa5d409"
     },
     "Salesforce::JR349219": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a customer-facing, sales-adjacent Forward Deployed Engineer role focused on building application-level AI agents, data pipelines (Snowflake/Databricks), and customer delivery rather than infrastructure, SRE, or DevOps platforms.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "ad92d192044786af8deef522349e094aae5a6dcf7ba5e873ad71c1d3d6783f4d",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342721+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692152+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a customer-facing, sales-adjacent Forward Deployed Engineer role focused on building application-level AI agents, data pipelines (Snowflake/Databricks), and customer delivery rather than infrastructure, SRE, or DevOps platforms.",
       "signature": "46332b92634a1d10acabbf0b218fe192721c0291bc67c4db8ed7d216d78daadb"
     },
     "Salesforce::JR349466": {
@@ -10155,13 +10718,20 @@
       "signature": "b044f2150053c2c4f52d041ec2e976bbcde9d4fa4ef08aee05a2ec2195a61056"
     },
     "Salesforce::JR350790": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a forward deployed customer-facing software engineering and implementation role focused on application development, full-stack integration, and AI agent configuration rather than infrastructure automation, Kubernetes, or platform engineering. Furthermore, the location is Zurich, Switzerland, which falls outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "f340239c51887002535e9ec511f910117eee9d3004adc78c1ed91f126030f2b2",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342552+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691973+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a forward deployed customer-facing software engineering and implementation role focused on application development, full-stack integration, and AI agent configuration rather than infrastructure automation, Kubernetes, or platform engineering. Furthermore, the location is Zurich, Switzerland, which falls outside the candidate's enabled regions.",
       "signature": "375e79e4a08baa62a0cb346512e1522e482bfe5750bf2dc72ee8d592a6431d83"
     },
     "Salesforce::JR352223": {
@@ -10233,13 +10803,20 @@
       "signature": "c31870b3e4efd7ba0a9db0ed3b983b4158b45051548f81aa8500a8f79f0bbed8"
     },
     "Salesforce::JR355047": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a forward-deployed AI application and customer-facing software engineering role focused on Salesforce Agentforce platform development and business integrations rather than core DevOps, SRE, or platform infrastructure engineering. Additionally, the location is Tokyo, Japan, which is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "54b762438145a189a82bb8125d5fc5450872165d24d054e2a704a4e9a91dc778",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342520+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691941+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a forward-deployed AI application and customer-facing software engineering role focused on Salesforce Agentforce platform development and business integrations rather than core DevOps, SRE, or platform infrastructure engineering. Additionally, the location is Tokyo, Japan, which is outside the candidate's enabled regions.",
       "signature": "f1ad7ef7b269dd24240c42095679079be24a0f27b72b51318186022aab9fd164"
     },
     "Salesforce::JR355425": {
@@ -10260,13 +10837,20 @@
       "signature": "9616fddaedcd115a960f308c3605acece818fd4313256829e8d014e0e0d4fdf7"
     },
     "Salesforce::JR355426": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a customer-facing Forward Deployed Engineer role focused on building agentic AI solutions, full-stack application development, and client consulting rather than infrastructure automation or DevOps/SRE. Additionally, the location (Poland - Warsaw) is outside the enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "97b8940c4c836ea9da0868be0107981f463ee70ff67c4a4a4dc62cdb86771620",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342570+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691995+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a customer-facing Forward Deployed Engineer role focused on building agentic AI solutions, full-stack application development, and client consulting rather than infrastructure automation or DevOps/SRE. Additionally, the location (Poland - Warsaw) is outside the enabled regions.",
       "signature": "3e217e0444ca0bf23d51a700face0e9802a890d8d94db6f7f14e69d92c5af35a"
     },
     "Salesforce::JR356714": {
@@ -10304,13 +10888,20 @@
       "signature": "81874ebc3fb31e9f3a0b2826c9675f8cb872e992ea247477f41d5edbc7394338"
     },
     "Salesforce::JR358253": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a customer-facing Forward Deployed Engineer focusing on AI voice applications, CRM integrations, and full-stack/AI agent delivery rather than core infrastructure, DevOps, SRE, or platform engineering. Furthermore, the location is Spain, which falls outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "de1ada482a12de9c2f89eac55badd6cc670df3aa8564021688d6573e2c04093a",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342702+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692131+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 3+ yrs",
+      "reason": "The role is a customer-facing Forward Deployed Engineer focusing on AI voice applications, CRM integrations, and full-stack/AI agent delivery rather than core infrastructure, DevOps, SRE, or platform engineering. Furthermore, the location is Spain, which falls outside the candidate's enabled regions.",
       "signature": "d75e160c38995c59d629118ddb5071fb88828a54a737c4e918552897c083bea5"
     },
     "Salesforce::JR358258": {
@@ -10579,13 +11170,20 @@
       "signature": "d5c7c09788a08d674465ff5db59e701aed06aba9bdf55bc7f3318ff400f59421"
     },
     "Salesforce::JR364074": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a customer-facing Forward Deployed Engineer role focused on Salesforce-specific products (Agentforce, Apex, LWC), application development, and data integration rather than core infrastructure, Kubernetes, or platform engineering. Furthermore, the location is Norway, which falls outside the candidate's allowed regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "44076090b5c14ee626003dc1e7db6c5259ea6a3ef4c69fb75440588b6a8afdb7",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342305+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691709+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 6+ yrs",
+      "reason": "This is a customer-facing Forward Deployed Engineer role focused on Salesforce-specific products (Agentforce, Apex, LWC), application development, and data integration rather than core infrastructure, Kubernetes, or platform engineering. Furthermore, the location is Norway, which falls outside the candidate's allowed regions.",
       "signature": "23096c2896b5117a41d3526037833192153f6d12a26a2442323c77b4babaa87c"
     },
     "Salesforce::JR364467": {
@@ -10708,23 +11306,37 @@
       "signature": "add961cb0aa94c81141b421f244411d09a475fc3589d0918c366fd78e691c834"
     },
     "Salesforce::JR365370": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a great match for SRE, infrastructure automation, and AI/ML scaling responsibilities. However, the job location is exclusively in the US (San Francisco, Boston, New York, Seattle, Burlington, Mclean), whereas the candidate's enabled regions are India, UAE, and Europe, resulting in a location mismatch.",
+        "ai_relevance": "relevant",
+        "ai_score": 65
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "e51519f610ccc55b429471ffa206ea9e4f2ed095a63608be3a7bd737a53f8858",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342497+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691916+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 5+ yrs",
+      "reason": "The role is a great match for SRE, infrastructure automation, and AI/ML scaling responsibilities. However, the job location is exclusively in the US (San Francisco, Boston, New York, Seattle, Burlington, Mclean), whereas the candidate's enabled regions are India, UAE, and Europe, resulting in a location mismatch.",
       "signature": "a68fa0be5f9cfc5e51d476c6efb34eb6c9e6185bd16778a5222d29aae8ecd22c"
     },
     "Salesforce::JR365544": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This role is a Forward Deployed Engineer focusing heavily on Salesforce CRM platform development, custom application coding (Apex/JavaScript/Java), and client-facing AI/agentic solution implementation, rather than core infrastructure, Kubernetes, or SRE/platform engineering. Furthermore, the job location is Seoul, South Korea, which falls outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "4b745b22a751d321a8b0df6a77bbc408da94eb82c57bfbdda1a15bcbcab0628d",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342455+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691869+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This role is a Forward Deployed Engineer focusing heavily on Salesforce CRM platform development, custom application coding (Apex/JavaScript/Java), and client-facing AI/agentic solution implementation, rather than core infrastructure, Kubernetes, or SRE/platform engineering. Furthermore, the job location is Seoul, South Korea, which falls outside the candidate's enabled regions.",
       "signature": "8d2e818e7600f531bb08ec5557b1f26dfe47acc5c9ba9b3c8731ed6552bc372e"
     },
     "Salesforce::JR365751": {
@@ -10823,13 +11435,20 @@
       "signature": "15c6ba3d3beb4962228d6be8d28b455c5f9940bfa7b03b402af3f9ecb2f54655"
     },
     "Salesforce::JR366398": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This role is a techno-functional Systems Engineer focusing on Workday administration, configuration, security architecture, and business process delivery rather than DevOps, SRE, or cloud infrastructure engineering. Furthermore, the job location is in the US (Texas, Indiana, Colorado), which is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "68413a5306d34f183c0b4c43cefd3e025457360e566cb94a437712c9d0c31a60",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342591+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692018+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This role is a techno-functional Systems Engineer focusing on Workday administration, configuration, security architecture, and business process delivery rather than DevOps, SRE, or cloud infrastructure engineering. Furthermore, the job location is in the US (Texas, Indiana, Colorado), which is outside the candidate's enabled regions.",
       "signature": "53bb4f6707a664966185e86f524c121c97cb3260cdf67d42d67049f40faabd20"
     },
     "Salesforce::JR366423": {
@@ -10901,113 +11520,190 @@
       "signature": "214bcb11d9b55a158b05270d04c617d34f83b3bc8934064d0a01ccdaae50ac45"
     },
     "Salesforce::JR368475": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a customer-facing Sales/Technical Delivery Forward Deployed Engineer role focused on Salesforce-specific products (Apex, Agentforce, LWC) and enterprise software integration rather than core infrastructure, DevOps, SRE, or platform engineering. Additionally, the location is Milan, Italy, which is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "57ee93005bb335291dd81dce6ddd68f9d7b6a782ef6d4d97bccacc568ce83681",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342433+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691846+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 4+ yrs",
+      "reason": "This is a customer-facing Sales/Technical Delivery Forward Deployed Engineer role focused on Salesforce-specific products (Apex, Agentforce, LWC) and enterprise software integration rather than core infrastructure, DevOps, SRE, or platform engineering. Additionally, the location is Milan, Italy, which is outside the candidate's enabled regions.",
       "signature": "66aca7fb1638217436c78250594c6cc5b567277689af3c35e2b6388e2ce3d572"
     },
     "Salesforce::JR368804": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a Forward Deployed Engineer role focused on Salesforce-specific software development (Apex, LWC, Agentforce platform, CRM applications) rather than DevOps, SRE, or core infrastructure automation. Additionally, the location is Stockholm, Sweden, which falls outside the candidate's allowed regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 30
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "44076090b5c14ee626003dc1e7db6c5259ea6a3ef4c69fb75440588b6a8afdb7",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342412+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691824+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 6+ yrs",
+      "reason": "This is a Forward Deployed Engineer role focused on Salesforce-specific software development (Apex, LWC, Agentforce platform, CRM applications) rather than DevOps, SRE, or core infrastructure automation. Additionally, the location is Stockholm, Sweden, which falls outside the candidate's allowed regions.",
       "signature": "00465758ba594ef0f5a7c26e70225e549816800d7041cdcb4615f09f793ba2e7"
     },
     "Salesforce::JR368805": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This role is a customer-facing Forward Deployed / Solutions / Sales Engineering position focused on building agentic AI applications using Salesforce platforms (Apex, Agentforce, LWC) rather than infrastructure automation, Kubernetes, or SRE work. Furthermore, the location is Denmark, which is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 30
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "44076090b5c14ee626003dc1e7db6c5259ea6a3ef4c69fb75440588b6a8afdb7",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342391+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691801+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 6+ yrs",
+      "reason": "This role is a customer-facing Forward Deployed / Solutions / Sales Engineering position focused on building agentic AI applications using Salesforce platforms (Apex, Agentforce, LWC) rather than infrastructure automation, Kubernetes, or SRE work. Furthermore, the location is Denmark, which is outside the candidate's enabled regions.",
       "signature": "7915968ee58777fbb547a85955e3ccad5bfc5573cbf892d94c3db45da320545d"
     },
     "Salesforce::JR368806": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a customer-facing Forward Deployed / Sales Engineering role focused on building agentic AI solutions on the proprietary Salesforce platform (Apex, LWC, Agentforce) rather than an infrastructure automation, SRE, or Kubernetes platform role. Furthermore, the location is Finland, which is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "44076090b5c14ee626003dc1e7db6c5259ea6a3ef4c69fb75440588b6a8afdb7",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342370+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691779+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 6+ yrs",
+      "reason": "This is a customer-facing Forward Deployed / Sales Engineering role focused on building agentic AI solutions on the proprietary Salesforce platform (Apex, LWC, Agentforce) rather than an infrastructure automation, SRE, or Kubernetes platform role. Furthermore, the location is Finland, which is outside the candidate's enabled regions.",
       "signature": "76dd62ef8d7e7c6c85e1d3f737736fcd2ecc181f38f06efa5bce32772d0b7e45"
     },
     "Salesforce::JR368808": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Forward Deployed Engineer focused on Salesforce CRM customization, Apex coding, and proprietary platform development rather than infrastructure engineering, SRE, or Kubernetes platform management. Additionally, the location is Belgium, which is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "fdc08148275138abce45a09f4a351f9993fa28d3bad9a432f5dacdbf9f58139e",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342477+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691893+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a Forward Deployed Engineer focused on Salesforce CRM customization, Apex coding, and proprietary platform development rather than infrastructure engineering, SRE, or Kubernetes platform management. Additionally, the location is Belgium, which is outside the candidate's enabled regions.",
       "signature": "6456e906f2128d348d304b1f3f2bfc535979c5fcf27d68fd005b5057bab2c231"
     },
     "Salesforce::JR369314": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a customer-facing Sales/Professional Services Forward Deployed Engineer role focused on building agentic AI applications, full-stack integration, and data pipelines rather than core infrastructure, Kubernetes, or DevOps/SRE platform engineering. Additionally, the location is Austria, which does not match the candidate's allowed regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "03815091cb81cb41f001447b421372c472e66e8a33a21914edde7635af14292a",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342652+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692087+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a customer-facing Sales/Professional Services Forward Deployed Engineer role focused on building agentic AI applications, full-stack integration, and data pipelines rather than core infrastructure, Kubernetes, or DevOps/SRE platform engineering. Additionally, the location is Austria, which does not match the candidate's allowed regions.",
       "signature": "fa29f5dbd71dc108c17445c65278e2de02cf8d843996432a42bf3b5739226236"
     },
     "Salesforce::JR369375": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role requires an active TS/SCI with Polygraph clearance and U.S. citizenship, which the candidate profile does not meet, and the location in Herndon, VA is outside the candidate's enabled regions.",
+        "ai_relevance": "relevant",
+        "ai_score": 0
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "a07e51424e36f6610abed8822f84717937433b854bf0d3d35d944daaa5564c7b",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342348+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691757+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role requires an active TS/SCI with Polygraph clearance and U.S. citizenship, which the candidate profile does not meet, and the location in Herndon, VA is outside the candidate's enabled regions.",
       "signature": "66fcb9cd096b0bcacae71a8d7c1a4ec8cd3ba2ecf0a27b7ced7f9342c04b8b89"
     },
     "Salesforce::JR369730": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a forward-deployed software and AI application engineering role focused on Salesforce platforms (Apex, LWC, Agentforce) rather than core infrastructure, DevOps, or SRE, and it is located in Italy.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "f410be69c7a0c8118dcec1896e56a7d960847202b4b7e2b7e140936af7f86d60",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342326+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691733+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 6+ yrs",
+      "reason": "This is a forward-deployed software and AI application engineering role focused on Salesforce platforms (Apex, LWC, Agentforce) rather than core infrastructure, DevOps, or SRE, and it is located in Italy.",
       "signature": "46d31760877407b13b35d7a44ca3179dd7e12387d128bc93624caf42e9c8a546"
     },
     "Salesforce::JR369751": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Forward Deployed Engineer focusing on customer-facing sales/technical delivery, full-stack application development, prompts, and data pipelines rather than infrastructure automation or SRE/platform engineering. Furthermore, the location is Lisbon, Portugal, which does not match the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "5515a3439e73be99972017cf042e826d5b45c6ed4806716e3e1b58c0eea6a3ee",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342632+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692063+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a Forward Deployed Engineer focusing on customer-facing sales/technical delivery, full-stack application development, prompts, and data pipelines rather than infrastructure automation or SRE/platform engineering. Furthermore, the location is Lisbon, Portugal, which does not match the candidate's enabled regions.",
       "signature": "8be2a8258d06f4f6fea08a662ab7c9ab2a8b8f0daaac1b9e67ad9976448c0dc5"
     },
     "Salesforce::JR369753": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a customer-facing Forward Deployed Engineer role focused on building agentic AI solutions, application development, and customer integrations, rather than infrastructure automation, Kubernetes, or platform engineering. Additionally, the location is Finland, which is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "33768f987f34b6a6c79e79214c24a8774d6794d4c954d6ea513fc25c88decd30",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342612+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692041+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a customer-facing Forward Deployed Engineer role focused on building agentic AI solutions, application development, and customer integrations, rather than infrastructure automation, Kubernetes, or platform engineering. Additionally, the location is Finland, which is outside the candidate's enabled regions.",
       "signature": "3e7b50ddf4c3db660d4f6a9bec4e0489d9a0b0e983223e314eabe7878207a3f4"
     },
     "Salesforce::JR370101": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a customer-facing Forward Deployed Engineer role focused on Salesforce-specific products (Agentforce, Apex, LWC), application development, and integrations rather than core DevOps, Kubernetes, or infrastructure automation.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "dfed855280c4a2f9c40b97f87a52712df44060658d13ae275146a74987ac41b8",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342282+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.691684+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 6+ yrs",
+      "reason": "This is a customer-facing Forward Deployed Engineer role focused on Salesforce-specific products (Agentforce, Apex, LWC), application development, and integrations rather than core DevOps, Kubernetes, or infrastructure automation.",
       "signature": "f5e608d6ed29e6f6fef0593d6c1edfeba502d0e4eef6d462e681d93623496647"
     },
     "Snowflake::467250b0-43bc-47aa-91d5-6312687e4097": {
@@ -11045,13 +11741,20 @@
       "signature": "a07aeccfbc483ce14cea0b6f35ca200cccf4305a8ae44e893d82e0a6632bf823"
     },
     "Stripe::7230452": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a Forward Deployed Software Engineer role focused on full-stack development (TypeScript, React, Next.js) rather than DevOps, SRE, or infrastructure engineering, and is located in New York.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "9aa259094eab7884aac6c73b35f9431c99128403318a205d4cf599ff1f63e2d3",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342776+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692190+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a Forward Deployed Software Engineer role focused on full-stack development (TypeScript, React, Next.js) rather than DevOps, SRE, or infrastructure engineering, and is located in New York.",
       "signature": "59f86e2b18e13f8668962112c20c5f7c09e5e93ed8144100dc8b5f5a86b70c89"
     },
     "Stripe::7747640": {
@@ -11072,23 +11775,37 @@
       "signature": "36c6a8b02f6366eb5ca3b1ba7141560eb3c64cc09cd358e14cfd44e84d9f4751"
     },
     "Stripe::7939868": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "above_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Staff Engineer position requiring 10+ years of professional software development experience, which is above the candidate's 6 years. Additionally, the location is set to San Francisco, Seattle, and New York City, which falls outside the candidate's enabled regions.",
+        "ai_relevance": "relevant",
+        "ai_score": 45
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "d3160edf9af342b43852eb5fc15aa99faa23bc31f2664747635053cf5b181b99",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342868+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692304+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 10+ yrs",
+      "reason": "The role is a Staff Engineer position requiring 10+ years of professional software development experience, which is above the candidate's 6 years. Additionally, the location is set to San Francisco, Seattle, and New York City, which falls outside the candidate's enabled regions.",
       "signature": "1b1811adf6a6f07d09162f8e448664cb538866c5a008a9f8c16a839e2288e82b"
     },
     "Stripe::7947546": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "This is an Engineering Manager role for Forward Deployed Software Engineering focusing on full-stack/product integrations, not a DevOps, SRE, or infrastructure platform engineering role.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "ef5fb11668a4d9870dea3d89c59fef00ceb05bc106d7ed43799f18c3dfc6d5ee",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342760+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692173+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is an Engineering Manager role for Forward Deployed Software Engineering focusing on full-stack/product integrations, not a DevOps, SRE, or infrastructure platform engineering role.",
       "signature": "9fedd09fd0b89ae52105a70314c298bdec5c4f72ddbee8fdae0466960eff3405"
     },
     "Stripe::8181003": {
@@ -11102,53 +11819,88 @@
       "signature": "dc51aadddd71ed71e25252412441383b093c440586456ea37a63ce0b0f3fb2b3"
     },
     "Stripe::8358071": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "The role focuses on product integration, financial partner operations, and software reliability/support for card issuing rather than core infrastructure automation, Kubernetes, or SRE/platform engineering. Additionally, the location is Toronto, which is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "ed64775495b4e0f382286e299cb9babea6028db5c80f2340a7baa025efd8739d",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342854+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692286+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role focuses on product integration, financial partner operations, and software reliability/support for card issuing rather than core infrastructure automation, Kubernetes, or SRE/platform engineering. Additionally, the location is Toronto, which is outside the candidate's enabled regions.",
       "signature": "d601d55704fb711402c2539ad7da85f4e20169d2570f0f539998090dca6d60c5"
     },
     "Stripe::8360332": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Technical Operations / Integration Reliability Engineer position focusing on partner integrations, merchant support, and business-hours troubleshooting rather than core DevOps, SRE, or platform engineering infrastructure automation. Additionally, the location is Toronto, which is outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "8ed7a39eec6028dc4baa2b6500122799a8f14600190ef228a7dcecb638bcd1b4",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342838+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692269+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a Technical Operations / Integration Reliability Engineer position focusing on partner integrations, merchant support, and business-hours troubleshooting rather than core DevOps, SRE, or platform engineering infrastructure automation. Additionally, the location is Toronto, which is outside the candidate's enabled regions.",
       "signature": "ffdde2bd0906adbdf5fcf76fa7b3bc2f2d250acd6637a3dcf511f86d4820151a"
     },
     "Stripe::8406660": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is an Integration Reliability Engineer focusing on financial partner integrations, payments tech operations, and application-level reporting rather than core infrastructure, Kubernetes, or DevOps/SRE platform engineering. Furthermore, the location (Toronto) is outside the enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "98e5277dec45a31f70a4b8594f82c923b95d7723aeffd9c88172c44f7defc829",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342820+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692241+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is an Integration Reliability Engineer focusing on financial partner integrations, payments tech operations, and application-level reporting rather than core infrastructure, Kubernetes, or DevOps/SRE platform engineering. Furthermore, the location (Toronto) is outside the enabled regions.",
       "signature": "43f87de6e58f7a9bba90bb0788dbc3531b86c61d6d1dbacdd218eff009da9782"
     },
     "Stripe::8414532": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role focuses heavily on software engineering for a workflow engine (asynchronous execution, building client SDKs, contributing to open-source frameworks like Temporal) rather than dedicated DevOps, SRE, or platform infrastructure automation. Additionally, the location is Seattle, WA, which is outside the enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "0048184694f7d43756d3fb1da309cd4df43a2e133044c038964ae03781dca8b2",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342791+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692207+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role focuses heavily on software engineering for a workflow engine (asynchronous execution, building client SDKs, contributing to open-source frameworks like Temporal) rather than dedicated DevOps, SRE, or platform infrastructure automation. Additionally, the location is Seattle, WA, which is outside the enabled regions.",
       "signature": "1da713852162d442ed8836488aa8c0c26150dc0737ef6aa16f000f7679de267b"
     },
     "Stripe::8429801": {
-      "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Technical Operations / Integration Reliability Engineer position focusing on fraud detection systems, stakeholder communication, and application-level code fixes in Ruby and Java, rather than core DevOps, SRE, or infrastructure platform engineering. Additionally, the location is Toronto, which is outside the enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "b43fac9cc6750f469b8070eab0d3dc01f429c75864ee1148091d2cd2478c8cc5",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.342804+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-14T14:16:36.692224+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a Technical Operations / Integration Reliability Engineer position focusing on fraud detection systems, stakeholder communication, and application-level code fixes in Ruby and Java, rather than core DevOps, SRE, or infrastructure platform engineering. Additionally, the location is Toronto, which is outside the enabled regions.",
       "signature": "b04b8bf98895a878d8c3eeb4759359d3af271d098a74b34e96a2f80549cfcabb"
     },
     "Sumo Logic::8349107": {
@@ -11520,20 +12272,20 @@
     },
     "Trivago::8937373002": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "1c10ee6fc93d1682db6d1ad92e2519f0563e4a5ef0aae317fc065bb42c45a53c",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343040+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692469+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Heuristic matching rejected this role",
       "signature": "47b3c65e7c5be89c29bceb050596aa17998e60e1c0ff246fe47b3325eafae127"
     },
     "Trivago::8963712002": {
       "ai_assessment": {},
-      "at": "2026-12-06T21:19:10+00:00",
+      "at": "2026-12-07T14:16:36+00:00",
       "jd_hash": "b1b84da4b9356a4dfe748031f82499da29289cadf82b48f210110dedaf1de906",
       "mode": "heuristic",
-      "next_review_at": "2026-12-07T03:19:10.343021+00:00",
+      "next_review_at": "2026-12-07T20:16:36.692448+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Heuristic matching rejected this role",
       "signature": "988cc0c966845c9921eb1d43be5447cac6ffb419580a6173561418a2a549ccd3"
