@@ -428,6 +428,49 @@
         "url": "https://www.amazon.jobs/en/jobs/10622224/systems-development-engineer-amazon-foundational-security-services"
       }
     },
+    "Amazon::10623096": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a solid DevOps/Platform engineering position focused on AWS, Kubernetes, Terraform, and CI/CD automation. However, the location is Swansea, Wales, which falls outside the candidate's enabled regions (India, UAE, Europe), making location the only constraint.",
+        "ai_relevance": "relevant",
+        "ai_score": 85,
+        "company": "Amazon",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "CI/CD",
+            "EKS",
+            "Infrastructure As Code",
+            "Jenkins",
+            "Kubernetes",
+            "Pipeline",
+            "Terraform",
+            "AWS"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "10623096",
+        "location": "Swansea, Wales, GBR",
+        "posted_ts": 1796688000.0,
+        "seniority": "",
+        "tier": "FAANG (incl. Dubai/EU hubs)",
+        "title": "DevOps Engineer, Veeqo, vq-devops-team",
+        "url": "https://www.amazon.jobs/en/jobs/10623096/devops-engineer-veeqo-vq-devops-team"
+      }
+    },
     "Anthropic::5442048008": {
       "channels": [
         "telegram",
@@ -1006,6 +1049,49 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8657553002"
       }
     },
+    "Elastic::8457046": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a strong platform infrastructure and SRE role focusing on distributed systems, multi-cloud platforms, Kubernetes, and infrastructure-as-code using Terraform and Go/Python. The candidate has 6 years of experience, aligning well with the requirement of 5+ years, and matches the tech stack and preferred remote/India location options.",
+        "ai_relevance": "relevant",
+        "ai_score": 90,
+        "company": "Elastic",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Ansible",
+            "Argocd",
+            "Configuration Management",
+            "Gitops",
+            "Helm",
+            "Internal Developer Platform",
+            "Kubernetes",
+            "Platform Engineering",
+            "Terraform"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "8457046",
+        "location": "Australia; India",
+        "posted_ts": 1796759043.0,
+        "seniority": "",
+        "tier": "Product · Remote",
+        "title": "Site Reliability Engineer, Platform Infrastructure",
+        "url": "https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046"
+      }
+    },
     "Freshworks::744000163810609": {
       "channels": [
         "telegram",
@@ -1112,6 +1198,39 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/101515072089531078-staff-forward-deployed-engineer-google-cloud"
       }
     },
+    "Google::139786798740972230": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 40,
+        "company": "Google",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 0,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "139786798740972230",
+        "location": "India",
+        "posted_ts": 0.0,
+        "seniority": "",
+        "tier": "FAANG (SSR HTML, best-effort)",
+        "title": "Software Engineer Ml Infrastructure Phd Early Career 2027",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/139786798740972230-software-engineer-ml-infrastructure-phd-early-career-2027"
+      }
+    },
     "Google::142604903951278790": {
       "channels": [
         "telegram",
@@ -1196,6 +1315,39 @@
         "tier": "FAANG (SSR HTML, best-effort)",
         "title": "Forward Deployed Engineer Iii Data Cloud Google Cloud",
         "url": "https://www.google.com/about/careers/applications/jobs/results/77673605550219974-forward-deployed-engineer-iii-data-cloud-google-cloud"
+      }
+    },
+    "Google::86512780315632326": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 20,
+        "company": "Google",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 0,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "86512780315632326",
+        "location": "India",
+        "posted_ts": 0.0,
+        "seniority": "",
+        "tier": "FAANG (SSR HTML, best-effort)",
+        "title": "Ai Outcome Customer Engineer Forward Deployed Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/86512780315632326-ai-outcome-customer-engineer-forward-deployed-engineering"
       }
     },
     "Google::88150233376006854": {
@@ -1566,6 +1718,43 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802523"
       }
     },
+    "J.P. Morgan::210803790": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role involves infrastructure platforms, Kubernetes, Python development, and automation in Bengaluru, aligning well with the candidate's skills and location preferences.",
+        "ai_relevance": "relevant",
+        "ai_score": 80,
+        "company": "J.P. Morgan",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "CI/CD",
+            "Kubernetes"
+          ],
+          "monitoring_only": false,
+          "score": 53,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "210803790",
+        "location": "Bengaluru, Karnataka, India",
+        "posted_ts": 1796688000.0,
+        "seniority": "Lead",
+        "tier": "Finance GCC · Mumbai HQ",
+        "title": "Lead Software Engineer - Python & Kubernetes/Cloud Foundry",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803790"
+      }
+    },
     "J.P. Morgan::210809543": {
       "channels": [
         "telegram",
@@ -1807,6 +1996,46 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811930"
       }
     },
+    "J.P. Morgan::210812563": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role involves core infrastructure engineering, hybrid cloud platforms, automation, and reliability responsibilities matching candidate competencies.",
+        "ai_relevance": "relevant",
+        "ai_score": 85,
+        "company": "J.P. Morgan",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Ansible",
+            "Automation",
+            "Infrastructure As Code",
+            "Jenkins",
+            "Terraform",
+            "AWS"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "210812563",
+        "location": "Hyderabad, Telangana, India",
+        "posted_ts": 1796688000.0,
+        "seniority": "Lead",
+        "tier": "Finance GCC · Mumbai HQ",
+        "title": "Lead Infrastructure Engineer- SRE",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812563"
+      }
+    },
     "J.P. Morgan::210814290": {
       "channels": [
         "telegram",
@@ -1839,6 +2068,47 @@
         "tier": "Finance GCC · Mumbai HQ",
         "title": "Infrastructure Engineer III - Professional Services",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814290"
+      }
+    },
+    "J.P. Morgan::210814306": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role involves core DevOps, infrastructure automation, AWS, EKS, Terraform, and CI/CD operations matching the candidate profile. Location in Bengaluru, India is allowed.",
+        "ai_relevance": "relevant",
+        "ai_score": 85,
+        "company": "J.P. Morgan",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Argocd",
+            "Automation",
+            "CI/CD",
+            "EKS",
+            "Jenkins",
+            "Terraform",
+            "AWS"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "210814306",
+        "location": "Bengaluru, Karnataka, India",
+        "posted_ts": 1796774400.0,
+        "seniority": "",
+        "tier": "Finance GCC · Mumbai HQ",
+        "title": "Software Engineer III - DevOps Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814306"
       }
     },
     "Mastercard::R-294727": {
@@ -1898,6 +2168,42 @@
         "tier": "MANGO GCC (Phenom PCSX API)",
         "title": "Security Researcher - Cybersecurity Infrastructure Engineer",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557078669"
+      }
+    },
+    "Microsoft::1970393557107718": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role is a Senior SRE position focused on cloud service reliability, automation, telemetry, and distributed systems within Microsoft's Azure Data team. The location in Bangalore is allowed, and the experience requirement (6+ years) matches the candidate's background.",
+        "ai_relevance": "relevant",
+        "ai_score": 85,
+        "company": "Microsoft",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "Azure"
+          ],
+          "monitoring_only": false,
+          "score": 41,
+          "tier": "🟡 Moderate fit"
+        },
+        "id": "1970393557107718",
+        "location": "India, Karnataka, Bangalore",
+        "posted_ts": 1796800001.0,
+        "seniority": "Senior",
+        "tier": "MANGO GCC (Phenom PCSX API)",
+        "title": "Senior Site Reliability Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557107718"
       }
     },
     "Microsoft::1970393557114738": {
@@ -2244,6 +2550,44 @@
         "url": "https://jobs.lever.co/paytm/36c5d486-c953-401f-a5eb-5689ad86f373"
       }
     },
+    "Perplexity::886f4ab3-e691-45ed-b2db-069edf6f5413": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role focuses on GPU cluster infrastructure, Kubernetes orchestration, and self-serve ML platform engineering, aligning well with the candidate's skills and preferences. The location matches London, which is within the enabled European region.",
+        "ai_relevance": "relevant",
+        "ai_score": 85,
+        "company": "Perplexity",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Kubernetes",
+            "Provisioning",
+            "AWS",
+            "GCP"
+          ],
+          "monitoring_only": false,
+          "score": 50,
+          "tier": "🟡 Moderate fit"
+        },
+        "id": "886f4ab3-e691-45ed-b2db-069edf6f5413",
+        "location": "San Francisco; Remote (United States); London; Toronto; Seattle; New York City; Dublin",
+        "posted_ts": 1793155650.783,
+        "seniority": "Staff",
+        "tier": "AI search · Blr/London",
+        "title": "Member of Technical Staff (Software Engineer, GPU Cluster Infrastructure)",
+        "url": "https://jobs.ashbyhq.com/Perplexity/886f4ab3-e691-45ed-b2db-069edf6f5413"
+      }
+    },
     "PhonePe::1000000000006617": {
       "channels": [
         "telegram",
@@ -2412,6 +2756,128 @@
         "tier": "Fintech · Blr",
         "title": "Site Reliability Engineer (4 to 8 Years) - Azure",
         "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008047"
+      }
+    },
+    "PhonePe::1000000000008126": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role is a Site Reliability Engineer focusing on infrastructure reliability, Linux administration, and automation, aligning well with the candidate's core SRE and DevOps profile within the allowed location of Bengaluru, India.",
+        "ai_relevance": "relevant",
+        "ai_score": 85,
+        "company": "PhonePe",
+        "country_code": "in",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "Configuration Management",
+            "Container"
+          ],
+          "monitoring_only": false,
+          "score": 57,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "1000000000008126",
+        "location": "Bengaluru, Karnataka, India",
+        "posted_ts": 1796711626.067,
+        "seniority": "",
+        "tier": "Fintech · Blr",
+        "title": "Site Reliability Engineer - 4 to 8 years",
+        "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008126"
+      }
+    },
+    "PhonePe::1000000000008138": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "above_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role focuses heavily on AWS infrastructure operations, SRE duties, Linux administration, and automation, making it a good fit despite the candidate having slightly more years of experience than the maximum stated range.",
+        "ai_relevance": "relevant",
+        "ai_score": 80,
+        "company": "PhonePe",
+        "country_code": "in",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Ansible",
+            "Automation",
+            "Configuration Management",
+            "Container",
+            "Docker",
+            "AWS"
+          ],
+          "monitoring_only": false,
+          "score": 93,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "1000000000008138",
+        "location": "Bengaluru, Karnataka, India",
+        "posted_ts": 1796722180.324,
+        "seniority": "",
+        "tier": "Fintech · Blr",
+        "title": "Site Reliability Engineer - AWS (1 to 4 Years) - Bangalore",
+        "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008138"
+      }
+    },
+    "PhonePe::1000000000008144": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role involves site reliability engineering, distributed infrastructure management, and automation, aligning well with the candidate's core SRE and infrastructure expertise.",
+        "ai_relevance": "relevant",
+        "ai_score": 85,
+        "company": "PhonePe",
+        "country_code": "in",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Ansible",
+            "Automation",
+            "Configuration Management",
+            "Docker",
+            "Provisioning",
+            "AWS",
+            "Azure",
+            "GCP"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "1000000000008144",
+        "location": "Bengaluru, Karnataka, India",
+        "posted_ts": 1796722282.389,
+        "seniority": "",
+        "tier": "Fintech · Blr",
+        "title": "Site Reliability Engineer - Big Data (1 to 3 Years)",
+        "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008144"
       }
     },
     "Salesforce::JR346752": {
@@ -2665,6 +3131,49 @@
         "tier": "Finance GCC · Hyd/Blr",
         "title": "Lead Specialty Software Engineer - SRE, DevOps, Agentic AI, Python",
         "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/Lead-Specialty-Software-Engineer---SRE--DevOps--Agentic-AI--Python_R-588758"
+      }
+    },
+    "Zeta::4348c6d2-1d2e-487e-ba16-ea48881de935": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The job description is for a Site Reliability Engineer focusing on Kubernetes, CI/CD, service mesh, infrastructure as code, and observability at Zeta. This matches the candidate's core SRE and platform engineering background. The location is Mumbai, which is explicitly allowed.",
+        "ai_relevance": "relevant",
+        "ai_score": 90,
+        "company": "Zeta",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Ansible",
+            "CI/CD",
+            "Configuration Management",
+            "Infrastructure As Code",
+            "Kubernetes",
+            "Terraform",
+            "AWS",
+            "Azure",
+            "GCP"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "4348c6d2-1d2e-487e-ba16-ea48881de935",
+        "location": "Mumbai",
+        "posted_ts": 1796805525.473,
+        "seniority": "",
+        "tier": "Fintech · Blr/Mum",
+        "title": "Site Reliability Engineer- II",
+        "url": "https://jobs.lever.co/zeta/4348c6d2-1d2e-487e-ba16-ea48881de935"
       }
     },
     "Zeta::4dfd3df1-9520-4e20-9b9b-3a1fa80ad323": {
@@ -3658,6 +4167,23 @@
       "reason": "The role is a Senior Systems Development Engineer for Route 53 located in Sydney, Australia, with a strict requirement for Australian citizenship and a government security clearance, whereas the candidate is based in India/UAE/Europe regions and does not fit the location/clearance criteria.",
       "signature": "3a65677cca5f6be5575a61c726beaf0593ff39774ae241023d0700aa0b48abdd"
     },
+    "Amazon::10602310": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a Product Manager role (Sr Product Manager, Technical, AWS Forward Deployed Engineering), which focuses on product management, customer discovery, scoping, and roadmap ownership rather than hands-on DevOps, SRE, or infrastructure engineering responsibilities.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "277aea33d2580577fd74f949136e8e2f3368001c05f51f922d51a2cf008e2e71",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119804+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This is a Product Manager role (Sr Product Manager, Technical, AWS Forward Deployed Engineering), which focuses on product management, customer discovery, scoping, and roadmap ownership rather than hands-on DevOps, SRE, or infrastructure engineering responsibilities.",
+      "signature": "b799c39da754aee2ba8a98a23e75488cdd6cf275a856541d6d2351bcfdd4abe0"
+    },
     "Amazon::10602932": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -3752,6 +4278,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "This is a Product Manager role, not an infrastructure engineering, DevOps, or SRE role. Furthermore, the location is Melbourne, Australia, which falls outside the candidate's enabled regions.",
       "signature": "70848827dbcd830536fe2afa50e5204f9541a5135c1ae44667768edc59d57c87"
+    },
+    "Amazon::10609081": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "above_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role is a Principal-level Forward Deployed Engineering position requiring extensive executive-level engagement, software architecture leadership, and a Principal engineering background that exceeds the candidate's experience level.",
+        "ai_relevance": "relevant",
+        "ai_score": 45
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "11fa638cd08eab934fc447fb4c6d2336a41e6eda0f7baddf7fd7572495218148",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119827+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The role is a Principal-level Forward Deployed Engineering position requiring extensive executive-level engagement, software architecture leadership, and a Principal engineering background that exceeds the candidate's experience level.",
+      "signature": "7b0b936a47566aba680d4655369cb22c78147e9129834ccc91504ace596fa3f9"
     },
     "Amazon::10609758": {
       "ai_assessment": {
@@ -4296,6 +4839,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "This Forward Deployed Engineer role is heavily customer-facing, applications-focused, and software-engineering/AI-prompt-centric rather than focused on infrastructure automation, Kubernetes, or SRE platform engineering. Additionally, the candidate falls below the explicit 8+ years experience requirement.",
       "signature": "9b5f14fb5bc772bb0296f69ceba58796dbff4c0f3cf98e6bbb7fdd39411b14f4"
+    },
+    "Anthropic::5392856008": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "This role is focused on Salesforce administration DevOps, GTM systems, and internal enterprise/business tools rather than core cloud infrastructure, Kubernetes, or SRE work. Additionally, the location is restricted to US offices, which conflicts with the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 30
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "8bb224be5ddbfe393befeebe8d8a5e1024e509ff4d0d1c0f40ade9f4d5acee30",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119620+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This role is focused on Salesforce administration DevOps, GTM systems, and internal enterprise/business tools rather than core cloud infrastructure, Kubernetes, or SRE work. Additionally, the location is restricted to US offices, which conflicts with the candidate's enabled regions.",
+      "signature": "8eaf7251daf1d02a5ca8bda8cac3430a16f1022e57abc98db8960403a2b1665a"
     },
     "Anthropic::5396384008": {
       "ai_assessment": {
@@ -5045,6 +5605,23 @@
       "reason": "This is a customer-facing Value Engineer/Forward Deployed Business Consulting role focused on business process mining and SaaS sales, not an infrastructure, SRE, or DevOps engineering role.",
       "signature": "a37c4a9d41b5870af7639fc28b659c5145a75fc49978078a488a8033a7e3eaa9"
     },
+    "Celonis::8229623003": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This Forward Deployed Engineer role is focused on value engineering, consulting, business process transformation, and pre-sales rather than infrastructure automation, Kubernetes, or platform engineering. Additionally, it requires native-level German proficiency.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "8a775d05ca6d75ebf1a8cf7af08984a138f30b85c8c6889990fc2139260de28d",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119893+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This Forward Deployed Engineer role is focused on value engineering, consulting, business process transformation, and pre-sales rather than infrastructure automation, Kubernetes, or platform engineering. Additionally, it requires native-level German proficiency.",
+      "signature": "9a9c0c8ce016436c61e150b32843f0863b860c22d180414434d02f2e944859ff"
+    },
     "Citi::859038498233": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -5146,6 +5723,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Customer-facing technical support role (cases, SLAs, pre/post-sales, docs) for ClickHouse/Langfuse, not infrastructure automation; the candidate prefers automation over pure support. EMEA location is allowed; no overall experience requirement is stated.",
       "signature": "806edcd53508decd63bfd661dfa3ccb36b857c23619e033575ef04903762f72c"
+    },
+    "ClickHouse::c90e381e-b407-42c7-ae1b-6d2af457ced9": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Forward Deployed Engineer focusing on database consulting, customer migrations, and heavy SQL work in Japan, requiring fluent Japanese, which is outside the candidate's target regions and preferences.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 30
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "09ef20785f9e7de21a470e1f47e9c88f621a93f37faddf38d18cc567c5c7db42",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119597+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The role is a Forward Deployed Engineer focusing on database consulting, customer migrations, and heavy SQL work in Japan, requiring fluent Japanese, which is outside the candidate's target regions and preferences.",
+      "signature": "0daa70046e1107273f940de177ad294d5e3124ba4d832602dbec647b110171d0"
     },
     "ClickHouse::caf49f06-ed35-4637-9372-f4df114e852f": {
       "ai_assessment": {
@@ -5657,6 +6251,23 @@
       "reason": "The role focuses on software engineering for CI systems and developer tooling requiring strong TypeScript proficiency, rather than standard DevOps, SRE, or cloud infrastructure operations. Additionally, the location is Lisbon, Portugal, which does not match the candidate's enabled regions.",
       "signature": "dddf474def2c71fc753b22956e42d0c48326ca9dccc11e93104a8460da5f2a6d"
     },
+    "Cloudflare::8456958": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is for a Senior Systems/Backend Engineer focused on product features (Zaraz, tag gateways, Go, Rust, TypeScript, web tagging ecosystem) rather than core infrastructure, SRE, or platform engineering. Additionally, the location is listed as Lisbon or London, which falls outside the candidate's enabled regions (India, UAE, Europe - excluding Portugal/UK per specific preferences/mappings).",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "611039f933fd02db4b39cd3227fb53ba2df5009cc80503fb7ae3a2476e883e76",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119522+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The role is for a Senior Systems/Backend Engineer focused on product features (Zaraz, tag gateways, Go, Rust, TypeScript, web tagging ecosystem) rather than core infrastructure, SRE, or platform engineering. Additionally, the location is listed as Lisbon or London, which falls outside the candidate's enabled regions (India, UAE, Europe - excluding Portugal/UK per specific preferences/mappings).",
+      "signature": "605ac5af5a209b25c0bf6367fb09b2c77a38333517de774a4ba2647893cb6673"
+    },
     "Cohere::031c2335-db85-4265-8a88-a54b911be36a": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -5673,6 +6284,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "This is a software/applied AI engineering role focused on building LLM-based agentic workflows, customer solutions, and full-stack features, rather than a DevOps, SRE, or infrastructure platform role. Additionally, it requires Korean language fluency and is located in Korea.",
       "signature": "66eeea650419ea3064baa816d3f518f1957f00bc9b4ea79c7b701869fe9c089a"
+    },
+    "Cohere::1dfe3a84-7870-4f3c-a342-f921847288c8": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a Technical Program Manager (TPM) role focused on capacity planning and project management rather than a hands-on DevOps, SRE, or infrastructure engineering role. Additionally, the location is restricted to North America/East Coast and GMT zones, which falls outside the candidate's enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "d02399fdff6de48d2bae4cee9b68e46368b7b136235f98e63abbc7048329d5c5",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119644+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This is a Technical Program Manager (TPM) role focused on capacity planning and project management rather than a hands-on DevOps, SRE, or infrastructure engineering role. Additionally, the location is restricted to North America/East Coast and GMT zones, which falls outside the candidate's enabled regions.",
+      "signature": "c7f73bef9acf617bb72a808d79e66b50e69a1c63f568721fea6d6db464656e71"
     },
     "Cohere::41f23dad-9da2-451a-bd1e-a1800437cb64": {
       "ai_assessment": {
@@ -6885,6 +7513,23 @@
       "reason": "This is an AI Forward Deployed Engineering role focused on data science, GenAI application development, ML libraries (PyTorch, LangChain), and customer-facing professional services rather than core infrastructure automation, Kubernetes, or SRE/platform engineering. Furthermore, the location is Stockholm, Sweden, which is outside the candidate's enabled regions.",
       "signature": "cb300c86780e74288078439a9a9ecfe6efbb94cb9374589688d69cd68abe0636"
     },
+    "Databricks::8931449002": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a customer-facing data science and AI application development role focusing on ML/GenAI tools (LangChain, HuggingFace, PyTorch) rather than infrastructure automation, DevOps, or SRE platform work. Additionally, it requires US citizenship and government clearance in Maryland, Virginia, or Washington, D.C., which violates the candidate's location and eligibility criteria.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "646aec1bc41d97b0db15e15574a5995cc43e94dd81eb22b2e800823f125085d1",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119565+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The role is a customer-facing data science and AI application development role focusing on ML/GenAI tools (LangChain, HuggingFace, PyTorch) rather than infrastructure automation, DevOps, or SRE platform work. Additionally, it requires US citizenship and government clearance in Maryland, Virginia, or Washington, D.C., which violates the candidate's location and eligibility criteria.",
+      "signature": "13dc23f535e608d4e33ad714ccf147d2bea4af197d7021d0c48ae41144219a1e"
+    },
     "Databricks::8934111002": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -7013,6 +7658,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Applied scientist role focused on LLM post-training data methodology and agent evaluation, not infrastructure automation; requires PhD/MS-level research. Paris, France is not among the enabled locations (Europe list excludes France). Stated 6+ years is within band.",
       "signature": "406d8147ac027677bc51bf9976a3ccbc8cf394afa967f6cf052b383120272bbc"
+    },
+    "Datadog::8462830": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a great SRE match, but the location is Paris, France which is outside the candidate's allowed regions.",
+        "ai_relevance": "relevant",
+        "ai_score": 60
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "1fdd4e2a46eed3f5cdde6d0b06617a58377b7d5326c005a9298c3122bf942cb6",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119665+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The role is a great SRE match, but the location is Paris, France which is outside the candidate's allowed regions.",
+      "signature": "e7caa3514e16e7fe1a46257e894596eb8943aab4870878a8bd83b3f8b3e58589"
     },
     "Deliveroo::8206345": {
       "ai_assessment": {
@@ -8021,17 +8683,34 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "The role is strictly a Senior Network Engineer position focusing on physical network infrastructure, LAN/WAN/WLAN, switches, routers, and firewalls. This does not align with the candidate's core DevOps, SRE, and platform/Kubernetes skill set.",
+        "ai_note": "The position is a Senior Network Engineer role focusing heavily on physical data center, LAN/WAN, WLAN, and hardware provisioning, whereas the candidate is specialized in DevOps, SRE, and Cloud/Platform Engineering.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 30
       },
-      "at": "2026-12-08T05:20:58+00:00",
+      "at": "2026-12-09T21:45:06+00:00",
       "jd_hash": "856ac2d45d68d22183ce8ea39973bb810a166e0177fe279f7aaa672b93c50035",
       "mode": "ai",
-      "next_review_at": "2026-12-15T05:20:58.819155+00:00",
+      "next_review_at": "2026-12-16T21:45:06.119914+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is strictly a Senior Network Engineer position focusing on physical network infrastructure, LAN/WAN/WLAN, switches, routers, and firewalls. This does not align with the candidate's core DevOps, SRE, and platform/Kubernetes skill set.",
-      "signature": "d35eac99ab87e5a16468474e47fba4ab33f173004c13fc006f761de93fc9d9cb"
+      "reason": "The position is a Senior Network Engineer role focusing heavily on physical data center, LAN/WAN, WLAN, and hardware provisioning, whereas the candidate is specialized in DevOps, SRE, and Cloud/Platform Engineering.",
+      "signature": "1378b591a45b89675189839a59b6e8c5c82095ab06f4baeed06c7f3d2d1d9624"
+    },
+    "HighRadius::8228441003": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role is a customer-facing Forward Deployed Engineer focused on configuring financial AI agents, data analysis, and ERP integrations rather than infrastructure automation, Kubernetes, or platform engineering.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "40a2cd7c002275539fb6b65a5be82b20f4517b61efc3fb86588d21f1365e452f",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119765+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The role is a customer-facing Forward Deployed Engineer focused on configuring financial AI agents, data analysis, and ERP integrations rather than infrastructure automation, Kubernetes, or platform engineering.",
+      "signature": "bc0bb6fb97e9788828ed70b4f76d270a3979a982b7b26fc28b971b2629a04eb4"
     },
     "InMobi::8420110": {
       "ai_assessment": {
@@ -8610,6 +9289,40 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "The role is strictly focused on Microsoft Hyper-V, Windows Server administration, and WSFC virtualization infrastructure, which does not match the candidate's cloud-native Kubernetes, GCP, and AI/ML platform expertise. Additionally, the job location in Buenos Aires, Argentina, is outside the candidate's enabled regions.",
       "signature": "3bf9c0c02a9f47d84afbb738057d62493341e6c1f7922030f5c9e5215b1ffa82"
+    },
+    "J.P. Morgan::210813270": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role matches SRE and infrastructure automation requirements, but the job location is in Buenos Aires, Argentina, which falls outside the candidate's enabled regions (India, UAE, Europe).",
+        "ai_relevance": "relevant",
+        "ai_score": 45
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "7fa3a48c2384560b8c633921e03bcf46021719be18eebb406432e0620efe2096",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119935+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The role matches SRE and infrastructure automation requirements, but the job location is in Buenos Aires, Argentina, which falls outside the candidate's enabled regions (India, UAE, Europe).",
+      "signature": "dda1fd7195f1c53727ea2f705e0115c0294ee4c39f1af0697d915c5e48f2b5b8"
+    },
+    "J.P. Morgan::210813914": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role focuses heavily on proprietary enterprise contact center and voice recording technologies (NICE NTR-X, Verint, VoIP) rather than core infrastructure automation, Kubernetes, or modern cloud-native platform engineering.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 30
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "d502596f0fa370b2180d78ba31e21a770fe188fe8bb55701c7bfd6a08577a028",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119954+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The role focuses heavily on proprietary enterprise contact center and voice recording technologies (NICE NTR-X, Verint, VoIP) rather than core infrastructure automation, Kubernetes, or modern cloud-native platform engineering.",
+      "signature": "65bb2b459f5422559c05b9b55c9e4daf6b45b16c2a8aa6f5ea508a920f8696c5"
     },
     "Mastercard::R-277889": {
       "ai_assessment": {
@@ -9836,6 +10549,74 @@
       "reason": "DevSecOps automation role (Terraform, cloud, security scanning) is relevant, and 10+ years is within the 11-year max. However, it requires being on U.S. soil, U.S. person status and an active TS/SCI clearance in Washington, DC, which is outside India, UAE and Europe.",
       "signature": "8f1c9bff765e01b4243121f988a2f59d1567470116cc374e790f850d96f4d871"
     },
+    "Okta::8458121": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a relevant Staff Site Reliability Engineer position focusing on AWS, Terraform, Kubernetes, and secure cloud environments. However, it requires U.S. soil status and U.S. Security Clearance, which conflicts with the candidate's enabled regions (India, UAE, Europe).",
+        "ai_relevance": "relevant",
+        "ai_score": 40
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "f3fdee5678df29e21538cbd09091f5fbf43f41cbc08d53f0bf8676efa72d46d7",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119745+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The role is a relevant Staff Site Reliability Engineer position focusing on AWS, Terraform, Kubernetes, and secure cloud environments. However, it requires U.S. soil status and U.S. Security Clearance, which conflicts with the candidate's enabled regions (India, UAE, Europe).",
+      "signature": "4417a0e5a679a64d44b26122fc493c083a02385f76405da3c71b7b26ff309e73"
+    },
+    "Okta::8464073": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a Sr Site Reliability Engineer focusing on federal/air-gapped AWS environments requiring U.S. Person status, which conflicts with the candidate's location and citizenship requirements.",
+        "ai_relevance": "relevant",
+        "ai_score": 40
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "2f1850f35ff6b6ea3ff67421ff46abbfdb6c90c3987ba871a3510d3ef24f5721",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119707+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The role is a Sr Site Reliability Engineer focusing on federal/air-gapped AWS environments requiring U.S. Person status, which conflicts with the candidate's location and citizenship requirements.",
+      "signature": "16c6a7fce899c567da423404624ab56068d32f0ea49782fcf3b8b86ace37a030"
+    },
+    "Okta::8464418": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is a relevant Staff SRE position focusing on cloud infrastructure and Kubernetes, but the candidate location (India/UAE/Europe) does not match the mandatory U.S. soil and U.S. security clearance requirements for this Federal-focused role based in Washington D.C.",
+        "ai_relevance": "relevant",
+        "ai_score": 40
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "eaa176b6467368ed61ba4fdbb96461b1b64a1f05e666eacaf3fd0ec2daaca2d0",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119725+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The role is a relevant Staff SRE position focusing on cloud infrastructure and Kubernetes, but the candidate location (India/UAE/Europe) does not match the mandatory U.S. soil and U.S. security clearance requirements for this Federal-focused role based in Washington D.C.",
+      "signature": "a082cd4b09b4344f1d1ca7783c28fd1e1005d6562a21352daf6dd201b1d42cab"
+    },
+    "Okta::8469682": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "above_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a Principal Data Platform Engineer role focused on data lakehouse architecture, data pipelines, and analytics infrastructure rather than core SRE, platform, or infrastructure engineering. Furthermore, the role requires 12+ years of experience, which exceeds the candidate's 6 years.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "6856bdbf0ab4240db379a98e9924fa3443abc56404e788ffad736f400ff6e364",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119685+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This is a Principal Data Platform Engineer role focused on data lakehouse architecture, data pipelines, and analytics infrastructure rather than core SRE, platform, or infrastructure engineering. Furthermore, the role requires 12+ years of experience, which exceeds the candidate's 6 years.",
+      "signature": "c21b5fcf4bf206a534695401cb27519731f5d025d85a466e08fc1da05025774b"
+    },
     "OpenAI::00207abc-49b7-465c-a219-f7c1140f8047": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -10839,23 +11620,6 @@
       "reason": "The job description is an excellent match for a Senior SRE/Cloud Infrastructure role with deep AWS, Kubernetes, and Terraform responsibilities. However, the location is restricted to the United States (San Francisco, Seattle, New York City, or US Remote), whereas the candidate's enabled regions are India, UAE, and Europe.",
       "signature": "5c2f23d361e7e87c2366ec71c477683faeb3dac0521570767606a1ea9593dca5"
     },
-    "Perplexity::886f4ab3-e691-45ed-b2db-069edf6f5413": {
-      "ai_assessment": {
-        "ai_decision": "reject",
-        "ai_experience_fit": "uncertain",
-        "ai_location_fit": "outside",
-        "ai_note": "The job description is for a GPU Cluster Infrastructure role located in San Francisco, Remote (US), Toronto, Seattle, and New York City, which is outside the candidate's enabled regions.",
-        "ai_relevance": "relevant",
-        "ai_score": 45
-      },
-      "at": "2026-12-06T21:19:10+00:00",
-      "jd_hash": "b0d8552598a30cb7f1d36b2ae5ef1db4b6f205aa718beb2b624eda351c682860",
-      "mode": "ai",
-      "next_review_at": "2026-12-13T21:19:10.341035+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The job description is for a GPU Cluster Infrastructure role located in San Francisco, Remote (US), Toronto, Seattle, and New York City, which is outside the candidate's enabled regions.",
-      "signature": "4be7d1fe0d798215af013b639b7dae733842fbf591b22829f97bbffb5a974b0f"
-    },
     "PhonePe::1000000000006623": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -10872,6 +11636,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "The role is an entry-level IT operations/support position focusing on patching, monitoring, and basic sysadmin tasks, which is below the senior platform and infrastructure automation expectations of the candidate.",
       "signature": "7a09e819fe33925f16dc47a7e4e7a83f2d2157498ea9643f9e2072491aca95e6"
+    },
+    "PhonePe::1000000000008132": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "above_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role requires 2 to 4 years of experience, but the candidate has 6 years, placing them above the specified band with drop_out_of_band enabled.",
+        "ai_relevance": "relevant",
+        "ai_score": 45
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "4ac2c7d3f1fbd81065e44c041707062f2a41f31a5a9dd0d6c835d5a5376a1b9a",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119450+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The role requires 2 to 4 years of experience, but the candidate has 6 years, placing them above the specified band with drop_out_of_band enabled.",
+      "signature": "37d08803fab4a555120bc7ebeafdd2cda918d6c21671953787b367a3049828ff"
     },
     "Rubrik::8273808": {
       "ai_assessment": {
@@ -12235,6 +13016,40 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "This is a customer-facing Forward Deployed Engineer role focused on Salesforce-specific products (Agentforce, Apex, LWC), application development, and integrations rather than core DevOps, Kubernetes, or infrastructure automation.",
       "signature": "f5e608d6ed29e6f6fef0593d6c1edfeba502d0e4eef6d462e681d93623496647"
+    },
+    "Salesforce::JR370703": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "below_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a software prototyping, customer-facing Forward Deployed Engineering role focused on AI applications and Salesforce tech rather than infrastructure automation, DevOps, or platform engineering. Furthermore, the location is in the US and the candidate's years of experience fall below the 8+ years minimum requirement.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "28202ae1cd39e547dc066003052ee8482b3a74c4196052caa7b53b0ab165dc03",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119871+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This is a software prototyping, customer-facing Forward Deployed Engineering role focused on AI applications and Salesforce tech rather than infrastructure automation, DevOps, or platform engineering. Furthermore, the location is in the US and the candidate's years of experience fall below the 8+ years minimum requirement.",
+      "signature": "2af61684dd3a35ad8a1076d8cd67de0ee49704f99b062e4cfab7584e852448d4"
+    },
+    "Salesforce::JR370705": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a forward-deployed software engineering and prototyping role focused on customer incubations and AI research application rather than infrastructure automation, Kubernetes, or platform engineering.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-09T21:45:06+00:00",
+      "jd_hash": "28202ae1cd39e547dc066003052ee8482b3a74c4196052caa7b53b0ab165dc03",
+      "mode": "ai",
+      "next_review_at": "2026-12-16T21:45:06.119849+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This is a forward-deployed software engineering and prototyping role focused on customer incubations and AI research application rather than infrastructure automation, Kubernetes, or platform engineering.",
+      "signature": "51e6dd8b75d2a3d727aec19fb8d106f96f1d96f0c3fe6402a81ccc28708d2b7b"
     },
     "Snowflake::467250b0-43bc-47aa-91d5-6312687e4097": {
       "ai_assessment": {
