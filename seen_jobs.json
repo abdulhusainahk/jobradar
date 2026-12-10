@@ -690,6 +690,48 @@
         "url": "https://citi.eightfold.ai/careers/job/859038617029"
       }
     },
+    "Citi::859038771929": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "company": "Citi",
+        "exp_note": "🎓 5+ yrs",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "AKS",
+            "Ansible",
+            "Automation",
+            "CI/CD",
+            "Cloudformation",
+            "Container",
+            "EKS",
+            "IaC",
+            "Infrastructure As Code",
+            "Jenkins",
+            "Kubernetes",
+            "Pipeline",
+            "Terraform"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "859038771929",
+        "location": "PUNE, Mahārāshtra, India",
+        "posted_ts": 1796860800.0,
+        "seniority": "Senior",
+        "tier": "Finance GCC · Chennai/Pune/Mum",
+        "title": "Senior DevOps and Infrastructure Analyst",
+        "url": "https://citi.eightfold.ai/careers/job/859038771929"
+      }
+    },
     "Citi::859038919215": {
       "channels": [
         "telegram",
@@ -4653,6 +4695,16 @@
       "reason": "The role is for a Systems Development Engineer in Sydney, Australia, which is outside the candidate's enabled regions of India, UAE, and Europe.",
       "signature": "c471228e5442a57d14ffd26bef8e3ee993f26e17d3b3d6bb1b344822333ae095"
     },
+    "Amazon::10625239": {
+      "ai_assessment": {},
+      "at": "2026-12-10T10:27:55+00:00",
+      "jd_hash": "ca0ca4f51db18eed2be33ed175b4558f0d05eefd6043c9130dd3c86f942274d6",
+      "mode": "heuristic",
+      "next_review_at": "2026-12-10T16:27:55.816799+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Heuristic matching rejected this role",
+      "signature": "97efe47f7ff224ccf13a2f8c8f4ec887baf802eecf6b8ee4097681d3982b5e01"
+    },
     "Amazon::3147063": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -7711,20 +7763,13 @@
       "signature": "30463e2541a4d64958e4e42502fb932869d81ca52f048ee4dec08903fd7dde5c"
     },
     "Deutsche Bank::R0423994": {
-      "ai_assessment": {
-        "ai_decision": "reject",
-        "ai_experience_fit": "uncertain",
-        "ai_location_fit": "allowed",
-        "ai_note": "Primarily a Java/GCP software development role (design, develop, unit-test applications, BigQuery/Dataproc). CI and Terraform/GKE are secondary, not infrastructure automation focus. Pune, India is allowed. Only a GCP tool-tenure minimum (4 years) is stated; overall experience is unstated.",
-        "ai_relevance": "irrelevant",
-        "ai_score": 25
-      },
-      "at": "2026-11-14T01:53:02+00:00",
-      "jd_hash": "cb7c86e165f0c28a90c23253701d08d07935c4d42b65299eedefafd5cf1a35c5",
-      "mode": "ai",
-      "next_review_at": "2026-11-21T01:53:02.121659+00:00",
+      "ai_assessment": {},
+      "at": "2026-12-10T10:27:55+00:00",
+      "jd_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "heuristic",
+      "next_review_at": "2026-12-10T16:27:55.817010+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Primarily a Java/GCP software development role (design, develop, unit-test applications, BigQuery/Dataproc). CI and Terraform/GKE are secondary, not infrastructure automation focus. Pune, India is allowed. Only a GCP tool-tenure minimum (4 years) is stated; overall experience is unstated.",
+      "reason": "Heuristic matching rejected this role",
       "signature": "aad36589cc0e4b76438bbf0e5746687c5db6a31807a4c28dfdd485fcdca24489"
     },
     "Deutsche Bank::R0424598": {
@@ -7745,20 +7790,13 @@
       "signature": "5e09d4cbd93659f37228ad07d3e0ccdfc2c5e16286340cfe7a9d0c6ef5b6059d"
     },
     "Deutsche Bank::R0425743": {
-      "ai_assessment": {
-        "ai_decision": "reject",
-        "ai_experience_fit": "within_band",
-        "ai_location_fit": "allowed",
-        "ai_note": "Primarily a Java software developer role (design, develop, unit test applications) with GCP data services; CI/Terraform/Kubernetes are secondary. 8+ years GCP is within the 11-year max; Pune, India is allowed.",
-        "ai_relevance": "irrelevant",
-        "ai_score": 25
-      },
-      "at": "2026-11-10T15:23:26+00:00",
+      "ai_assessment": {},
+      "at": "2026-12-10T10:27:55+00:00",
       "jd_hash": "6a316899c7bfb417d0d6764d52639f7e4a875cec4372c4d980b2605a81139b35",
-      "mode": "ai",
-      "next_review_at": "2026-11-17T15:23:26.374817+00:00",
+      "mode": "heuristic",
+      "next_review_at": "2026-12-10T16:27:55.816985+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Primarily a Java software developer role (design, develop, unit test applications) with GCP data services; CI/Terraform/Kubernetes are secondary. 8+ years GCP is within the 11-year max; Pune, India is allowed.",
+      "reason": "Heuristic matching rejected this role",
       "signature": "9c9bd8a0559eea0769742535a171448fc3511c184a5646496739d69754f8712b"
     },
     "Deutsche Bank::R0440448": {
@@ -7779,20 +7817,13 @@
       "signature": "67845430b2b1f3c6ed2f3fd28f08de6b5a4be405377d5987c6a937ec7b10c8ca"
     },
     "Deutsche Bank::R0441114": {
-      "ai_assessment": {
-        "ai_decision": "reject",
-        "ai_experience_fit": "uncertain",
-        "ai_location_fit": "outside",
-        "ai_note": "Strong DevOps/GCP/GKE/Terraform match, but the role is in Bucharest, Romania (hybrid, 40% remote), which is not among the enabled India, UAE or Europe locations. Overall experience is not stated.",
-        "ai_relevance": "relevant",
-        "ai_score": 30
-      },
-      "at": "2026-11-14T01:53:02+00:00",
+      "ai_assessment": {},
+      "at": "2026-12-10T10:27:55+00:00",
       "jd_hash": "4e38b937cdd509a4d771a49256b21845dcb28816e041db309b8b1962d26b1905",
-      "mode": "ai",
-      "next_review_at": "2026-11-21T01:53:02.121638+00:00",
+      "mode": "heuristic",
+      "next_review_at": "2026-12-10T16:27:55.816875+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Strong DevOps/GCP/GKE/Terraform match, but the role is in Bucharest, Romania (hybrid, 40% remote), which is not among the enabled India, UAE or Europe locations. Overall experience is not stated.",
+      "reason": "Heuristic matching rejected this role",
       "signature": "c56a6b2bab5d315552cfe21dd62816f9fa3886425a067944a5a72867523575e4"
     },
     "Deutsche Bank::R0441643": {
@@ -7811,6 +7842,16 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Madrid, Spain is not in the enabled locations (Spain isn't listed and EMEA isn't stated). The role is data-engineering heavy (Snowflake, dbt, Airflow, Python/Java pipelines) with only incidental Terraform, so it isn't a DevOps/SRE platform role. The 3+ years requirement fits.",
       "signature": "f76000b4ecd292f3a9b0bd1c6181786d44edf364b134730680e4d6807e21c5cf"
+    },
+    "Deutsche Bank::R0442717": {
+      "ai_assessment": {},
+      "at": "2026-12-10T10:27:55+00:00",
+      "jd_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "heuristic",
+      "next_review_at": "2026-12-10T16:27:55.816961+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Heuristic matching rejected this role",
+      "signature": "1bc32abbaa64efea5a3d0ea02fb7c0d5ca7db61726fd1252f6c82eb5b6a7e8ee"
     },
     "Deutsche Bank::R0446624": {
       "ai_assessment": {
@@ -7864,21 +7905,24 @@
       "signature": "516a6feda387ce6cb3a1bf0142da40a50416e88e123315de91e758a2f9044d19"
     },
     "Deutsche Bank::R0454144": {
-      "ai_assessment": {
-        "ai_decision": "reject",
-        "ai_experience_fit": "uncertain",
-        "ai_location_fit": "allowed",
-        "ai_note": "Frankfurt, Germany, which is within the enabled Europe region. The role is primarily data engineering: ETL/ELT pipelines, data modeling, BigQuery, Spark/Beam and Java/Python application coding. GCP IaC and platform operations are secondary. Overall experience is given only as 'several years' with no explicit minimum.",
-        "ai_relevance": "irrelevant",
-        "ai_score": 30
-      },
-      "at": "2026-11-04T17:47:10+00:00",
+      "ai_assessment": {},
+      "at": "2026-12-10T10:27:55+00:00",
       "jd_hash": "cff381c0d91907ea94991d5e83877f660d421e0ca3ae860208af6233a27798a5",
-      "mode": "ai",
-      "next_review_at": "2026-11-11T17:47:10.655613+00:00",
+      "mode": "heuristic",
+      "next_review_at": "2026-12-10T16:27:55.817028+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Frankfurt, Germany, which is within the enabled Europe region. The role is primarily data engineering: ETL/ELT pipelines, data modeling, BigQuery, Spark/Beam and Java/Python application coding. GCP IaC and platform operations are secondary. Overall experience is given only as 'several years' with no explicit minimum.",
-      "signature": "2c4017901587cd75d215916f1d5bb940a07b6b753d061c40d7972c47cd9a71cd"
+      "reason": "Heuristic matching rejected this role",
+      "signature": "578d9dae2665212bacfdd9f44143e2de884c295f661ae5b96c19d2ff1f3ca15a"
+    },
+    "Deutsche Bank::R0454204": {
+      "ai_assessment": {},
+      "at": "2026-12-10T10:27:55+00:00",
+      "jd_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "heuristic",
+      "next_review_at": "2026-12-10T16:27:55.816927+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Heuristic matching rejected this role",
+      "signature": "37d7c623784d13dc820f3c067ca78e1b2e8daa4649e056c38ad3a8c8dd57b7e3"
     },
     "Deutsche Bank::R0454442": {
       "ai_assessment": {
