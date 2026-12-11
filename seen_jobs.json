@@ -361,6 +361,39 @@
         "url": "https://www.amazon.jobs/en/jobs/10615949/sr-product-manager-technical-aws-forward-deployed-engineering"
       }
     },
+    "Amazon::10617610": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role involves systems engineering, distributed systems, infrastructure operations, and AWS management at scale, aligning well with DevOps and SRE profiles despite the software development focus.",
+        "ai_relevance": "relevant",
+        "ai_score": 80,
+        "company": "Amazon",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "AWS"
+          ],
+          "monitoring_only": true,
+          "score": 18,
+          "tier": "🔴 Monitoring-only — likely not worth it"
+        },
+        "id": "10617610",
+        "location": "Bengaluru, Karnataka, IND",
+        "posted_ts": 1796860800.0,
+        "seniority": "",
+        "tier": "FAANG (incl. Dubai/EU hubs)",
+        "title": "Systems Development Engineer, Grocery Shared Services",
+        "url": "https://www.amazon.jobs/en/jobs/10617610/systems-development-engineer-grocery-shared-services"
+      }
+    },
     "Amazon::10619744": {
       "channels": [
         "telegram",
@@ -826,6 +859,46 @@
         "url": "https://citi.eightfold.ai/careers/job/859039195431"
       }
     },
+    "Citi::859039311788": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role focuses on DevOps, CI/CD, Kubernetes, and infrastructure management in a large financial institution, aligning well with the candidate's skills and location in India.",
+        "ai_relevance": "relevant",
+        "ai_score": 85,
+        "company": "Citi",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "CI/CD",
+            "Docker",
+            "Kubernetes",
+            "Pipeline",
+            "AWS",
+            "Azure",
+            "GCP"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "859039311788",
+        "location": "CHENNAI, Tamil Nādu, India",
+        "posted_ts": 1796860800.0,
+        "seniority": "",
+        "tier": "Finance GCC · Chennai/Pune/Mum",
+        "title": "Devops Engineer- Assistant Vice President",
+        "url": "https://citi.eightfold.ai/careers/job/859039311788"
+      }
+    },
     "Citi::859039331662": {
       "channels": [
         "telegram",
@@ -1134,6 +1207,46 @@
         "url": "https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046"
       }
     },
+    "ElevenLabs::3de30992-2ee2-442e-9f9d-67955eb1e104": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role focuses on internal developer experience, CI/CD, services platform, and Kubernetes/Terraform infrastructure, which aligns well with the candidate's platform engineering and DevOps profile. The remote location globally (including Europe) is supported.",
+        "ai_relevance": "relevant",
+        "ai_score": 85,
+        "company": "ElevenLabs",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Argo Cd",
+            "CI/CD",
+            "Helm",
+            "Kubernetes",
+            "Terraform",
+            "GCP"
+          ],
+          "monitoring_only": false,
+          "score": 81,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "3de30992-2ee2-442e-9f9d-67955eb1e104",
+        "location": "London; Dublin; Croatia; Spain; Hungary; Switzerland; Poland; Czechia (Remote)",
+        "posted_ts": 1796809919.425,
+        "seniority": "",
+        "tier": "AI audio · Remote India/EU",
+        "title": "Internal Developer Experience Engineer",
+        "url": "https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104"
+      }
+    },
     "Freshworks::744000163810609": {
       "channels": [
         "telegram",
@@ -1299,6 +1412,39 @@
         "tier": "FAANG (SSR HTML, best-effort)",
         "title": "Software Engineer Iii Site Reliability Engineering",
         "url": "https://www.google.com/about/careers/applications/jobs/results/142604903951278790-software-engineer-iii-site-reliability-engineering"
+      }
+    },
+    "Google::142928240900481734": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 50,
+        "company": "Google",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 20,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "142928240900481734",
+        "location": "Germany",
+        "posted_ts": 0.0,
+        "seniority": "Staff",
+        "tier": "FAANG (SSR HTML, best-effort)",
+        "title": "Staff Software Engineer Site Reliability Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/142928240900481734-staff-software-engineer-site-reliability-engineering"
       }
     },
     "Google::76087769406808774": {
@@ -4696,14 +4842,38 @@
       "signature": "c471228e5442a57d14ffd26bef8e3ee993f26e17d3b3d6bb1b344822333ae095"
     },
     "Amazon::10625239": {
-      "ai_assessment": {},
-      "at": "2026-12-10T10:27:55+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role is a Forward Deployed Software Engineering / AI application development role focusing on building customer-facing AI applications, multi-agent systems, and business software rather than infrastructure automation, SRE, or platform engineering.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-11T06:33:48+00:00",
       "jd_hash": "ca0ca4f51db18eed2be33ed175b4558f0d05eefd6043c9130dd3c86f942274d6",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-10T16:27:55.816799+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-18T06:33:48.971919+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is a Forward Deployed Software Engineering / AI application development role focusing on building customer-facing AI applications, multi-agent systems, and business software rather than infrastructure automation, SRE, or platform engineering.",
       "signature": "97efe47f7ff224ccf13a2f8c8f4ec887baf802eecf6b8ee4097681d3982b5e01"
+    },
+    "Amazon::10626286": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a senior engineering management role focused on leading multiple pods of AI engineers and managing managers, rather than a hands-on infrastructure, SRE, or platform engineering role.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 30
+      },
+      "at": "2026-12-11T06:33:48+00:00",
+      "jd_hash": "6fcf86d8a7cdc886f971a35848e39bb881eba20bf99aeb7232c9494e8fc2d316",
+      "mode": "ai",
+      "next_review_at": "2026-12-18T06:33:48.972010+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This is a senior engineering management role focused on leading multiple pods of AI engineers and managing managers, rather than a hands-on infrastructure, SRE, or platform engineering role.",
+      "signature": "520318e7c2bed3c4c217d03b2e636755b85e69c21c7e8ff578c0c6d293211f95"
     },
     "Amazon::3147063": {
       "ai_assessment": {
@@ -9067,16 +9237,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "Application/solution architect role centered on Java 17/Spring Boot microservices, data architecture and financial domain. Kubernetes/IaC are incidental, not core infrastructure automation. The 5+ years requirement is within band and Mumbai is allowed.",
+        "ai_note": "The role is for a Lead Architect focused on Java, enterprise application software architecture, and system design rather than DevOps, SRE, or platform engineering.",
         "ai_relevance": "irrelevant",
-        "ai_score": 22
+        "ai_score": 30
       },
-      "at": "2026-11-03T07:15:48+00:00",
+      "at": "2026-12-11T06:33:48+00:00",
       "jd_hash": "b2bb7d2c639e278f5374c1d9f285face7af5d6d24bcf3b3090f079a3d63155f7",
       "mode": "ai",
-      "next_review_at": "2026-11-10T07:15:48.391220+00:00",
+      "next_review_at": "2026-12-18T06:33:48.972083+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Application/solution architect role centered on Java 17/Spring Boot microservices, data architecture and financial domain. Kubernetes/IaC are incidental, not core infrastructure automation. The 5+ years requirement is within band and Mumbai is allowed.",
+      "reason": "The role is for a Lead Architect focused on Java, enterprise application software architecture, and system design rather than DevOps, SRE, or platform engineering.",
       "signature": "da80913107c29cd5eaae6928a6f933e646c74a62189027a651016027d0028311"
     },
     "J.P. Morgan::210805717": {
@@ -12947,17 +13117,17 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a Forward Deployed Engineer focused on Salesforce CRM customization, Apex coding, and proprietary platform development rather than infrastructure engineering, SRE, or Kubernetes platform management. Additionally, the location is Belgium, which is outside the candidate's enabled regions.",
+        "ai_note": "This is a software/solutions engineering role focused on Salesforce CRM customization, Agentforce, and customer-facing application delivery rather than DevOps, SRE, or infrastructure automation. Additionally, the location (Belgium) is outside the candidate's allowed regions.",
         "ai_relevance": "irrelevant",
         "ai_score": 15
       },
-      "at": "2026-12-07T14:16:36+00:00",
+      "at": "2026-12-11T06:33:48+00:00",
       "jd_hash": "fdc08148275138abce45a09f4a351f9993fa28d3bad9a432f5dacdbf9f58139e",
       "mode": "ai",
-      "next_review_at": "2026-12-14T14:16:36.691893+00:00",
+      "next_review_at": "2026-12-18T06:33:48.972047+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a Forward Deployed Engineer focused on Salesforce CRM customization, Apex coding, and proprietary platform development rather than infrastructure engineering, SRE, or Kubernetes platform management. Additionally, the location is Belgium, which is outside the candidate's enabled regions.",
-      "signature": "6456e906f2128d348d304b1f3f2bfc535979c5fcf27d68fd005b5057bab2c231"
+      "reason": "This is a software/solutions engineering role focused on Salesforce CRM customization, Agentforce, and customer-facing application delivery rather than DevOps, SRE, or infrastructure automation. Additionally, the location (Belgium) is outside the candidate's allowed regions.",
+      "signature": "9474de57c3225608cb9fd3a0b13a7ead18a35210ba4aaf85f0ff1c9555ff95c9"
     },
     "Salesforce::JR369314": {
       "ai_assessment": {
