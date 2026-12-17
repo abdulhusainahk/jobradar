@@ -1300,6 +1300,86 @@
         "url": "https://citi.eightfold.ai/careers/job/859039331814"
       }
     },
+    "Citi::859039399015": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Pune, India is allowed. 10+ years is within the 11-year max. Relevance is mixed: the role is in the Applications Support job family and is largely platform operations and support (incidents, runbooks) rather than infrastructure automation, though it covers SRE, Kubernetes/OpenShift, CI/CD, observability and AI platforms. The candidate prefers product companies over pure support.",
+        "ai_relevance": "uncertain",
+        "ai_score": 45,
+        "company": "Citi",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "CI/CD",
+            "Container",
+            "Jenkins",
+            "Kubernetes",
+            "Platform Engineering"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "859039399015",
+        "location": "PUNE, Mahārāshtra, India",
+        "posted_ts": 1797465600.0,
+        "seniority": "",
+        "tier": "Finance GCC · Chennai/Pune/Mum",
+        "title": "AI and DevOps Site Reliability Engineer - Vice President",
+        "url": "https://citi.eightfold.ai/careers/job/859039399015"
+      }
+    },
+    "Citi::859039399066": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Pune, India is allowed and the 10+ year minimum is within the 11-year max. However, the role is support-heavy: job family is Applications Support, centred on incident management and production support. It is not primarily infrastructure automation, which conflicts with the candidate's preference, though there is some SRE, observability, Kubernetes and AI platform overlap.",
+        "ai_relevance": "uncertain",
+        "ai_score": 45,
+        "company": "Citi",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "CI/CD",
+            "Container",
+            "Jenkins",
+            "Kubernetes",
+            "Platform Engineering"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "859039399066",
+        "location": "PUNE, Mahārāshtra, India",
+        "posted_ts": 1797465600.0,
+        "seniority": "Lead",
+        "tier": "Finance GCC · Chennai/Pune/Mum",
+        "title": "AI and DevOps Platform Support Lead - Vice President",
+        "url": "https://citi.eightfold.ai/careers/job/859039399066"
+      }
+    },
     "Citi::859039406575": {
       "channels": [
         "telegram",
@@ -2175,6 +2255,39 @@
         "tier": "FAANG (SSR HTML, best-effort)",
         "title": "Senior Systems Development Engineer Google Distributed Cloud Airgapped",
         "url": "https://www.google.com/about/careers/applications/jobs/results/95108819129901766-senior-systems-development-engineer-google-distributed-cloud-airgapped"
+      }
+    },
+    "Google::99065591037338310": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 50,
+        "company": "Google",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 12,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "99065591037338310",
+        "location": "United Kingdom",
+        "posted_ts": 0.0,
+        "seniority": "",
+        "tier": "FAANG (SSR HTML, best-effort)",
+        "title": "Software Engineer Iii Site Reliability Engineering Google Ads",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/99065591037338310-software-engineer-iii-site-reliability-engineering-google-ads"
       }
     },
     "Grafana Labs::6230937004": {
@@ -6931,6 +7044,23 @@
       "reason": "🎓 needs 13–18 yrs — above your band",
       "signature": "edd7f91a280478bc2409fec373925a172dd88cb3ce1958f7adbcef736f131fa3"
     },
+    "Citi::859039398969": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "above_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Pune, India is allowed and the role covers DevOps/SRE/AI platform operations, though it is heavily support- and leadership-oriented. It mandates 17+ years, far above the 11-year max, and drop_out_of_band is true.",
+        "ai_relevance": "relevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-17T06:29:59+00:00",
+      "jd_hash": "7af5078dd2069b8dd5a1f9dee5e0cf5f686656ba2933894b66f71b146d811ed0",
+      "mode": "ai",
+      "next_review_at": "2026-12-24T06:29:59.950507+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Pune, India is allowed and the role covers DevOps/SRE/AI platform operations, though it is heavily support- and leadership-oriented. It mandates 17+ years, far above the 11-year max, and drop_out_of_band is true.",
+      "signature": "422d8390866075f9b23d8eee9ce7594a74d933f8e02a5dfdf3696a75ce7a6f67"
+    },
     "ClickHouse::86f88674-eb78-4abc-93f4-c8be453d15ae": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -9162,6 +9292,23 @@
       "reason": "Customer-facing data engineering/Spark/AI application FDE role, not infrastructure-focused. It is located in Philadelphia, USA, outside the enabled regions. The 6+ years requirement is within band.",
       "signature": "d56bacc9030992310669ffcc369626b920bdc1a3ade61241dfc7c19067294191"
     },
+    "Databricks::8979821002": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Customer-facing data engineering/Spark/app-development FDE role in New York City (US pay zones), not infrastructure-focused; location outside India/UAE/Europe. The 6+ years requirement fits the band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-17T06:29:59+00:00",
+      "jd_hash": "f3132b55ecfd8c7f044b943009ea181b851c0d0a4480cdbcb6326458995e9a7e",
+      "mode": "ai",
+      "next_review_at": "2026-12-24T06:29:59.950407+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Customer-facing data engineering/Spark/app-development FDE role in New York City (US pay zones), not infrastructure-focused; location outside India/UAE/Europe. The 6+ years requirement fits the band.",
+      "signature": "50707c22ffd3b1ff4e72b7647f2c000f916568e85103ace9ea2b49dae235f03c"
+    },
     "Databricks::8982643002": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -9195,6 +9342,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Customer-facing FDE focused on data engineering, AI apps and application development, not infrastructure/Kubernetes deployment; all listed locations are US cities, outside the enabled India/UAE/Europe regions. 5+ years requirement is within band.",
       "signature": "b024dfe2e8abb9b003521b13d77a7c7d9591697f1e71d9c330142030e7f5e989"
+    },
+    "Databricks::8987076002": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Customer-facing, billable Forward Deployed Engineer role focused on data engineering, Spark, application development and ML integration, not infrastructure or Kubernetes deployment. Stockholm, Sweden is not among the configured Europe locations, and no overall experience requirement is stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 12
+      },
+      "at": "2026-12-17T06:29:59+00:00",
+      "jd_hash": "6e7beccdc66b9eb45fc300c74bc033f4d925b8556e99f20b7e99228c4f723687",
+      "mode": "ai",
+      "next_review_at": "2026-12-24T06:29:59.950317+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Customer-facing, billable Forward Deployed Engineer role focused on data engineering, Spark, application development and ML integration, not infrastructure or Kubernetes deployment. Stockholm, Sweden is not among the configured Europe locations, and no overall experience requirement is stated.",
+      "signature": "5fe92e39b661eb1a1427702d3de0045cbb408e0c444780a2fc9ed3c3c645d66d"
     },
     "Datadog::7529852": {
       "ai_assessment": {},
@@ -15114,6 +15278,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Heuristic matching rejected this role",
       "signature": "988cc0c966845c9921eb1d43be5447cac6ffb419580a6173561418a2a549ccd3"
+    },
+    "Twilio::8494645": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Customer-facing forward deployed software/solutions engineering role (Python/TS app code, GTM, business-level Japanese), not infrastructure-focused; IaC only listed as desired. Location is remote Japan/Singapore, outside India/UAE/Europe. 5+ years requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-17T06:29:59+00:00",
+      "jd_hash": "7985a8031ad6ff1284d16908a5985a11a20d5219c67a68f22681c241a3323303",
+      "mode": "ai",
+      "next_review_at": "2026-12-24T06:29:59.950458+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Customer-facing forward deployed software/solutions engineering role (Python/TS app code, GTM, business-level Japanese), not infrastructure-focused; IaC only listed as desired. Location is remote Japan/Singapore, outside India/UAE/Europe. 5+ years requirement is within band.",
+      "signature": "a6e805811a4a3af48462f73784e00842b997d48497e58c4dcbd8b4be8e67ba79"
     },
     "Wells Fargo::R-569518": {
       "ai_assessment": {
