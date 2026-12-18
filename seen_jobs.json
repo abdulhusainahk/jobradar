@@ -1413,6 +1413,41 @@
         "url": "https://citi.eightfold.ai/careers/job/859039406575"
       }
     },
+    "Citi::859039505890": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Chennai, India is allowed and 8+ years is within the 11-year max. However, this generic Citi DevOps Analyst JD is architecture/standards-focused (CI/CD designs, documentation, security evaluation) at a bank, with no concrete infrastructure automation, Kubernetes or IaC duties stated.",
+        "ai_relevance": "uncertain",
+        "ai_score": 45,
+        "company": "Citi",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "CI/CD"
+          ],
+          "monitoring_only": false,
+          "score": 27,
+          "tier": "🟡 Moderate fit"
+        },
+        "id": "859039505890",
+        "location": "CHENNAI, Tamil Nādu, India",
+        "posted_ts": 1797552000.0,
+        "seniority": "",
+        "tier": "Finance GCC · Chennai/Pune/Mum",
+        "title": "DevOps Analyst - Assistant Vice President",
+        "url": "https://citi.eightfold.ai/careers/job/859039505890"
+      }
+    },
     "ClickHouse::b8799d90-9d53-40c7-be9b-6fb9cc061be0": {
       "channels": [
         "telegram",
@@ -4430,6 +4465,93 @@
         "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Lead-Full-Stack-Engineer---AI-Platform-Team_R0000454084"
       }
     },
+    "Trivago::8937373002": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Strong hands-on hybrid Kubernetes platform role (GKE, Terraform, ArgoCD, Prometheus, MCP gateway) at a product company. Düsseldorf is in Germany, which is an enabled Europe location; visa and relocation are offered. No overall years of experience are stated. Go/Rust and on-prem bare-metal work may be gaps.",
+        "ai_relevance": "relevant",
+        "ai_score": 85,
+        "company": "Trivago",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Argocd",
+            "Automation",
+            "CI/CD",
+            "Github Actions",
+            "Gitops",
+            "Infrastructure As Code",
+            "Kubernetes",
+            "Provisioning",
+            "Terraform",
+            "GCP",
+            "Google Cloud"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "8937373002",
+        "location": "Düsseldorf",
+        "posted_ts": 1797503629.0,
+        "seniority": "Senior",
+        "tier": "Düsseldorf · Travel-tech",
+        "title": "Senior Platform Engineer",
+        "url": "https://careers.trivago.com/apply/8937373002.?gh_jid=8937373002"
+      }
+    },
+    "Trivago::8963712002": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "SRE on AI Platform: Kubernetes operators, ArgoCD/GitOps, Terraform, GPU-hosted LLM inference, Prometheus/Grafana. This is a strong infra-heavy fit. Düsseldorf, Germany is covered by the enabled Europe region, and the JD offers visa and relocation support. No overall years of experience are stated.",
+        "ai_relevance": "relevant",
+        "ai_score": 85,
+        "company": "Trivago",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Argocd",
+            "Automation",
+            "CI/CD",
+            "Github Actions",
+            "Gitops",
+            "Infrastructure As Code",
+            "Kubernetes",
+            "Terraform"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "8963712002",
+        "location": "Düsseldorf",
+        "posted_ts": 1797503784.0,
+        "seniority": "",
+        "tier": "Düsseldorf · Travel-tech",
+        "title": "AI Platform Engineer",
+        "url": "https://careers.trivago.com/apply/8963712002.?gh_jid=8963712002"
+      }
+    },
     "Wells Fargo::R-570006": {
       "channels": [
         "telegram",
@@ -4765,6 +4887,47 @@
         "title": "Principal DevOps Engineer",
         "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298619007"
       }
+    },
+    "Zscaler::5318468007": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Hands-on SRE role at a product company in Bangalore (a preferred location, hybrid): multi-cloud infrastructure, automation in Python/Go, observability with SLOs, and incident command. The required 7-11 years falls within the band (minimum 7 does not exceed 11). The Sr. Staff level and the deep programming and networking expectations are a stretch.",
+        "ai_relevance": "relevant",
+        "ai_score": 80,
+        "company": "Zscaler",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Ansible",
+            "Automation",
+            "Infrastructure As Code",
+            "Terraform",
+            "AWS",
+            "Azure",
+            "GCP"
+          ],
+          "monitoring_only": false,
+          "score": 98,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "5318468007",
+        "location": "Bangalore, IND",
+        "posted_ts": 1797572926.0,
+        "seniority": "Staff",
+        "tier": "Security cloud · Blr",
+        "title": "Sr. Staff Site Reliability Engineer (SRE / Dev-Python)",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5318468007"
+      }
     }
   },
   "review": {
@@ -4837,23 +5000,37 @@
       "signature": "2c0864c9831a803a8a6e4e07c6a43cb508bc97ba14dbfc88282733794025db02"
     },
     "Adyen::7684222": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The CI/CD infrastructure role (mobile build pipelines, Kubernetes-adjacent tooling) is relevant, and the 5+ years requirement fits. It is rejected on location: the JD states an office-first Chicago role and requires US work authorization, which is outside the enabled India, UAE and Europe regions.",
+        "ai_relevance": "relevant",
+        "ai_score": 20
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "0db57bdebf3991ca95a33cbc3d542c6025be77ce273eee44e34e87b87cf2b4f3",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296144+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.532077+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 5+ yrs",
+      "reason": "The CI/CD infrastructure role (mobile build pipelines, Kubernetes-adjacent tooling) is relevant, and the 5+ years requirement fits. It is rejected on location: the JD states an office-first Chicago role and requires US work authorization, which is outside the enabled India, UAE and Europe regions.",
       "signature": "01a0f53f0fd251335f5999d2600096c539364877d4d57d3ce9fe8629f9de6fd7"
     },
     "Adyen::7939712": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "GTM forward deployed role focused on Salesforce/Marketo automation, internal web apps and RevOps tooling, not infrastructure; office-first in New York, outside the enabled regions. Minimum of 5 years is within the experience band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "4353b1cedd36309dd703fb77ae7a9d18a1fabdde5f18b1674efa7755f29eb2f5",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296127+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.532057+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "GTM forward deployed role focused on Salesforce/Marketo automation, internal web apps and RevOps tooling, not infrastructure; office-first in New York, outside the enabled regions. Minimum of 5 years is within the experience band.",
       "signature": "0fc23806cd89a70c3f64638bfccbc1f8d6d1a1319ac9ba1cba7abe15e2e29dfd"
     },
     "Adyen::8227085": {
@@ -5027,53 +5204,88 @@
       "signature": "4c0b11af83b2e7e5051f0316b15949e01e2081f4e4e504cef4966e6e56a29af0"
     },
     "Amazon::10578161": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a Technical Product Manager role in AWS Forward Deployed Engineering, not an infrastructure automation role. It requires 5+ years of product management, and the work centers on customer discovery and specs. The location is Singapore (SGP), which is not in the enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "e344cd14c8882004f272be53debecdb5e8763b5c4c780eedad29b7329b246c32",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295511+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531083+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a Technical Product Manager role in AWS Forward Deployed Engineering, not an infrastructure automation role. It requires 5+ years of product management, and the work centers on customer discovery and specs. The location is Singapore (SGP), which is not in the enabled regions.",
       "signature": "68457c2a34bcd48b8a3a6246c83b0136080580e6e5ab1ed5e6a795c5a5325777"
     },
     "Amazon::10578997": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "FDE role centers on building AI agent/RAG applications and software development (React/TypeScript/Python), not infrastructure or platform deployment. Location is Singapore (SGP), outside the enabled regions. The 5+ year minimum is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 12
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "e3e7e6964d3306ce7d501a72f87c41ad252da8a21f582853de9a27bcaf5d4f39",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295529+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531113+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "FDE role centers on building AI agent/RAG applications and software development (React/TypeScript/Python), not infrastructure or platform deployment. Location is Singapore (SGP), outside the enabled regions. The 5+ year minimum is within band.",
       "signature": "f707b0cc6cacec93e7409372f8089cc91e1b6b49483716181f71fd74cbc53ecf"
     },
     "Amazon::10578998": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Located in Sao Paulo, Brazil, which is outside the enabled India/UAE/Europe regions. The role is a forward deployed software/AI application builder (RAG, agents, React/TypeScript) with customer-facing work, not infrastructure-focused. No overall years of experience are stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "17ffd1525757b905bc5eb3f7af92b8afd4399dba1d8aa0cd696bd2367a17a38d",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295476+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531027+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Located in Sao Paulo, Brazil, which is outside the enabled India/UAE/Europe regions. The role is a forward deployed software/AI application builder (RAG, agents, React/TypeScript) with customer-facing work, not infrastructure-focused. No overall years of experience are stated.",
       "signature": "79ab24690ac943b20921e1a5719ea1916bb301174db36b02a8fdbe692cacd5fd"
     },
     "Amazon::10579001": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Located in Sao Paulo, Brazil, which is outside the enabled regions (India, UAE, Europe). The role is a customer-embedded FDE building AI apps (agents, RAG, React/TypeScript), not infrastructure or platform automation. No overall years of experience are stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "d8e048d2b11d12b63d9763d5a4bcfe264ddbfa47e8424a89bb5540b34aa4fce1",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295494+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531057+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Located in Sao Paulo, Brazil, which is outside the enabled regions (India, UAE, Europe). The role is a customer-embedded FDE building AI apps (agents, RAG, React/TypeScript), not infrastructure or platform automation. No overall years of experience are stated.",
       "signature": "b39183ef60d4195751cf17e2a477d9f9b2e00ceb1547a2e3481f639565fce73b"
     },
     "Amazon::10582029": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Berlin is allowed, but this FDE role is software/AI application development: agents, RAG, React/TypeScript, OOP in Java/C++, and customer-facing delivery. It is not infrastructure, Kubernetes or platform deployment. Overall years are unstated, since only 3+ years in an Agile/startup environment is given.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "880ff92b716886fea15f1f741db22ee7a332765a35f066a499140382bad0b742",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295311+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530786+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Berlin is allowed, but this FDE role is software/AI application development: agents, RAG, React/TypeScript, OOP in Java/C++, and customer-facing delivery. It is not infrastructure, Kubernetes or platform deployment. Overall years are unstated, since only 3+ years in an Agile/startup environment is given.",
       "signature": "6237026ae5b540ebbc3e62a227b66287c3de606ee6121aca9e2ac9949b916e4f"
     },
     "Amazon::10582716": {
@@ -5111,13 +5323,20 @@
       "signature": "5e690116f3adfb74ca8010e2d547ec3c24b2a52c2711cba104d331cc13822c9c"
     },
     "Amazon::10584792": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Customer-embedded AI application FDE role (agents, RAG, React/TypeScript), not infrastructure-focused; location SGP (Singapore) is outside the enabled India/UAE/Europe regions. The 5+ years requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 12
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "a5052a8b7d761ecd6c2ed799fe73dc60347ce7190234cb01489d5650f38922db",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295431+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530972+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Customer-embedded AI application FDE role (agents, RAG, React/TypeScript), not infrastructure-focused; location SGP (Singapore) is outside the enabled India/UAE/Europe regions. The 5+ years requirement is within band.",
       "signature": "a4a0fba1e876f793705705e68ce2ba553689d8ce6c2f2ab70bbcf7274e1d92b2"
     },
     "Amazon::10584793": {
@@ -5206,23 +5425,37 @@
       "signature": "8dad686f4017bd629e646349e3ba28daf011b2a7e8acca1d3558f03a45a8a40a"
     },
     "Amazon::10585971": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is based in Melbourne, Australia, which is outside the enabled India, UAE and Europe regions. It is also an AI application/software-development forward-deployed role (agents, RAG, React/TypeScript) rather than infrastructure or platform deployment. The stated 5+ years of experience is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "ad393e0467fd94b519ce13c46f668c7f53bf7409517188daa75e28c0e30eb065",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295330+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530814+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is based in Melbourne, Australia, which is outside the enabled India, UAE and Europe regions. It is also an AI application/software-development forward-deployed role (agents, RAG, React/TypeScript) rather than infrastructure or platform deployment. The stated 5+ years of experience is within band.",
       "signature": "cf4c16ef8dcf8ad90046af6597ce61613d0fe60d2287735ff63d9a5783c6fb61"
     },
     "Amazon::10585972": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Seoul, Korea is outside the enabled regions (India, UAE, Europe). The role is also application-focused: AI apps, RAG pipelines and React/TypeScript software development rather than infrastructure or platform deployment. The 3+ year minimum is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "ff0f722c3b9190e666670de859afa7a90b3543c97ce9e967bb11543d93593824",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295415+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530947+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 3+ yrs",
+      "reason": "Seoul, Korea is outside the enabled regions (India, UAE, Europe). The role is also application-focused: AI apps, RAG pipelines and React/TypeScript software development rather than infrastructure or platform deployment. The 3+ year minimum is within band.",
       "signature": "9e6dfdca203cc68b016f1eb58ef8533ffc13da482a7d9e4dadfbcc35fb0fb3df"
     },
     "Amazon::10586711": {
@@ -5270,23 +5503,37 @@
       "signature": "0d898f7d35315d62c04cb3d67426f6849c5b21882cb2a970ae21ef1be0cb85ee"
     },
     "Amazon::10589838": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Located in Seoul, Korea, which is outside the enabled regions, and requires Korean proficiency. The forward deployed role centres on software development and AI application building (agents, RAG, React/TypeScript), not infrastructure or platform deployment. The 5+ years requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "7b6d666ada29ba21fb790e69bf599029dcaa73c2b650c227bfb787bf1ce87a92",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295399+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530923+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Located in Seoul, Korea, which is outside the enabled regions, and requires Korean proficiency. The forward deployed role centres on software development and AI application building (agents, RAG, React/TypeScript), not infrastructure or platform deployment. The 5+ years requirement is within band.",
       "signature": "075277462ec3f71de6c05d5fdd42a1258024d716a152e8db3683e4e56c557e51"
     },
     "Amazon::10589840": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Melbourne, Australia is outside the enabled regions (India, UAE, Europe). The role is a software-development forward deployed position building AI applications (RAG, agents, React/TypeScript), not infrastructure or platform work. The stated 3+ years of experience is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "69d3872724000c63eb05db701aa64175d64baaf78a2b1087681ee66061294022",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295348+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530841+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 3+ yrs",
+      "reason": "Melbourne, Australia is outside the enabled regions (India, UAE, Europe). The role is a software-development forward deployed position building AI applications (RAG, agents, React/TypeScript), not infrastructure or platform work. The stated 3+ years of experience is within band.",
       "signature": "734095a0ad6406393b026c977253d9923dc9a44e3dd505c68245cd46643756c2"
     },
     "Amazon::10590740": {
@@ -5351,13 +5598,20 @@
       "signature": "f03ee00c33a7b5bd255cde322f610c3e364bd5e6092c728580aaf9c070410e06"
     },
     "Amazon::10592680": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Tokyo-based forward deployed SDE role building AI applications (RAG, agent workflows, APIs) requiring business-level Japanese; software development focus rather than infrastructure/platform automation; location outside enabled regions. 3+ years stated is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "7de9b005afdb537e3f7dc9dd4d56685a31baeb8a8b1e713ce1a05d79ac781173",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295381+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530893+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Tokyo-based forward deployed SDE role building AI applications (RAG, agent workflows, APIs) requiring business-level Japanese; software development focus rather than infrastructure/platform automation; location outside enabled regions. 3+ years stated is within band.",
       "signature": "cd7ebd33ac40e8e4da72a4181eb6afa93a8578c8d2a5abbb490fc1a41000a351"
     },
     "Amazon::10593055": {
@@ -5388,33 +5642,54 @@
       "signature": "3d951daa6bbfb0bb41988db5de042d7a6f2a2b4b1335105d8584dc5a9472696b"
     },
     "Amazon::10593210": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Tokyo-based AWS Forward Deployed Engineer focused on building AI applications (multi-agent, RAG, software development) and requiring business-level Japanese; not infra-focused, and Tokyo is outside enabled regions. 5+ yrs fits the band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "340824ba4f76e1506f910aaa2bbfed09d122d92428b6da2e6e637ea6a778bf8f",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295546+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531140+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Tokyo-based AWS Forward Deployed Engineer focused on building AI applications (multi-agent, RAG, software development) and requiring business-level Japanese; not infra-focused, and Tokyo is outside enabled regions. 5+ yrs fits the band.",
       "signature": "2d8982e8fc91d403c9c65449e5ac6eb174c10001c05795bfd069e71d08412045"
     },
     "Amazon::10593211": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Tokyo-based FDE role centred on AI application development (multi-agent, RAG, software engineering), not infrastructure or platform work. It requires business-level Japanese and is located outside the enabled India/UAE/Europe regions. The 5+ year requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "24557845a54643d8835ff7bddadc669cdf127f25bc7f5218c67fa1d1bf0c0120",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295366+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530868+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Tokyo-based FDE role centred on AI application development (multi-agent, RAG, software engineering), not infrastructure or platform work. It requires business-level Japanese and is located outside the enabled India/UAE/Europe regions. The 5+ year requirement is within band.",
       "signature": "87b43c2e5e75d3b21456610d5bf71803f317f9fa5165b72601fedf4856fa076a"
     },
     "Amazon::10594515": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Forward deployed GM/manager role leading ML engineers, scientists and strategists with commercial and C-suite focus, not infrastructure automation. Location is Sao Paulo, Brazil, which is outside the enabled India/UAE/Europe regions. No overall years of experience are stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "4f97ab2e76cf6d952fe30259d45a518fa14c2eb5c2d4bf8d2650deda38c51299",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295447+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530997+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Forward deployed GM/manager role leading ML engineers, scientists and strategists with commercial and C-suite focus, not infrastructure automation. Location is Sao Paulo, Brazil, which is outside the enabled India/UAE/Europe regions. No overall years of experience are stated.",
       "signature": "ce99b6b41bd6a2975dff5130d62f9b245e507df6a8ab13093e3e562b8f862059"
     },
     "Amazon::10595488": {
@@ -5479,13 +5754,20 @@
       "signature": "f43b4d31521055b4f8322f78587ce4e779448fb33344ab84081286217bf73041"
     },
     "Amazon::10603982": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "below_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Entry-level forward deployed software role building AI application components (RAG, APIs, connectors) in Seoul. Requires Korean proficiency and Korea work authorization, with no visa sponsorship. Not infrastructure-focused, and Seoul is outside the enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "2b24498b010d273b01078a27a54532f36d9e8cca7b111efaab0fad2112099950",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295278+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530730+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Entry-level forward deployed software role building AI application components (RAG, APIs, connectors) in Seoul. Requires Korean proficiency and Korea work authorization, with no visa sponsorship. Not infrastructure-focused, and Seoul is outside the enabled regions.",
       "signature": "7bc556454de57520e8463fa3970d3c4cc15d0f8220ca3bd9339b7d2ac41f0001"
     },
     "Amazon::10604686": {
@@ -5814,18 +6096,18 @@
     "Amazon::10619738": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "within_band",
+        "ai_experience_fit": "uncertain",
         "ai_location_fit": "allowed",
-        "ai_note": "This is a Forward Deployed Software Engineering role focused on building application-layer AI systems (multi-agent orchestration, enterprise retrieval systems) and writing production-grade software in Java/C++/C#, rather than infrastructure automation, Kubernetes, or SRE platform work.",
+        "ai_note": "London is allowed, but this forward deployed role is software-development heavy, building AI applications such as multi-agent orchestration and retrieval systems, with Java/C++/C# SDE requirements. That is not the infrastructure, Kubernetes or platform deployment focus the candidate wants. No overall years of experience are stated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 35
+        "ai_score": 25
       },
-      "at": "2026-12-07T14:16:36+00:00",
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "9793d34fa50478430d6b882530f83b8e0895311298eb252f293d4f3e17dc2c15",
       "mode": "ai",
-      "next_review_at": "2026-12-14T14:16:36.690976+00:00",
+      "next_review_at": "2026-12-25T10:16:38.530672+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a Forward Deployed Software Engineering role focused on building application-layer AI systems (multi-agent orchestration, enterprise retrieval systems) and writing production-grade software in Java/C++/C#, rather than infrastructure automation, Kubernetes, or SRE platform work.",
+      "reason": "London is allowed, but this forward deployed role is software-development heavy, building AI applications such as multi-agent orchestration and retrieval systems, with Java/C++/C# SDE requirements. That is not the infrastructure, Kubernetes or platform deployment focus the candidate wants. No overall years of experience are stated.",
       "signature": "54d075ecd8e4413a1f037f352ea91090e93d75eb9309cd95c832a818fe51dc82"
     },
     "Amazon::10619740": {
@@ -5863,13 +6145,20 @@
       "signature": "85d5e44eefe86d08853ca6aa13ea651bc0add5b9bf20c808dc06f1eb7affa4fd"
     },
     "Amazon::10619743": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Technical product manager role (discovery, specs, go-to-market), not hands-on infrastructure. Location is Courbevoie, France, which is not in the enabled locations. No overall years of experience are stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "a4d5de7a1657c164f1e7e465e0579fa89120e482f55b4aba7ba61167b90f3f14",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295294+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530758+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Technical product manager role (discovery, specs, go-to-market), not hands-on infrastructure. Location is Courbevoie, France, which is not in the enabled locations. No overall years of experience are stated.",
       "signature": "9c77e49c350cf260cbca1d882736f627e58919508e94bb223b83b1f608c107f5"
     },
     "Amazon::10622240": {
@@ -5943,18 +6232,18 @@
     "Amazon::10625239": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "within_band",
+        "ai_experience_fit": "uncertain",
         "ai_location_fit": "allowed",
-        "ai_note": "The role is a Forward Deployed Software Engineering / AI application development role focusing on building customer-facing AI applications, multi-agent systems, and business software rather than infrastructure automation, SRE, or platform engineering.",
+        "ai_note": "Dubai is an allowed location, but this forward-deployed role is AI application/agent software development (multi-agent orchestration, RAG, prompt engineering, React/TypeScript) with customer and executive engagement. That is not infrastructure, Kubernetes or platform deployment. No overall years of experience are stated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 35
+        "ai_score": 22
       },
-      "at": "2026-12-11T06:33:48+00:00",
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "ca0ca4f51db18eed2be33ed175b4558f0d05eefd6043c9130dd3c86f942274d6",
       "mode": "ai",
-      "next_review_at": "2026-12-18T06:33:48.971919+00:00",
+      "next_review_at": "2026-12-25T10:16:38.530702+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a Forward Deployed Software Engineering / AI application development role focusing on building customer-facing AI applications, multi-agent systems, and business software rather than infrastructure automation, SRE, or platform engineering.",
+      "reason": "Dubai is an allowed location, but this forward-deployed role is AI application/agent software development (multi-agent orchestration, RAG, prompt engineering, React/TypeScript) with customer and executive engagement. That is not infrastructure, Kubernetes or platform deployment. No overall years of experience are stated.",
       "signature": "97efe47f7ff224ccf13a2f8c8f4ec887baf802eecf6b8ee4097681d3982b5e01"
     },
     "Amazon::10626286": {
@@ -5962,16 +6251,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "This is a senior engineering management role focused on leading multiple pods of AI engineers and managing managers, rather than a hands-on infrastructure, SRE, or platform engineering role.",
+        "ai_note": "Senior engineering-management role leading dozens of AI forward-deployed engineers, focused on customer delivery, hiring and org strategy rather than hands-on infrastructure automation. Requires 5+ years managing managers or large teams. London is an allowed location, but the role does not match a DevOps/SRE/platform engineer profile.",
         "ai_relevance": "irrelevant",
-        "ai_score": 30
+        "ai_score": 12
       },
-      "at": "2026-12-11T06:33:48+00:00",
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "6fcf86d8a7cdc886f971a35848e39bb881eba20bf99aeb7232c9494e8fc2d316",
       "mode": "ai",
-      "next_review_at": "2026-12-18T06:33:48.972010+00:00",
+      "next_review_at": "2026-12-25T10:16:38.531169+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a senior engineering management role focused on leading multiple pods of AI engineers and managing managers, rather than a hands-on infrastructure, SRE, or platform engineering role.",
+      "reason": "Senior engineering-management role leading dozens of AI forward-deployed engineers, focused on customer delivery, hiring and org strategy rather than hands-on infrastructure automation. Requires 5+ years managing managers or large teams. London is an allowed location, but the role does not match a DevOps/SRE/platform engineer profile.",
       "signature": "520318e7c2bed3c4c217d03b2e636755b85e69c21c7e8ff578c0c6d293211f95"
     },
     "Amazon::10627866": {
@@ -6937,23 +7226,37 @@
       "signature": "a3b38eede60397e39c9449b749be3ba25b0da608b786654ed6334129822851ee"
     },
     "Celonis::8016389003": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Forward deployed value engineering role focused on consulting, sales and C-level stakeholder management for Brazil customers, with no infrastructure automation work. It requires Portuguese and relocation to São Paulo. The location (Madrid/Brazil) is outside the enabled regions.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "a697efb1082180b20b0949020125934409b7e816184819c080f1c22fbae1eb64",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296181+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.532148+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Forward deployed value engineering role focused on consulting, sales and C-level stakeholder management for Brazil customers, with no infrastructure automation work. It requires Portuguese and relocation to São Paulo. The location (Madrid/Brazil) is outside the enabled regions.",
       "signature": "6268cc84793443e71b0c00cfd89fb098f10379d515628e2c2fdd28f42767ab71"
     },
     "Celonis::8198943003": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Forward Deployed title is internally a Senior Value Engineer: a customer-facing value consulting/sales engineering role (business cases, workshops, process improvement) with no infrastructure automation. It also requires native German. Munich is allowed. Overall experience is unstated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "e2b2cf0388f549fb2f9dc0a74c115fc790c3c57c328be40842d38d5e7beabf47",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296161+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.532123+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Forward Deployed title is internally a Senior Value Engineer: a customer-facing value consulting/sales engineering role (business cases, workshops, process improvement) with no infrastructure automation. It also requires native German. Munich is allowed. Overall experience is unstated.",
       "signature": "6180d03c422da7fd66da3fc99d5c5d67d015d266a8004de45828b3e2798aca93"
     },
     "Celonis::8200166003": {
@@ -6972,6 +7275,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "This is a customer-facing Value Engineer/Forward Deployed Business Consulting role focused on business process mining and SaaS sales, not an infrastructure, SRE, or DevOps engineering role.",
       "signature": "a37c4a9d41b5870af7639fc28b659c5145a75fc49978078a488a8033a7e3eaa9"
+    },
+    "Celonis::8237605003": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Forward Deployed role is actually Senior Value Engineer: consulting, pre-sales, value selling and program management, not infrastructure automation. Copenhagen, Denmark is not among the configured locations.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-18T10:16:38+00:00",
+      "jd_hash": "7de50bc12cab1b592124085a9c897d273abfc0d15cc0d08408c2d03040e14aa4",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.532098+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Forward Deployed role is actually Senior Value Engineer: consulting, pre-sales, value selling and program management, not infrastructure automation. Copenhagen, Denmark is not among the configured locations.",
+      "signature": "c37484b0e0fb128929a2fd0a4cad69bbdd41be6f12d5b07fdc979b87cf255d98"
     },
     "Citi::859038498233": {
       "ai_assessment": {
@@ -7025,23 +7345,37 @@
       "signature": "34a22e5cf6472518b9fb8b9f032d6e649a96224f6d945291ea8197ba3524abf7"
     },
     "Citi::859038867027": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "above_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Forward deployed role centered on Java backend/AI agent application development and team leadership (Applications Development family), not infra automation; requires 15+ years vs max 11; Pune is allowed.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "b9050a8de962e0284ea72245bcbf7f74591ea8c20751934535af642b9b5ae964",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296307+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.532265+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 needs 15+ yrs — above your band",
+      "reason": "Forward deployed role centered on Java backend/AI agent application development and team leadership (Applications Development family), not infra automation; requires 15+ years vs max 11; Pune is allowed.",
       "signature": "bd89caabe041c4892b6f763c475af64d6b01e53e868b715116b9dbd5675ae7b0"
     },
     "Citi::859039217847": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "above_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "DevOps/CI/CD platform lead role in Pune (allowed), but it requires a minimum of 13-18 years of experience, above the 11-year max. Drop_out_of_band is true, so reject. It is also financial-services build/compliance heavy.",
+        "ai_relevance": "relevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "43f7b6f3bb1ab6f4b89aa9825ea8648d62e43da546e92ad521d2db125147e9e9",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296289+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.532244+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 needs 13–18 yrs — above your band",
+      "reason": "DevOps/CI/CD platform lead role in Pune (allowed), but it requires a minimum of 13-18 years of experience, above the 11-year max. Drop_out_of_band is true, so reject. It is also financial-services build/compliance heavy.",
       "signature": "edd7f91a280478bc2409fec373925a172dd88cb3ce1958f7adbcef736f131fa3"
     },
     "Citi::859039398969": {
@@ -7060,6 +7394,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Pune, India is allowed and the role covers DevOps/SRE/AI platform operations, though it is heavily support- and leadership-oriented. It mandates 17+ years, far above the 11-year max, and drop_out_of_band is true.",
       "signature": "422d8390866075f9b23d8eee9ce7594a74d933f8e02a5dfdf3696a75ce7a6f67"
+    },
+    "Citi::859039483546": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Despite the DevOps title, the role is a developer concierge support position (resolving developer issues, ticket tracking, knowledge base) rather than infrastructure automation. Pune is allowed. The 10+ years requirement is within the 11-year max.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 20
+      },
+      "at": "2026-12-18T10:16:38+00:00",
+      "jd_hash": "72477a8dc66d5118a22d363eb4983f3bfff6ec229456340d2d70132603580636",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.532226+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Despite the DevOps title, the role is a developer concierge support position (resolving developer issues, ticket tracking, knowledge base) rather than infrastructure automation. Pune is allowed. The 10+ years requirement is within the 11-year max.",
+      "signature": "865e836f54783e941cf2a44d22ae98a8941af390d049f80a3e48e43c5c4d51ff"
     },
     "ClickHouse::86f88674-eb78-4abc-93f4-c8be453d15ae": {
       "ai_assessment": {
@@ -7865,26 +8216,33 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "outside",
-        "ai_note": "This is a strong infrastructure-focused forward deployed role: Kubernetes provisioning, Terraform/Helm/GitOps and fleet upgrades. However, the location is explicitly Canada (Ottawa/Toronto/Montreal remote), which falls outside the enabled India/UAE/Europe regions. The JD states no overall years of experience.",
+        "ai_note": "Strong infra/platform match (Kubernetes fleet, Terraform, Helm, GitOps, on-call), but the listed location is Canada only (Ottawa/Toronto/Montreal remote). That is outside the enabled India, UAE and Europe regions. Experience years are not stated.",
         "ai_relevance": "relevant",
-        "ai_score": 30
+        "ai_score": 25
       },
-      "at": "2026-12-17T00:50:34+00:00",
-      "jd_hash": "d6ab412bce3c1fc01e1bb74b8cafcc782a6ceae9aa60f4a35fbcbf78d085d133",
+      "at": "2026-12-18T10:16:38+00:00",
+      "jd_hash": "a2e6e35dd634cb22d2a4920560412fc757f232fafcf130836090762356741b1c",
       "mode": "ai",
-      "next_review_at": "2026-12-24T00:50:34.294064+00:00",
+      "next_review_at": "2026-12-25T10:16:38.530626+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a strong infrastructure-focused forward deployed role: Kubernetes provisioning, Terraform/Helm/GitOps and fleet upgrades. However, the location is explicitly Canada (Ottawa/Toronto/Montreal remote), which falls outside the enabled India/UAE/Europe regions. The JD states no overall years of experience.",
-      "signature": "c73496b2bdef77da7edec304b3daf0e9dde150ad8b95b38a6ea9f7e3c1886a42"
+      "reason": "Strong infra/platform match (Kubernetes fleet, Terraform, Helm, GitOps, on-call), but the listed location is Canada only (Ottawa/Toronto/Montreal remote). That is outside the enabled India, UAE and Europe regions. Experience years are not stated.",
+      "signature": "fe6dc3d5365398c270c78543270fd67ec541100a331141969f0ab672158710e5"
     },
     "Cohere::52a2b83b-7537-4e88-af7b-e4e9630a96e0": {
-      "ai_assessment": {},
-      "at": "2026-11-22T20:37:18+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "The role itself fits well: infrastructure-focused forward deployed work on Kubernetes/Helm, private cloud and on-prem deployment. However, the JD explicitly places it in Ottawa or remote within Canada, Canadian public sector, with Top Secret clearance preferred. Canada is not an enabled region, so location is a clear mismatch. No overall experience requirement is stated.",
+        "ai_relevance": "relevant",
+        "ai_score": 20
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "c206eacf37ec33be711cb6a80b14ddf2f178bfeed2dfdf69c140fa1f51b5b6f4",
-      "mode": "heuristic",
-      "next_review_at": "2026-11-23T02:37:18.818740+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530599+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role itself fits well: infrastructure-focused forward deployed work on Kubernetes/Helm, private cloud and on-prem deployment. However, the JD explicitly places it in Ottawa or remote within Canada, Canadian public sector, with Top Secret clearance preferred. Canada is not an enabled region, so location is a clear mismatch. No overall experience requirement is stated.",
       "signature": "9e1bed340ef705908c8bf3a218f50757050871863f454cea39aefdbee483bdc8"
     },
     "Cohere::556467eb-3dc8-46e2-b015-277872210997": {
@@ -7936,17 +8294,17 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "outside",
-        "ai_note": "Infrastructure-focused forward deployed role (Kubernetes, Helm, private cloud deployments) fits the candidate's skills well, but it is explicitly North America, located in Canadian cities with remote within Canada. None of these are in the candidate's enabled regions (India, UAE, Europe). Overall experience required is unstated.",
+        "ai_note": "An infrastructure-focused forward deployed role (Kubernetes, Helm, private-cloud deployment) that fits the candidate's profile. However, the role is explicitly Canada-based (Toronto, Vancouver, Ottawa, Montreal remote), which is outside the enabled regions of India, UAE and Europe. No overall experience requirement is stated.",
         "ai_relevance": "relevant",
-        "ai_score": 20
+        "ai_score": 25
       },
-      "at": "2026-12-17T00:50:34+00:00",
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "f9e6f64eab1e6fcc6077463ad2c6ecc36c52cc69147f9f15fcf8754dcd799365",
       "mode": "ai",
-      "next_review_at": "2026-12-24T00:50:34.293905+00:00",
+      "next_review_at": "2026-12-25T10:16:38.530569+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Infrastructure-focused forward deployed role (Kubernetes, Helm, private cloud deployments) fits the candidate's skills well, but it is explicitly North America, located in Canadian cities with remote within Canada. None of these are in the candidate's enabled regions (India, UAE, Europe). Overall experience required is unstated.",
-      "signature": "fbf4b127af6950dcab8fe5c2d6c1dd1963f37f8c642d36ecb5242a7da5d4f2fd"
+      "reason": "An infrastructure-focused forward deployed role (Kubernetes, Helm, private-cloud deployment) that fits the candidate's profile. However, the role is explicitly Canada-based (Toronto, Vancouver, Ottawa, Montreal remote), which is outside the enabled regions of India, UAE and Europe. No overall experience requirement is stated.",
+      "signature": "c9b94a90048239f54e2141eb63429e8a98e49a3773bc2e53d62685e3fb473a25"
     },
     "Cohere::c0643e5b-41e0-468d-bec9-62f93eae841c": {
       "ai_assessment": {
@@ -8281,17 +8639,17 @@
         "ai_decision": "reject",
         "ai_experience_fit": "above_band",
         "ai_location_fit": "allowed",
-        "ai_note": "This is an engineering management and big data professional services role focused on data engineering, rather than infrastructure automation, DevOps, SRE, or platform engineering. Furthermore, it requires 12+ years of experience which exceeds the candidate's max limit.",
+        "ai_note": "Customer-facing management of Big Data engineers (Spark/Hadoop) for professional services, not infrastructure automation; requires 12+ years, above the 11-year max. Bengaluru/Remote India location is fine.",
         "ai_relevance": "irrelevant",
-        "ai_score": 15
+        "ai_score": 8
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "f9ca4beb4debfed5f58f2e9721b4ad5f9a577119b3b41ca4d79af0796b6f5008",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275841+00:00",
+      "next_review_at": "2026-12-25T10:16:38.530486+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is an engineering management and big data professional services role focused on data engineering, rather than infrastructure automation, DevOps, SRE, or platform engineering. Furthermore, it requires 12+ years of experience which exceeds the candidate's max limit.",
-      "signature": "93d6969c92a8477cfbd0bdb301afd85e01171ab28119ca8824b8a27ddd3bd7d8"
+      "reason": "Customer-facing management of Big Data engineers (Spark/Hadoop) for professional services, not infrastructure automation; requires 12+ years, above the 11-year max. Bengaluru/Remote India location is fine.",
+      "signature": "6194dc9a8b61f399ce4d22efde4f3948ce621dcdceb4c46e2546c00de3d7e7c7"
     },
     "Databricks::8540455002": {
       "ai_assessment": {
@@ -8692,17 +9050,17 @@
         "ai_decision": "reject",
         "ai_experience_fit": "above_band",
         "ai_location_fit": "allowed",
-        "ai_note": "This is an engineering management and customer-facing consulting role (Forward Deployed Engineering Manager) focusing on data and AI solutions, requiring 12+ years of experience. It is not an infrastructure, SRE, or platform engineering role.",
+        "ai_note": "Customer-facing FDE management role focused on software/data/AI solution delivery, not infrastructure automation; requires 15+ years (above the 11-year max) with drop_out_of_band enabled. Remote India location is allowed.",
         "ai_relevance": "irrelevant",
-        "ai_score": 35
+        "ai_score": 5
       },
-      "at": "2026-12-14T14:48:06+00:00",
-      "jd_hash": "0727598ad228fce36a3af5e160d69a32574e2da11cbbdcda2fe3a173447387fe",
+      "at": "2026-12-18T10:16:38+00:00",
+      "jd_hash": "048fa5e0f7bd4cf3f3a02fd6ae3255f1dc4bd5648a03f2e6213f5dedba4079a9",
       "mode": "ai",
-      "next_review_at": "2026-12-21T14:48:06.882277+00:00",
+      "next_review_at": "2026-12-25T10:16:38.530513+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is an engineering management and customer-facing consulting role (Forward Deployed Engineering Manager) focusing on data and AI solutions, requiring 12+ years of experience. It is not an infrastructure, SRE, or platform engineering role.",
-      "signature": "335c2302fa6a164c43a3d4f0cb8bcce16b199a092278181dba4c67976d8e0f00"
+      "reason": "Customer-facing FDE management role focused on software/data/AI solution delivery, not infrastructure automation; requires 15+ years (above the 11-year max) with drop_out_of_band enabled. Remote India location is allowed.",
+      "signature": "1604e5423eb06d143b1284e2ce734f735cf89ccdb7916cda26d17ff5cfe5fd72"
     },
     "Databricks::8746374002": {
       "ai_assessment": {
@@ -9422,13 +9780,20 @@
       "signature": "e7caa3514e16e7fe1a46257e894596eb8943aab4870878a8bd83b3f8b3e58589"
     },
     "Deliveroo::8206345": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a Staff Product Manager role for a GenAI platform (strategy, roadmap, stakeholders), not hands-on infrastructure automation or DevOps/SRE engineering. The London location is allowed, and the 8+ years of product management experience falls within the band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 12
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "528baf7d84b479ea5ff2da8e33dfca5256d56c19ed6d6bdc91f81197e66fae6d",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296240+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.532173+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is a Staff Product Manager role for a GenAI platform (strategy, roadmap, stakeholders), not hands-on infrastructure automation or DevOps/SRE engineering. The London location is allowed, and the 8+ years of product management experience falls within the band.",
       "signature": "3f30587457a2d9625a4211568d4cf15d0021ea41449e256a85c67a4535be804f"
     },
     "Deutsche Bank::R0341951": {
@@ -9880,6 +10245,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Forward deployed role centered on product code contributions (Ruby on Rails/Go), AI adoption with customers and thought leadership, not infrastructure/platform deployment. Infra is only a diagnostic domain. Location (Ireland/Germany/Netherlands/UK remote) is allowed; no explicit years stated.",
       "signature": "1e094cf9bba4ed5b6ad93c62a4c13ebb6c0cc3741951d543245047f937aa94cd"
+    },
+    "GitLab::8988355002": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Primarily a Python backend/AI application engineering role (AI Gateway features, APIs, model routing, pytest); infrastructure is run by a separate AI Core Infra team and Kubernetes/cloud are optional. UK remote is allowed; no overall years stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-18T10:16:38+00:00",
+      "jd_hash": "c87199fbe79d8ef0855e35d982cb844612288c34d69c30123b883b64507474dd",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530443+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Primarily a Python backend/AI application engineering role (AI Gateway features, APIs, model routing, pytest); infrastructure is run by a separate AI Core Infra team and Kubernetes/cloud are optional. UK remote is allowed; no overall years stated.",
+      "signature": "95bf01733c5e5e903e75a4b37f1c92c03c3e488d1acea77ea3854f60cad6f77a"
     },
     "Grafana Labs::6277262004": {
       "ai_assessment": {},
@@ -11377,13 +11759,20 @@
       "signature": "190a3b0a9e8748058921f3ba0d2ba4d6fa17e2b5522a84cd343a09127e121a10"
     },
     "Microsoft::1970393556945429": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Tokyo, Japan is outside the enabled India/UAE/Europe regions and the role requires Japanese fluency. It is a customer-embedded software engineering FDE role rather than infrastructure or platform work. The 6+ years overall requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "89e5c57985ff0bc98fd5fb2be19a175874022b0335960e75b0263e77fa6c9a7a",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295620+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531317+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Tokyo, Japan is outside the enabled India/UAE/Europe regions and the role requires Japanese fluency. It is a customer-embedded software engineering FDE role rather than infrastructure or platform work. The 6+ years overall requirement is within band.",
       "signature": "b247683fff32b82a94adc606e4b390bdad98dbba96cd1520e3c70c033365dcf0"
     },
     "Microsoft::1970393556997609": {
@@ -11461,13 +11850,20 @@
       "signature": "986d71892f51fdd4d0d4b80bf8b79ff06a7378b1e12121bc91bb3d98e18f8532"
     },
     "Microsoft::1970393557046973": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role is in Shanghai, China, which is outside the enabled India, UAE and Europe regions. The work is mainly software engineering on AI SRE agents rather than infrastructure automation, though it has some reliability and observability overlap. The stated 4+ years is within band.",
+        "ai_relevance": "uncertain",
+        "ai_score": 20
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "af16985a4bc9505e6dd07ee4350707fd6931c11d85690526d4e9906b2ea13e96",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295562+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531227+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "The role is in Shanghai, China, which is outside the enabled India, UAE and Europe regions. The work is mainly software engineering on AI SRE agents rather than infrastructure automation, though it has some reliability and observability overlap. The stated 4+ years is within band.",
       "signature": "a7148d4d762e5fe53922c94585c3fb39a7acef33c0902d275ac16dfe1e1000be"
     },
     "Microsoft::1970393557047481": {
@@ -11583,24 +11979,55 @@
       "signature": "f480d292e5f1ac489bff0c6ecb9866509c41b1947346f19b88055dd8f9eec7ac"
     },
     "Microsoft::1970393557106849": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Technical pre-sales Solution Engineer role (consultative selling, demos, PoCs), not hands-on infrastructure automation. Located in Bangkok, Thailand, outside the enabled India/UAE/Europe regions. Its 3-5+ year experience minimums fit the band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "54774f2ce4eb6c533f22221e4019378e91a679ec25496011fc28c5cd9578bb5e",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295604+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531285+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Technical pre-sales Solution Engineer role (consultative selling, demos, PoCs), not hands-on infrastructure automation. Located in Bangkok, Thailand, outside the enabled India/UAE/Europe regions. Its 3-5+ year experience minimums fit the band.",
       "signature": "256137990fe58862216fb047cebde4537c0907f0aa909c5dab0b3aa21f0d8f78"
     },
     "Microsoft::1970393557114704": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Datacenter industrial controls role (Modbus/BACnet, HVAC, electrical monitoring), not infrastructure automation or DevOps. Warsaw, Poland is not in the configured Europe location list. No overall years requirement is stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "b51c512c000cab8b912e009f9e457314fccba5814432297eebf1dbd65f661df5",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295579+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531255+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Datacenter industrial controls role (Modbus/BACnet, HVAC, electrical monitoring), not infrastructure automation or DevOps. Warsaw, Poland is not in the configured Europe location list. No overall years requirement is stated.",
       "signature": "d3e2cc4b014ad0b6e15cec08eafd5a149730a55a09b1067965472f5614344d95"
+    },
+    "Microsoft::1970393557135118": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Despite 'Azure DevOps' in the title, this is a C# backend product software engineering role, not infrastructure automation. It is located in Belgrade, Serbia, which is not among the configured locations. No overall years requirement is stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 12
+      },
+      "at": "2026-12-18T10:16:38+00:00",
+      "jd_hash": "34871b5a15f2e86f039caec132966665088aa1e9b7de69e922ef19be20bec267",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531199+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Despite 'Azure DevOps' in the title, this is a C# backend product software engineering role, not infrastructure automation. It is located in Belgrade, Serbia, which is not among the configured locations. No overall years requirement is stated.",
+      "signature": "3d2c53243ce0311773211fe322b9b033fcd3a9f9b0c29e1007e575f1382bf24d"
     },
     "MongoDB::8153137": {
       "ai_assessment": {
@@ -11688,13 +12115,20 @@
       "signature": "5dea454ee24752dfd651d837c7ba398bd3d34de5de5e846467b2f0b256748b61"
     },
     "Morgan Stanley::549801185670": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "above_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Hong Kong is outside the enabled regions (India, UAE, Europe), and the JD requires 15+ years, above the 11-year max. Drop_out_of_band is true. The role is senior ITIL production-management and people leadership rather than hands-on infrastructure automation.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "41b39b644b96424ddc4a6d1806aa2bbec52f359a0fdd702716b7a2343a9e4723",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296268+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.532203+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Hong Kong is outside the enabled regions (India, UAE, Europe), and the JD requires 15+ years, above the 11-year max. Drop_out_of_band is true. The role is senior ITIL production-management and people leadership rather than hands-on infrastructure automation.",
       "signature": "e7ac5109a8711fad234a1b9e326042893206648d84927b9dcfe381afe56c51d4"
     },
     "N26::8268322": {
@@ -13222,6 +13656,23 @@
       "reason": "Role is business/enterprise workflow software engineering (finance, procurement integrations), not infrastructure automation; the 'platform' title is misleading. The location is San Francisco, with Remote likely US-only, which falls outside the enabled regions. Overall experience is unstated.",
       "signature": "7df343ad6ba72b7eac45711af8fd14da791f02ee81fac3a0ab145999d33067e5"
     },
+    "OpenAI::e86c5c00-30b7-4f96-a757-bf85629902b9": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "uncertain",
+        "ai_note": "This is a business strategy, finance and GTM operations role for OpenAI's forward deployed business, with no infrastructure automation work. The 8+ years asked for is in consulting or BizOps, not engineering. Location is San Francisco (Remote), and the posting doesn't say whether India, UAE or Europe are eligible.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 3
+      },
+      "at": "2026-12-18T10:16:38+00:00",
+      "jd_hash": "644fc25dac947e1daeb795446180314c0d45bc8a45ff24f33d8a3c0946d711b9",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530538+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This is a business strategy, finance and GTM operations role for OpenAI's forward deployed business, with no infrastructure automation work. The 8+ years asked for is in consulting or BizOps, not engineering. Location is San Francisco (Remote), and the posting doesn't say whether India, UAE or Europe are eligible.",
+      "signature": "5a0d3576261a6be4d3e69347fa70c0ab6420f2dbbfb6e79d42b85d49994637a5"
+    },
     "OpenAI::ed9255f0-981f-49e9-8b01-9fd203141929": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -13301,13 +13752,20 @@
       "signature": "88ba92831439629ad23c161a801fe292907cfec4b6772615659a0641d1ec5062"
     },
     "PayPal::274923651019": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Tokyo, Japan only (hybrid 3 days in office), which is outside the enabled India/UAE/Europe regions. The role is also largely IT/identity admin (JumpCloud, PingID, Jira) with only partial infrastructure work. The 3+ years requirement is within band.",
+        "ai_relevance": "uncertain",
+        "ai_score": 15
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "99f40b1494e5483121ef7158d83e005cd86dbd9a9a864558c1a335743706f113",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296327+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.532287+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 3+ yrs",
+      "reason": "Tokyo, Japan only (hybrid 3 days in office), which is outside the enabled India/UAE/Europe regions. The role is also largely IT/identity admin (JumpCloud, PingID, Jira) with only partial infrastructure work. The 3+ years requirement is within band.",
       "signature": "894c0ddfdfa1af2144075111812e0f1dd8e31fffe2aeb6ebfadb4895b8e76f0e"
     },
     "Paytm::7e33e30e-af1e-4f21-ae0c-b91881731bb7": {
@@ -13377,6 +13835,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "SRE tooling and infrastructure automation role at product company in Bengaluru, but the explicit 2-4 year range has an upper limit at least two years below the candidate's 6 years, so it is below band; drop_out_of_band is true. The role is also Go/software-heavy.",
       "signature": "37d08803fab4a555120bc7ebeafdd2cda918d6c21671953787b367a3049828ff"
+    },
+    "PhonePe::1000000000008916": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "below_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a relevant SRE/Linux infra automation role at a product company in Bengaluru, but it explicitly asks for 1-4 years. That upper limit is two years below the candidate's 6, and drop_out_of_band is true, so it is rejected.",
+        "ai_relevance": "relevant",
+        "ai_score": 35
+      },
+      "at": "2026-12-18T10:16:38+00:00",
+      "jd_hash": "ae944f7208d27453b3431c44fa4256f8a4097231aaea3b5d1f2c5fd6a3e7d04f",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.530353+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This is a relevant SRE/Linux infra automation role at a product company in Bengaluru, but it explicitly asks for 1-4 years. That upper limit is two years below the candidate's 6, and drop_out_of_band is true, so it is rejected.",
+      "signature": "e0b925f82d1eeeacacd732b464d5cec92be6b8e3bab612d34d0ff5f62d2f40f5"
     },
     "Rubrik::8273808": {
       "ai_assessment": {
@@ -13702,13 +14177,20 @@
       "signature": "6a6b1ec0d6c8ba4e2bde67e46a95629398803b6b023230214228017f48cf9087"
     },
     "Salesforce::JR350182": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Sales-category forward deployed role building Agentforce AI agents, data pipelines and full-stack solutions, not infrastructure/Kubernetes deployment. Located in Bogota, Colombia, outside the enabled regions. Experience requirement of 3+ years is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "20f189195953590be266f2b4bf15febccde458713e4d099be77dd98306f7e988",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295882+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531769+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Sales-category forward deployed role building Agentforce AI agents, data pipelines and full-stack solutions, not infrastructure/Kubernetes deployment. Located in Bogota, Colombia, outside the enabled regions. Experience requirement of 3+ years is within band.",
       "signature": "8eee94d593886c9655d67ea66729fc9fdefacd93f95d8a8d516773b0da5b2422"
     },
     "Salesforce::JR350254": {
@@ -13729,13 +14211,20 @@
       "signature": "b044f2150053c2c4f52d041ec2e976bbcde9d4fa4ef08aee05a2ec2195a61056"
     },
     "Salesforce::JR350790": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Sales-org forward deployed role focused on agentic AI apps, full-stack, prompts and data pipelines, not infrastructure. Zurich, Switzerland is not among the enabled locations, and the role requires German or French. The 7+ years minimum is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "f340239c51887002535e9ec511f910117eee9d3004adc78c1ed91f126030f2b2",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295998+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531885+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Sales-org forward deployed role focused on agentic AI apps, full-stack, prompts and data pipelines, not infrastructure. Zurich, Switzerland is not among the enabled locations, and the role requires German or French. The 7+ years minimum is within band.",
       "signature": "375e79e4a08baa62a0cb346512e1522e482bfe5750bf2dc72ee8d592a6431d83"
     },
     "Salesforce::JR352223": {
@@ -13807,13 +14296,20 @@
       "signature": "c31870b3e4efd7ba0a9db0ed3b983b4158b45051548f81aa8500a8f79f0bbed8"
     },
     "Salesforce::JR355047": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Sales-category forward deployed role building Agentforce AI agents, data integration and Salesforce apps; not infrastructure/Kubernetes/platform work. Located in Tokyo, Japan (outside the enabled regions) and requires fluent Japanese. 5+ years is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "54b762438145a189a82bb8125d5fc5450872165d24d054e2a704a4e9a91dc778",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295852+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531715+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Sales-category forward deployed role building Agentforce AI agents, data integration and Salesforce apps; not infrastructure/Kubernetes/platform work. Located in Tokyo, Japan (outside the enabled regions) and requires fluent Japanese. 5+ years is within band.",
       "signature": "f1ad7ef7b269dd24240c42095679079be24a0f27b72b51318186022aab9fd164"
     },
     "Salesforce::JR355425": {
@@ -13878,13 +14374,20 @@
       "signature": "81874ebc3fb31e9f3a0b2826c9675f8cb872e992ea247477f41d5edbc7394338"
     },
     "Salesforce::JR358253": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "uncertain",
+        "ai_note": "Sales-category Forward Deployed Engineer building Agentforce voice AI agents, prompts, data pipelines and customer delivery; not infrastructure/Kubernetes/platform work. 3+ years stated. Madrid, Spain is not explicitly in the configured Europe locations (EMEA South team mentioned), and Spanish is required.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "d0bfb8b0d850e3c6d79d18a8f48913d1db19994d399fabb448c440ded965ee6a",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295903+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531792+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 3+ yrs",
+      "reason": "Sales-category Forward Deployed Engineer building Agentforce voice AI agents, prompts, data pipelines and customer delivery; not infrastructure/Kubernetes/platform work. 3+ years stated. Madrid, Spain is not explicitly in the configured Europe locations (EMEA South team mentioned), and Spanish is required.",
       "signature": "3c397c29940f175e07ba3a11ff7762ca475ac96b552235e55f0b1d706cf0d86f"
     },
     "Salesforce::JR358258": {
@@ -14017,13 +14520,20 @@
       "signature": "4ca495830e165b3e3eb4fbbdb7296d86696ca82238e8bd5fcd79ac1bba637ef8"
     },
     "Salesforce::JR361108": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "uncertain",
+        "ai_note": "Sales-category forward deployed role building Agentforce agentic AI apps (Apex, LWC, data pipelines, Salesforce platform expertise) rather than infrastructure/Kubernetes/platform deployment. 6+ years fits. Madrid, Spain is not in the configured location list (enabled Europe locations are Ireland, Germany, Netherlands, UK, EMEA), so location is uncertain rather than confirmed. Spanish fluency is also required.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 12
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "d3de9e31ea26f84fee13bf1e941565f4df53cea9152618ec2a70129aa043046f",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295922+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531813+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 6+ yrs",
+      "reason": "Sales-category forward deployed role building Agentforce agentic AI apps (Apex, LWC, data pipelines, Salesforce platform expertise) rather than infrastructure/Kubernetes/platform deployment. 6+ years fits. Madrid, Spain is not in the configured location list (enabled Europe locations are Ireland, Germany, Netherlands, UK, EMEA), so location is uncertain rather than confirmed. Spanish fluency is also required.",
       "signature": "3742170ad6008413e8a63877c1f5109338f2383db59dcaeb8ea85295fdfb2644"
     },
     "Salesforce::JR361110": {
@@ -14163,13 +14673,20 @@
       "signature": "d5c7c09788a08d674465ff5db59e701aed06aba9bdf55bc7f3318ff400f59421"
     },
     "Salesforce::JR364074": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Sales-category forward deployed role building Agentforce agentic apps, Apex/LWC, and data pipelines rather than infrastructure or Kubernetes. Oslo, Norway is not among the configured enabled locations. The 6+ years requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "44076090b5c14ee626003dc1e7db6c5259ea6a3ef4c69fb75440588b6a8afdb7",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295686+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531416+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 6+ yrs",
+      "reason": "Sales-category forward deployed role building Agentforce agentic apps, Apex/LWC, and data pipelines rather than infrastructure or Kubernetes. Oslo, Norway is not among the configured enabled locations. The 6+ years requirement is within band.",
       "signature": "23096c2896b5117a41d3526037833192153f6d12a26a2442323c77b4babaa87c"
     },
     "Salesforce::JR364467": {
@@ -14292,23 +14809,37 @@
       "signature": "add961cb0aa94c81141b421f244411d09a475fc3589d0918c366fd78e691c834"
     },
     "Salesforce::JR365370": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Strong SRE/infra automation role (K8s, Terraform, GPU AIOps, observability), 5+ yrs fits, but all listed locations are US cities (SF, Boston, NYC, Seattle, etc.) with US salary ranges—outside enabled India/UAE/Europe regions.",
+        "ai_relevance": "relevant",
+        "ai_score": 20
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "e51519f610ccc55b429471ffa206ea9e4f2ed095a63608be3a7bd737a53f8858",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295828+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531689+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 5+ yrs",
+      "reason": "Strong SRE/infra automation role (K8s, Terraform, GPU AIOps, observability), 5+ yrs fits, but all listed locations are US cities (SF, Boston, NYC, Seattle, etc.) with US salary ranges—outside enabled India/UAE/Europe regions.",
       "signature": "a68fa0be5f9cfc5e51d476c6efb34eb6c9e6185bd16778a5222d29aae8ecd22c"
     },
     "Salesforce::JR365544": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Salesforce Agentforce FDE in Seoul (Sales category): building AI agents, data integration, Apex/LWC, Korean fluency required. This is customer-facing solution engineering, not infrastructure. Seoul is outside the enabled regions. The 5+ year requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "4b745b22a751d321a8b0df6a77bbc408da94eb82c57bfbdda1a15bcbcab0628d",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295808+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531660+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Salesforce Agentforce FDE in Seoul (Sales category): building AI agents, data integration, Apex/LWC, Korean fluency required. This is customer-facing solution engineering, not infrastructure. Seoul is outside the enabled regions. The 5+ year requirement is within band.",
       "signature": "8d2e818e7600f531bb08ec5557b1f26dfe47acc5c9ba9b3c8731ed6552bc372e"
     },
     "Salesforce::JR365751": {
@@ -14526,33 +15057,54 @@
       "signature": "66aca7fb1638217436c78250594c6cc5b567277689af3c35e2b6388e2ce3d572"
     },
     "Salesforce::JR368804": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Sales-category forward deployed role focused on building Agentforce agentic apps, Salesforce Apex/LWC, and data pipelines, not infrastructure or Kubernetes. Requires 6+ years, which is within band. Stockholm, Sweden is not among the enabled locations.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "44076090b5c14ee626003dc1e7db6c5259ea6a3ef4c69fb75440588b6a8afdb7",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295768+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531548+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 6+ yrs",
+      "reason": "Sales-category forward deployed role focused on building Agentforce agentic apps, Salesforce Apex/LWC, and data pipelines, not infrastructure or Kubernetes. Requires 6+ years, which is within band. Stockholm, Sweden is not among the enabled locations.",
       "signature": "00465758ba594ef0f5a7c26e70225e549816800d7041cdcb4615f09f793ba2e7"
     },
     "Salesforce::JR368805": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "uncertain",
+        "ai_note": "Salesforce forward deployed role in the Sales job category, focused on Agentforce/Apex app building, data pipelines and customer delivery, not infrastructure or Kubernetes deployment. DevOps is only a nice-to-have. 6+ years is within band. Copenhagen, Denmark is not among the listed Europe locations, so location fit is uncertain.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 12
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "44076090b5c14ee626003dc1e7db6c5259ea6a3ef4c69fb75440588b6a8afdb7",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295747+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531515+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 6+ yrs",
+      "reason": "Salesforce forward deployed role in the Sales job category, focused on Agentforce/Apex app building, data pipelines and customer delivery, not infrastructure or Kubernetes deployment. DevOps is only a nice-to-have. 6+ years is within band. Copenhagen, Denmark is not among the listed Europe locations, so location fit is uncertain.",
       "signature": "7915968ee58777fbb547a85955e3ccad5bfc5573cbf892d94c3db45da320545d"
     },
     "Salesforce::JR368806": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Sales-category Salesforce Agentforce forward deployed role centered on agentic AI app building, Apex/LWC and data pipelines, not infrastructure/Kubernetes; DevOps is only a nice-to-have. 6+ years fits, but Espoo, Finland is not among the enabled locations.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "44076090b5c14ee626003dc1e7db6c5259ea6a3ef4c69fb75440588b6a8afdb7",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295726+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531481+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 6+ yrs",
+      "reason": "Sales-category Salesforce Agentforce forward deployed role centered on agentic AI app building, Apex/LWC and data pipelines, not infrastructure/Kubernetes; DevOps is only a nice-to-have. 6+ years fits, but Espoo, Finland is not among the enabled locations.",
       "signature": "76dd62ef8d7e7c6c85e1d3f737736fcd2ecc181f38f06efa5bce32772d0b7e45"
     },
     "Salesforce::JR368808": {
@@ -14560,16 +15112,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a software/solutions engineering role focused on Salesforce CRM customization, Agentforce, and customer-facing application delivery rather than DevOps, SRE, or infrastructure automation. Additionally, the location (Belgium) is outside the candidate's allowed regions.",
+        "ai_note": "Salesforce Agentforce forward deployed role focused on Apex, LLM agent development, data integration and customer-facing solution delivery, not infrastructure or Kubernetes. Requires 5+ years, which is within band. The location is Brussels, Belgium, which is not among the configured Europe locations.",
         "ai_relevance": "irrelevant",
-        "ai_score": 15
+        "ai_score": 10
       },
-      "at": "2026-12-11T06:33:48+00:00",
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "fdc08148275138abce45a09f4a351f9993fa28d3bad9a432f5dacdbf9f58139e",
       "mode": "ai",
-      "next_review_at": "2026-12-18T06:33:48.972047+00:00",
+      "next_review_at": "2026-12-25T10:16:38.531615+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a software/solutions engineering role focused on Salesforce CRM customization, Agentforce, and customer-facing application delivery rather than DevOps, SRE, or infrastructure automation. Additionally, the location (Belgium) is outside the candidate's allowed regions.",
+      "reason": "Salesforce Agentforce forward deployed role focused on Apex, LLM agent development, data integration and customer-facing solution delivery, not infrastructure or Kubernetes. Requires 5+ years, which is within band. The location is Brussels, Belgium, which is not among the configured Europe locations.",
       "signature": "9474de57c3225608cb9fd3a0b13a7ead18a35210ba4aaf85f0ff1c9555ff95c9"
     },
     "Salesforce::JR369314": {
@@ -14590,13 +15142,20 @@
       "signature": "fa29f5dbd71dc108c17445c65278e2de02cf8d843996432a42bf3b5739226236"
     },
     "Salesforce::JR369375": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "SRE role with automation and AWS, but onsite in Herndon, Virginia (US), with US citizenship and TS/SCI polygraph clearance required. This is outside the enabled India, UAE and Europe regions, and overall experience is unstated.",
+        "ai_relevance": "relevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "a07e51424e36f6610abed8822f84717937433b854bf0d3d35d944daaa5564c7b",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295708+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531449+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "SRE role with automation and AWS, but onsite in Herndon, Virginia (US), with US citizenship and TS/SCI polygraph clearance required. This is outside the enabled India, UAE and Europe regions, and overall experience is unstated.",
       "signature": "66fcb9cd096b0bcacae71a8d7c1a4ec8cd3ba2ecf0a27b7ced7f9342c04b8b89"
     },
     "Salesforce::JR369730": {
@@ -14651,23 +15210,54 @@
       "signature": "3e7b50ddf4c3db660d4f6a9bec4e0489d9a0b0e983223e314eabe7878207a3f4"
     },
     "Salesforce::JR369926": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Forward deployed role focused on building Fin AI agents, LLM/RAG apps, Python/JS integration and stakeholder work, not infrastructure. Locations are New York and Indianapolis, US-only, outside enabled regions. The 6+ years requirement fits.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "a3bd45ea0c6c71386802431309dddf8c353369d97035dc4f4905a25a671b8768",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295942+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531837+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 6+ yrs",
+      "reason": "Forward deployed role focused on building Fin AI agents, LLM/RAG apps, Python/JS integration and stakeholder work, not infrastructure. Locations are New York and Indianapolis, US-only, outside enabled regions. The 6+ years requirement fits.",
       "signature": "38e243262b16a815eeb724493311083b5a8f24d144d045f386453163738dae41"
     },
-    "Salesforce::JR370101": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
-      "jd_hash": "f410be69c7a0c8118dcec1896e56a7d960847202b4b7e2b7e140936af7f86d60",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295664+00:00",
+    "Salesforce::JR369990": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Sales-category forward deployed role building Agentforce agentic apps, requiring Salesforce (Apex/LWC) and data expertise. It is not infrastructure/Kubernetes/platform focused, and DevOps appears only as a nice-to-have. Dubai is an allowed location and 6+ years is within band, but the role is a clear functional mismatch.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 12
+      },
+      "at": "2026-12-18T10:16:38+00:00",
+      "jd_hash": "21963469cb06a092bc9a419726aeaa61f921d759a0cbc495077c04fd6bbe4099",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531346+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 6+ yrs",
+      "reason": "Sales-category forward deployed role building Agentforce agentic apps, requiring Salesforce (Apex/LWC) and data expertise. It is not infrastructure/Kubernetes/platform focused, and DevOps appears only as a nice-to-have. Dubai is an allowed location and 6+ years is within band, but the role is a clear functional mismatch.",
+      "signature": "b8f54ea429cf610a7e96191e3b148dfc2f32fcc2917ac7942fbd07f741428ca9"
+    },
+    "Salesforce::JR370101": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Forward deployed role centered on building Agentforce agentic apps, Salesforce Apex/LWC, data pipelines and customer delivery, with DevOps only a nice-to-have. It is not infrastructure-focused and requires Italian. Milan, Italy is not among the enabled locations. The 6+ years requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-18T10:16:38+00:00",
+      "jd_hash": "f410be69c7a0c8118dcec1896e56a7d960847202b4b7e2b7e140936af7f86d60",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531380+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Forward deployed role centered on building Agentforce agentic apps, Salesforce Apex/LWC, data pipelines and customer delivery, with DevOps only a nice-to-have. It is not infrastructure-focused and requires Italian. Milan, Italy is not among the enabled locations. The 6+ years requirement is within band.",
       "signature": "51ad622f0692d9895cde06a19a36b5f51376102d80cab2b65ad7d18f0dd3a751"
     },
     "Salesforce::JR370703": {
@@ -14681,24 +15271,55 @@
       "signature": "2af61684dd3a35ad8a1076d8cd67de0ee49704f99b062e4cfab7584e852448d4"
     },
     "Salesforce::JR370705": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Forward deployed role focused on AI research prototypes, demos and customer incubations (Python/JS, Salesforce apps), not infrastructure. All locations are US cities, outside the enabled India/UAE/Europe regions. No overall years of experience are stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "6a3ece98d16c7b3b53a5dba23930ee434551c70c7a9e45df27ed0aec4a689c37",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295960+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531860+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Forward deployed role focused on AI research prototypes, demos and customer incubations (Python/JS, Salesforce apps), not infrastructure. All locations are US cities, outside the enabled India/UAE/Europe regions. No overall years of experience are stated.",
       "signature": "51e6dd8b75d2a3d727aec19fb8d106f96f1d96f0c3fe6402a81ccc28708d2b7b"
     },
     "Salesforce::JR371273": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "US-only locations (Herndon, Boston, Denver, Seattle, SF) with US citizenship requirement, outside enabled regions; role leans toward program management rather than hands-on infrastructure automation; no overall experience stated.",
+        "ai_relevance": "uncertain",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "14ace59820afbfff681dd8e6e3f1787a5049e91611282e8ab08fc1cc60b51c21",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.295788+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531582+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "US-only locations (Herndon, Boston, Denver, Seattle, SF) with US citizenship requirement, outside enabled regions; role leans toward program management rather than hands-on infrastructure automation; no overall experience stated.",
       "signature": "74ccd83cc16a04be89dfb6458833400f9f85db71ea109a401e8b9556b6fe39a0"
+    },
+    "Salesforce::JR372980": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "uncertain",
+        "ai_note": "Sales-category Forward Deployed role centered on building agentic AI solutions, prompts, data pipelines and full-stack customer delivery, not infrastructure/Kubernetes/platform automation. 3+ years is within band. Brussels, Belgium is not an explicitly listed Europe location, so location fit is uncertain.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 12
+      },
+      "at": "2026-12-18T10:16:38+00:00",
+      "jd_hash": "97b668ad1ecd881166fdb30721f29fc99c9a997cd190a06952eda041b8e9a926",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531747+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Sales-category Forward Deployed role centered on building agentic AI solutions, prompts, data pipelines and full-stack customer delivery, not infrastructure/Kubernetes/platform automation. 3+ years is within band. Brussels, Belgium is not an explicitly listed Europe location, so location fit is uncertain.",
+      "signature": "7c15b8fcb85dac982ea6797c43e6636bf77c6073a7c6e831b16dffc07b3a6a61"
     },
     "Snowflake::41d2a8ca-5bcc-4e83-9076-f5cf7473da67": {
       "ai_assessment": {
@@ -14769,13 +15390,20 @@
       "signature": "2fa518ef5d0c97d72f773b9731b2bafe3aa995f574d0cd7d136695a6887bb2cc"
     },
     "Stripe::7230452": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Customer-facing full-stack forward deployed role (TypeScript/React/Next.js product features), not infrastructure automation. The JD names a New York HQ, outside the enabled regions. The 5+ years requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "9aa259094eab7884aac6c73b35f9431c99128403318a205d4cf599ff1f63e2d3",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296029+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531925+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Customer-facing full-stack forward deployed role (TypeScript/React/Next.js product features), not infrastructure automation. The JD names a New York HQ, outside the enabled regions. The 5+ years requirement is within band.",
       "signature": "59f86e2b18e13f8668962112c20c5f7c09e5e93ed8144100dc8b5f5a86b70c89"
     },
     "Stripe::7747640": {
@@ -14796,23 +15424,37 @@
       "signature": "36c6a8b02f6366eb5ca3b1ba7141560eb3c64cc09cd358e14cfd44e84d9f4751"
     },
     "Stripe::7939868": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "ML Platform infrastructure role is relevant and its 10+ years requirement is within the 11-year limit, but it is located only in San Francisco, Seattle and NYC (US), outside the enabled India/UAE/Europe regions.",
+        "ai_relevance": "relevant",
+        "ai_score": 20
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "d3160edf9af342b43852eb5fc15aa99faa23bc31f2664747635053cf5b181b99",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296099+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.532019+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 10+ yrs",
+      "reason": "ML Platform infrastructure role is relevant and its 10+ years requirement is within the 11-year limit, but it is located only in San Francisco, Seattle and NYC (US), outside the enabled India/UAE/Europe regions.",
       "signature": "1b1811adf6a6f07d09162f8e448664cb538866c5a008a9f8c16a839e2288e82b"
     },
     "Stripe::7947546": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "This is an engineering management role leading customer-facing Forward Deployed Engineers who build integrations and product features (Node/React), not infrastructure or platform automation. The only location given is NYC, which is outside India, the UAE and Europe. The JD states no overall years of experience.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "ef5fb11668a4d9870dea3d89c59fef00ceb05bc106d7ed43799f18c3dfc6d5ee",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296015+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531906+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "This is an engineering management role leading customer-facing Forward Deployed Engineers who build integrations and product features (Node/React), not infrastructure or platform automation. The only location given is NYC, which is outside India, the UAE and Europe. The JD states no overall years of experience.",
       "signature": "9fedd09fd0b89ae52105a70314c298bdec5c4f72ddbee8fdae0466960eff3405"
     },
     "Stripe::8181003": {
@@ -14826,33 +15468,54 @@
       "signature": "dc51aadddd71ed71e25252412441383b093c440586456ea37a63ce0b0f3fb2b3"
     },
     "Stripe::8358071": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Integration reliability role focused on payments partner ops, Ruby/Java code changes, SQL and project coordination, not infrastructure automation; Toronto is outside enabled regions; no overall experience stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "ed64775495b4e0f382286e299cb9babea6028db5c80f2340a7baa025efd8739d",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296085+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531998+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Integration reliability role focused on payments partner ops, Ruby/Java code changes, SQL and project coordination, not infrastructure automation; Toronto is outside enabled regions; no overall experience stated.",
       "signature": "d601d55704fb711402c2539ad7da85f4e20169d2570f0f539998090dca6d60c5"
     },
     "Stripe::8360332": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Toronto location is outside the enabled regions (India, UAE, Europe), and the JD gives no remote option. The role is mostly payments-integration reliability and technical support, with only some infrastructure migrations, so it is not a core infrastructure-automation role. The 2+ years overall requirement is within band.",
+        "ai_relevance": "uncertain",
+        "ai_score": 20
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "8ed7a39eec6028dc4baa2b6500122799a8f14600190ef228a7dcecb638bcd1b4",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296071+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531980+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Toronto location is outside the enabled regions (India, UAE, Europe), and the JD gives no remote option. The role is mostly payments-integration reliability and technical support, with only some infrastructure migrations, so it is not a core infrastructure-automation role. The 2+ years overall requirement is within band.",
       "signature": "ffdde2bd0906adbdf5fcf76fa7b3bc2f2d250acd6637a3dcf511f86d4820151a"
     },
     "Stripe::8406660": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Technical operations role centered on payments partner integrations, financial reconciliation and SQL/Ruby tooling, not infrastructure automation, DevOps or SRE. Its stated 2-6 years is within band. Toronto is outside the enabled regions (India, UAE, Europe).",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "98e5277dec45a31f70a4b8594f82c923b95d7723aeffd9c88172c44f7defc829",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296056+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531962+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Technical operations role centered on payments partner integrations, financial reconciliation and SQL/Ruby tooling, not infrastructure automation, DevOps or SRE. Its stated 2-6 years is within band. Toronto is outside the enabled regions (India, UAE, Europe).",
       "signature": "43f87de6e58f7a9bba90bb0788dbc3531b86c61d6d1dbacdd218eff009da9782"
     },
     "Stripe::8414532": {
@@ -14873,23 +15536,37 @@
       "signature": "1da713852162d442ed8836488aa8c0c26150dc0737ef6aa16f000f7679de267b"
     },
     "Stripe::8429801": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Technical operations role for fraud/payment integrations (SQL, Ruby/Java, partner comms), not infrastructure automation. The location, Toronto, is not in any enabled region. The stated 2-6 years overlaps the candidate's 6 years, so experience is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "b43fac9cc6750f469b8070eab0d3dc01f429c75864ee1148091d2cd2478c8cc5",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296042+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.531943+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Technical operations role for fraud/payment integrations (SQL, Ruby/Java, partner comms), not infrastructure automation. The location, Toronto, is not in any enabled region. The stated 2-6 years overlaps the candidate's 6 years, so experience is within band.",
       "signature": "b04b8bf98895a878d8c3eeb4759359d3af271d098a74b34e96a2f80549cfcabb"
     },
     "Stripe::8474306": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Location is San Francisco/Seattle only, which is outside India/UAE/Europe. The role is developer productivity for mobile/firmware release and device testing, so it only partly fits infrastructure work. The 10+ years required is within the 11-year band.",
+        "ai_relevance": "uncertain",
+        "ai_score": 15
+      },
+      "at": "2026-12-18T10:16:38+00:00",
       "jd_hash": "bc018a62f67c3ce060a7d874fdf52c04fb87c0dfd4d988efd1cbfb7ece8853b6",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296114+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-25T10:16:38.532041+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 10+ yrs",
+      "reason": "Location is San Francisco/Seattle only, which is outside India/UAE/Europe. The role is developer productivity for mobile/firmware release and device testing, so it only partly fits infrastructure work. The 10+ years required is within the 11-year band.",
       "signature": "ff1cef8100352d1fcd0e429b470722fbedf5ea36a506759a215c414966814c98"
     },
     "Sumo Logic::8349107": {
@@ -15258,26 +15935,6 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "This is a Staff Product Manager role requiring 5+ years of product management, not hands-on DevOps/SRE infrastructure automation. It is located in San Francisco with US salary bands, outside the enabled India, UAE and Europe regions.",
       "signature": "b1d3470462ff2730d67cf885c95285c671273aad587c54681889aa26b39e493f"
-    },
-    "Trivago::8937373002": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
-      "jd_hash": "1c10ee6fc93d1682db6d1ad92e2519f0563e4a5ef0aae317fc065bb42c45a53c",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296221+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
-      "signature": "47b3c65e7c5be89c29bceb050596aa17998e60e1c0ff246fe47b3325eafae127"
-    },
-    "Trivago::8963712002": {
-      "ai_assessment": {},
-      "at": "2026-12-17T00:50:34+00:00",
-      "jd_hash": "b1b84da4b9356a4dfe748031f82499da29289cadf82b48f210110dedaf1de906",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-17T06:50:34.296202+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
-      "signature": "988cc0c966845c9921eb1d43be5447cac6ffb419580a6173561418a2a549ccd3"
     },
     "Twilio::8494645": {
       "ai_assessment": {
