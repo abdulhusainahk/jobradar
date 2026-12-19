@@ -1,6 +1,74 @@
 {
   "initialized": true,
   "pending": {
+    "Adobe::R173250": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "uncertain",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 25,
+        "company": "Adobe",
+        "fit": {
+          "has_jd": false,
+          "matched": [
+            "Platform Engineering"
+          ],
+          "monitoring_only": false,
+          "score": 35,
+          "tier": "🟡 Moderate fit"
+        },
+        "id": "R173250",
+        "location": "Austin",
+        "posted_ts": 1795210687.703187,
+        "seniority": "Senior",
+        "tier": "Product GCC",
+        "title": "Senior Engineering Manager, Platform Engineering & Security",
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Austin/Senior-Manager--Adobe-Commerce_R173250-1"
+      }
+    },
+    "Adobe::R173679": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "uncertain",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 30,
+        "company": "Adobe",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 8,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "R173679",
+        "location": "Yerevan",
+        "posted_ts": 1795728907.415987,
+        "seniority": "Senior",
+        "tier": "Product GCC",
+        "title": "Senior Forward Deployed Engineer, Adobe Workfront",
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Yerevan/Senior-Forward-Deployed-Engineer--Adobe-Workfront_R173679"
+      }
+    },
     "Adyen::8288601": {
       "channels": [
         "telegram",
@@ -1775,6 +1843,39 @@
         "tier": "Finance GCC · Pune/Blr",
         "title": "Google Cloud Engineer - AVP",
         "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Pune---Margarpatta/Google-Cloud-Engineer---AVP_R0425743"
+      }
+    },
+    "Deutsche Bank::R0446624": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "uncertain",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 20,
+        "company": "Deutsche Bank",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 8,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "R0446624",
+        "location": "Manila Net Quad Center",
+        "posted_ts": 1795125437.497116,
+        "seniority": "Senior",
+        "tier": "Finance GCC · Pune/Blr",
+        "title": "TDI - Senior Engineer - Production Engineer (SAP BW) - AVP",
+        "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Manila-Net-Quad-Center/TDI---Senior-Engineer---Production-Engineer--SAP-BW----AVP_R0446624"
       }
     },
     "Deutsche Bank::R0454204": {
@@ -10290,17 +10391,17 @@
       "ai_assessment": {
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
-        "ai_location_fit": "outside",
-        "ai_note": "SAP BW/HANA production support role (ECC, S4, ABAP), not infrastructure automation. The SRE mention is incidental. The role is in Bucharest, Romania, which is not among the enabled locations.",
+        "ai_location_fit": "uncertain",
+        "ai_note": "SAP BW/ECC/S4 production support role requiring 5+ years SAP experience (BW4HANA, ABAP), not cloud/Kubernetes infrastructure automation. Bucharest, Romania is not an explicitly configured location.",
         "ai_relevance": "irrelevant",
-        "ai_score": 10
+        "ai_score": 12
       },
-      "at": "2026-11-14T01:53:02+00:00",
+      "at": "2026-12-19T22:14:08+00:00",
       "jd_hash": "6a07867b01aa6fb65fb6db99c416bec19563a1a2ce940e7db9d69ba2d28ee3ae",
       "mode": "ai",
-      "next_review_at": "2026-11-21T01:53:02.121721+00:00",
+      "next_review_at": "2026-12-26T22:14:08.265801+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "SAP BW/HANA production support role (ECC, S4, ABAP), not infrastructure automation. The SRE mention is incidental. The role is in Bucharest, Romania, which is not among the enabled locations.",
+      "reason": "SAP BW/ECC/S4 production support role requiring 5+ years SAP experience (BW4HANA, ABAP), not cloud/Kubernetes infrastructure automation. Bucharest, Romania is not an explicitly configured location.",
       "signature": "30463e2541a4d64958e4e42502fb932869d81ca52f048ee4dec08903fd7dde5c"
     },
     "Deutsche Bank::R0423994": {
@@ -10383,23 +10484,6 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Heuristic matching rejected this role",
       "signature": "1bc32abbaa64efea5a3d0ea02fb7c0d5ca7db61726fd1252f6c82eb5b6a7e8ee"
-    },
-    "Deutsche Bank::R0446624": {
-      "ai_assessment": {
-        "ai_decision": "reject",
-        "ai_experience_fit": "uncertain",
-        "ai_location_fit": "outside",
-        "ai_note": "SAP BW production support/analysis role (BW4HANA, HANA modelling, ABAP), not infrastructure automation. Based in Manila, Philippines, which is outside the enabled India, UAE and Europe regions. Overall years are not stated.",
-        "ai_relevance": "irrelevant",
-        "ai_score": 5
-      },
-      "at": "2026-11-14T01:53:02+00:00",
-      "jd_hash": "3d53fd170785001ac59276855393e2e0f349998099a4f14f84787794f01f4ea0",
-      "mode": "ai",
-      "next_review_at": "2026-11-21T01:53:02.121742+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "SAP BW production support/analysis role (BW4HANA, HANA modelling, ABAP), not infrastructure automation. Based in Manila, Philippines, which is outside the enabled India, UAE and Europe regions. Overall years are not stated.",
-      "signature": "d3e850b9f77197e6ff4b660d198c166d78096c568bd58183c2566a356c53aa7d"
     },
     "Deutsche Bank::R0447978": {
       "ai_assessment": {
@@ -10484,16 +10568,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Role is in Cary, NC (USA), outside the enabled regions of India, UAE and Europe. It is also largely production support, release coordination and ITIL change management at a bank rather than infrastructure automation. 3 years minimum experience falls within band.",
+        "ai_note": "Location is Cary, NC (USA), outside the enabled India, UAE and Europe regions. The role is mostly production support, release coordination and ITIL change management at a bank, not infrastructure automation. The 3-year minimum is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 10
+        "ai_score": 12
       },
-      "at": "2026-11-09T20:22:46+00:00",
+      "at": "2026-12-19T22:14:08+00:00",
       "jd_hash": "9bc6ebca84821da8b98b7d02b4d70881410ed0f11228c00e445f89b323f05853",
       "mode": "ai",
-      "next_review_at": "2026-11-16T20:22:46.619567+00:00",
+      "next_review_at": "2026-12-26T22:14:08.265698+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Role is in Cary, NC (USA), outside the enabled regions of India, UAE and Europe. It is also largely production support, release coordination and ITIL change management at a bank rather than infrastructure automation. 3 years minimum experience falls within band.",
+      "reason": "Location is Cary, NC (USA), outside the enabled India, UAE and Europe regions. The role is mostly production support, release coordination and ITIL change management at a bank, not infrastructure automation. The 3-year minimum is within band.",
       "signature": "a348cba034aa26d3d782bc68f94445af1f9ed1791e06912ce40d7daef14c7c83"
     },
     "Elastic::8237962": {
