@@ -1671,6 +1671,39 @@
         "url": "https://boards.greenhouse.io/cloudflare/jobs/8406944?gh_jid=8406944"
       }
     },
+    "CrowdStrike::R31124": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 40,
+        "company": "CrowdStrike",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 12,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "R31124",
+        "location": "3 Locations",
+        "posted_ts": 1797443343.204167,
+        "seniority": "",
+        "tier": "Security · Pune/Blr",
+        "title": "Sr. Engineering Manager - Site Reliability (Hybrid, London)",
+        "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/United-Kingdom---London/Sr-Manager---Site-Reliability-Engineering--Hybrid--London-_R31124"
+      }
+    },
     "Databricks::8657553002": {
       "channels": [
         "telegram",
