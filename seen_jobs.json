@@ -2282,6 +2282,39 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/116496170347307718-engineering-manager-site-reliability-engineering-colossus-sre"
       }
     },
+    "Google::128379292588352198": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 45,
+        "company": "Google",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 12,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "128379292588352198",
+        "location": "United Kingdom",
+        "posted_ts": 0.0,
+        "seniority": "",
+        "tier": "FAANG (SSR HTML, best-effort)",
+        "title": "Agentic Ai Security Engineering Manager Site Reliability Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/128379292588352198-agentic-ai-security-engineering-manager-site-reliability-engineering"
+      }
+    },
     "Google::128570023496032966": {
       "channels": [
         "telegram",
@@ -3789,6 +3822,86 @@
         "tier": "Finance GCC · Mumbai HQ",
         "title": "Lead Infrastructure Engineer- Wireless",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815621"
+      }
+    },
+    "J.P. Morgan::210818424": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Infrastructure automation role (Hyper-V/VMware virtualization platform, Ansible, CI/CD for infra, scripting) in London, which is allowed. It is on-prem virtualization heavy, a weaker match for the candidate's cloud/K8s stack. Overall years of experience are not stated.",
+        "ai_relevance": "relevant",
+        "ai_score": 55,
+        "company": "J.P. Morgan",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Ansible",
+            "Automation",
+            "CI/CD",
+            "Configuration Management",
+            "Platform Engineering",
+            "Provisioning"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "210818424",
+        "location": "LONDON, United Kingdom",
+        "posted_ts": 1797811200.0,
+        "seniority": "Lead",
+        "tier": "Finance GCC · Mumbai HQ",
+        "title": "Lead Infrastructure Engineer - HyperV and VMware Virtualization",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818424"
+      }
+    },
+    "J.P. Morgan::210818429": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "London is allowed. This is a genuine infrastructure automation and platform engineering role on virtualization (Hyper-V/VMware VCF, Ansible, CI/CD). It is on-prem focused rather than cloud/Kubernetes, which partly mismatches the candidate's stack. No overall years of experience are stated.",
+        "ai_relevance": "relevant",
+        "ai_score": 55,
+        "company": "J.P. Morgan",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Ansible",
+            "Automation",
+            "CI/CD",
+            "Configuration Management",
+            "Platform Engineering",
+            "Provisioning"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "210818429",
+        "location": "LONDON, United Kingdom",
+        "posted_ts": 1797811200.0,
+        "seniority": "Senior",
+        "tier": "Finance GCC · Mumbai HQ",
+        "title": "Senior Lead Infrastructure Engineer - HyperV and VMware Virtualization",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818429"
       }
     },
     "Mastercard::R-294727": {
@@ -6923,17 +7036,17 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Hardware reliability engineering for robot actuators (motors, bearings, DFMEA), not infrastructure/DevOps. Location is Shanghai, China, which is outside the enabled regions.",
+        "ai_note": "Hardware reliability engineering for robot actuators (motors, DFMEA, life testing), not DevOps/SRE. Located in Shenzhen, China, which is outside the enabled regions. The 5+ years requirement is within band.",
         "ai_relevance": "irrelevant",
         "ai_score": 2
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-21T15:59:54+00:00",
       "jd_hash": "827c6c3372825fa7573c1c654053113b7fbe5b35ff5288b96deeb377b3706ace",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964527+00:00",
+      "next_review_at": "2026-12-28T15:59:54.081943+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Hardware reliability engineering for robot actuators (motors, bearings, DFMEA), not infrastructure/DevOps. Location is Shanghai, China, which is outside the enabled regions.",
-      "signature": "d6f0752a65f815af3d99d056cd23130ba4080b5bda220929a2fa81e28ab8f519"
+      "reason": "Hardware reliability engineering for robot actuators (motors, DFMEA, life testing), not DevOps/SRE. Located in Shenzhen, China, which is outside the enabled regions. The 5+ years requirement is within band.",
+      "signature": "c9b3db9f57441f4131d296edd8e2a3fe6c519fecd1f6e6c309451e0a8dc5b96a"
     },
     "Amazon::3147063": {
       "ai_assessment": {
@@ -8934,6 +9047,23 @@
       "reason": "Location is Ottawa/Canada with Top Secret clearance eligibility, which is outside the enabled India/UAE/Europe regions. The role is a forward deployed position focused mainly on Python, RAG/agent and full-stack feature development, with only partial deployment work, so it is not infrastructure-heavy. No overall experience requirement is stated.",
       "signature": "96bcf7ea80f7266f3fe02082091c676d411ba099ca92bfd476fa0fd2ca952cde"
     },
+    "Cohere::5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Forward deployed applied-AI agent development role (LLM agents, Python/TS, frontend, customer-facing), not infrastructure. Located in Japan/Tokyo remote, which is outside enabled regions, and requires Japanese fluency. No overall years of experience are stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-21T15:59:54+00:00",
+      "jd_hash": "875d076126ab7175d3ef3f70786e554dd5ef5fcc5fd4aee958fad07dbc5fbd93",
+      "mode": "ai",
+      "next_review_at": "2026-12-28T15:59:54.081918+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Forward deployed applied-AI agent development role (LLM agents, Python/TS, frontend, customer-facing), not infrastructure. Located in Japan/Tokyo remote, which is outside enabled regions, and requires Japanese fluency. No overall years of experience are stated.",
+      "signature": "52dcbfa65482e5cd9196cf1958f29d800ce85d7fd21aaab8097702f2775089c9"
+    },
     "Cohere::735f26a3-9456-49e2-8f84-23804534cfe4": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -9885,16 +10015,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a Forward Deployed Engineer role focused on data engineering, analytics, and customer-facing professional services rather than core infrastructure, Kubernetes, or DevOps platform engineering. Furthermore, the location is in the US while the candidate requires India, UAE, or Europe.",
+        "ai_note": "US-only public sector FDE (clearance required) focused on data engineering, AI apps and customer delivery, not infrastructure/Kubernetes. Locations are all US, outside India/UAE/Europe. 5+ yrs is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 30
+        "ai_score": 8
       },
-      "at": "2026-12-14T14:48:06+00:00",
+      "at": "2026-12-21T15:59:54+00:00",
       "jd_hash": "5e8e0035c6aaf07220b8f2213954dd20628a5bfc3573759a4b41696d483553cf",
       "mode": "ai",
-      "next_review_at": "2026-12-21T14:48:06.882342+00:00",
+      "next_review_at": "2026-12-28T15:59:54.081879+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a Forward Deployed Engineer role focused on data engineering, analytics, and customer-facing professional services rather than core infrastructure, Kubernetes, or DevOps platform engineering. Furthermore, the location is in the US while the candidate requires India, UAE, or Europe.",
+      "reason": "US-only public sector FDE (clearance required) focused on data engineering, AI apps and customer delivery, not infrastructure/Kubernetes. Locations are all US, outside India/UAE/Europe. 5+ yrs is within band.",
       "signature": "f676d524ee94fa997206d35bd8b77cca344ce7c18c97a2c884b64855e22a889b"
     },
     "Databricks::8845270002": {
@@ -11903,6 +12033,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Windows/Citrix VDI QA testing role in Shanghai, China; not DevOps/SRE infrastructure automation and location is outside enabled regions.",
       "signature": "34173f3e3674e7421f0fefd9c857fff70ad919808a8bfc6ebab5e1acc2ff1683"
+    },
+    "J.P. Morgan::210808679": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Bengaluru location is allowed and 3+ years falls within band. However, the role is primarily enterprise storage SRE support (NetApp, Isilon, Pure, VAST; NFS/SMB) with 24/7 incident operations. That is support-heavy rather than cloud/Kubernetes infrastructure automation, a poor fit for the candidate's stated preferences.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 30
+      },
+      "at": "2026-12-21T15:59:54+00:00",
+      "jd_hash": "9f819989e159f1e3d02af8fa109edcdb41fbb74be5d217cfb02bf825343efb05",
+      "mode": "ai",
+      "next_review_at": "2026-12-28T15:59:54.081986+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Bengaluru location is allowed and 3+ years falls within band. However, the role is primarily enterprise storage SRE support (NetApp, Isilon, Pure, VAST; NFS/SMB) with 24/7 incident operations. That is support-heavy rather than cloud/Kubernetes infrastructure automation, a poor fit for the candidate's stated preferences.",
+      "signature": "4c06fe37c450549e14dfb60013c86f05c1de83c0513937e30fb6462c2f94f33d"
     },
     "J.P. Morgan::210808749": {
       "ai_assessment": {
@@ -14621,6 +14768,23 @@
       "reason": "This is a relevant SRE/Linux infra automation role at a product company in Bengaluru, but it explicitly asks for 1-4 years. That upper limit is two years below the candidate's 6, and drop_out_of_band is true, so it is rejected.",
       "signature": "e0b925f82d1eeeacacd732b464d5cec92be6b8e3bab612d34d0ff5f62d2f40f5"
     },
+    "PhonePe::1000000000009008": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Compliance/audit-evidence ops management role (people management, artifact prep), not infrastructure automation; 10-14 yrs is within the 11-year max but a stretch for 6 yrs. Bengaluru is allowed.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-21T15:59:54+00:00",
+      "jd_hash": "e487b5462adf7baec5a0d98fa63db92023552ad8d16a7cfab4845328fd9ab3b0",
+      "mode": "ai",
+      "next_review_at": "2026-12-28T15:59:54.081805+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Compliance/audit-evidence ops management role (people management, artifact prep), not infrastructure automation; 10-14 yrs is within the 11-year max but a stretch for 6 yrs. Bengaluru is allowed.",
+      "signature": "702bd76535a74c5380b9d8930041d80e9e03628b213a0fd5780d33fcb5150333"
+    },
     "Rubrik::8273808": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -14824,6 +14988,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Forward deployed role focused on Agentforce/Salesforce app development, data pipelines and customer delivery (Apex, LWC, Italian required), not infrastructure. The 6+ years requirement fits, but the Milan, Italy location is not in the enabled locations.",
       "signature": "0e7c2ada1300f69f6d88525d4a3d4f7d9e65a815721c6207f274ae6abe454175"
+    },
+    "Salesforce::JR349190": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Sales-category forward deployed role focused on building agentic AI solutions, prompts, data pipelines and full-stack customer delivery, not infrastructure/Kubernetes. Copenhagen, Denmark is not among the configured Europe locations. The 3+ years requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-21T15:59:54+00:00",
+      "jd_hash": "da73bfbc9d0ee120ffcf439e070a4cdec5da2d62988980b2d1bb789082914142",
+      "mode": "ai",
+      "next_review_at": "2026-12-28T15:59:54.081963+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Sales-category forward deployed role focused on building agentic AI solutions, prompts, data pipelines and full-stack customer delivery, not infrastructure/Kubernetes. Copenhagen, Denmark is not among the configured Europe locations. The 3+ years requirement is within band.",
+      "signature": "6f3d69c264340a3990d9fb5eb3d88d3835d6417e12d3e263b9b9fa4670822cef"
     },
     "Salesforce::JR349216": {
       "ai_assessment": {
