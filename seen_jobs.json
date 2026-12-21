@@ -1701,6 +1701,75 @@
         "url": "https://boards.greenhouse.io/cloudflare/jobs/8263016?gh_jid=8263016"
       }
     },
+    "Cloudflare::8370313": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Fleet firmware automation tooling, config management (Salt), PXE/Redfish and SRE collaboration make this an infra-automation role, though hardware-focused. Requires 8+ years (within 11 max). London, UK is a listed location, which is allowed for Europe. Bare-metal and firmware focus differs from the candidate's cloud/K8s strengths.",
+        "ai_relevance": "relevant",
+        "ai_score": 60,
+        "company": "Cloudflare",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "Configuration Management"
+          ],
+          "monitoring_only": false,
+          "score": 30,
+          "tier": "🟡 Moderate fit"
+        },
+        "id": "8370313",
+        "location": "Hybrid",
+        "posted_ts": 1797362909.0,
+        "seniority": "",
+        "tier": "Product · Blr/Remote",
+        "title": "Hardware Systems Engineer, Tooling",
+        "url": "https://boards.greenhouse.io/cloudflare/jobs/8370313?gh_jid=8370313"
+      }
+    },
+    "Cloudflare::8401112": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "London, UK hybrid is an allowed location. However, this is a distributed systems/backend software role (Go/Rust control planes, APIs, BGP) rather than infrastructure automation. It has on-call and operations overlap with the candidate's networking/SRE background but is not a clear DevOps/platform fit. No years of experience are stated.",
+        "ai_relevance": "uncertain",
+        "ai_score": 45,
+        "company": "Cloudflare",
+        "fit": {
+          "has_jd": true,
+          "matched": [],
+          "monitoring_only": true,
+          "score": 0,
+          "tier": "🔴 Monitoring-only — likely not worth it"
+        },
+        "id": "8401112",
+        "location": "Hybrid",
+        "posted_ts": 1796659063.0,
+        "seniority": "",
+        "tier": "Product · Blr/Remote",
+        "title": "Distributed Systems Engineer - Network Services",
+        "url": "https://boards.greenhouse.io/cloudflare/jobs/8401112?gh_jid=8401112"
+      }
+    },
     "Cloudflare::8406944": {
       "channels": [
         "telegram",
@@ -5246,6 +5315,52 @@
         "url": "https://jobs.lever.co/zeta/4dfd3df1-9520-4e20-9b9b-3a1fa80ad323"
       }
     },
+    "Zeta::bf61238b-c630-4f34-a940-77398c388bb3": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Hands-on SRE management role in Mumbai covering IaC, Kubernetes, monitoring, and automation at a product company. The JD asks for 10-15 years, but the minimum of 10 does not exceed the 11-year max, so it counts as within band; the gap from the candidate's 6 years lowers the score.",
+        "ai_relevance": "relevant",
+        "ai_score": 72,
+        "company": "Zeta",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Ansible",
+            "Automation",
+            "CI/CD",
+            "Container",
+            "Docker",
+            "IaC",
+            "Infrastructure As Code",
+            "Kubernetes",
+            "Terraform",
+            "AWS",
+            "Azure",
+            "Google Cloud"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "bf61238b-c630-4f34-a940-77398c388bb3",
+        "location": "Mumbai",
+        "posted_ts": 1795508452.478,
+        "seniority": "",
+        "tier": "Fintech · Blr/Mum",
+        "title": "Manager Site Reliability Engineer",
+        "url": "https://jobs.lever.co/zeta/bf61238b-c630-4f34-a940-77398c388bb3"
+      }
+    },
     "Zscaler::5271549007": {
       "channels": [
         "telegram",
@@ -8091,18 +8206,18 @@
     "Cloudflare::7572075": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "below_band",
+        "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a customer-facing Forward Deployed Engineer (Professional Services/Sales Engineering) focusing on Cloudflare Workers and application security rather than core infrastructure automation. Additionally, the location is US-only (Austin, Dallas, Atlanta, NYC), whereas the candidate's enabled regions are India, UAE, and Europe, and the required experience asks for 10+ years while the candidate has 6.",
-        "ai_relevance": "irrelevant",
-        "ai_score": 30
+        "ai_note": "Customer-facing professional services FDE with a Terraform component. The JD lists Available Locations as Austin, Dallas, Atlanta and NYC only, all in the US, which is outside the enabled regions of India, UAE and Europe. The 10+ years requirement does not exceed the 11-year max, so experience is within band.",
+        "ai_relevance": "uncertain",
+        "ai_score": 15
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "d8b21ca4858fe3ad44daa05db09da97372405c8c09a2ffceea7d2faa700f31a2",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274791+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837692+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a customer-facing Forward Deployed Engineer (Professional Services/Sales Engineering) focusing on Cloudflare Workers and application security rather than core infrastructure automation. Additionally, the location is US-only (Austin, Dallas, Atlanta, NYC), whereas the candidate's enabled regions are India, UAE, and Europe, and the required experience asks for 10+ years while the candidate has 6.",
+      "reason": "Customer-facing professional services FDE with a Terraform component. The JD lists Available Locations as Austin, Dallas, Atlanta and NYC only, all in the US, which is outside the enabled regions of India, UAE and Europe. The 10+ years requirement does not exceed the 11-year max, so experience is within band.",
       "signature": "af5b3bf11b54b6665ecc1c7d12e304823719a9056124b46d1db8dc60ab1e7b06"
     },
     "Cloudflare::8043287": {
@@ -8161,16 +8276,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "uncertain",
-        "ai_note": "The role is for a backend software engineer focused on internal application development, APIs, and authorization layers (Product Platform Tools), rather than DevOps, SRE, or cloud infrastructure automation.",
+        "ai_note": "The title says Systems Engineer, but the role is hands-on backend development: Go/TypeScript services, an API gateway, authorization (OAuth/OPA) and PostgreSQL/Redis for an internal admin platform. Kubernetes, Terraform and CI/CD are only nice-to-haves, so this is not infrastructure automation. The 5+ years required is within band. Location is listed only as 'Hybrid' with no city or country, so location fit is unclear.",
         "ai_relevance": "irrelevant",
-        "ai_score": 35
+        "ai_score": 22
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "9c10d17e80ee741449d70c639cd5a015a968334c5eb584d4514914276e27f7a8",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275378+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838100+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is for a backend software engineer focused on internal application development, APIs, and authorization layers (Product Platform Tools), rather than DevOps, SRE, or cloud infrastructure automation.",
+      "reason": "The title says Systems Engineer, but the role is hands-on backend development: Go/TypeScript services, an API gateway, authorization (OAuth/OPA) and PostgreSQL/Redis for an internal admin platform. Kubernetes, Terraform and CI/CD are only nice-to-haves, so this is not infrastructure automation. The 5+ years required is within band. Location is listed only as 'Hybrid' with no city or country, so location fit is unclear.",
       "signature": "5554881dda581c6f2766b132fbdd3c184a9bbe57b9dcd1dd0e33a3760379ee39"
     },
     "Cloudflare::8184169": {
@@ -8227,18 +8342,18 @@
     "Cloudflare::8206674": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "below_band",
-        "ai_location_fit": "uncertain",
-        "ai_note": "This is a Forward Delected Engineering role focusing on application development, customer integration, and full-stack software engineering using TypeScript, Rust, or Golang, rather than a dedicated DevOps, SRE, or infrastructure automation role. Furthermore, the location is Sydney, Australia, which does not match the candidate's preferred locations.",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The JD states the only available location is Sydney, Australia, which is outside the enabled India, UAE and Europe regions. The role is also a customer-embedded, full-stack software engineering forward deployed position (TypeScript/Rust/Go) rather than infrastructure automation. The 7+ year requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 35
+        "ai_score": 15
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "36d035eceacd0ec8f53624f45c01ae04af3a7f6fb3630b468b783879a010c599",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274938+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837852+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a Forward Delected Engineering role focusing on application development, customer integration, and full-stack software engineering using TypeScript, Rust, or Golang, rather than a dedicated DevOps, SRE, or infrastructure automation role. Furthermore, the location is Sydney, Australia, which does not match the candidate's preferred locations.",
+      "reason": "The JD states the only available location is Sydney, Australia, which is outside the enabled India, UAE and Europe regions. The role is also a customer-embedded, full-stack software engineering forward deployed position (TypeScript/Rust/Go) rather than infrastructure automation. The 7+ year requirement is within band.",
       "signature": "bccc9db771fd39764ffe0b83a79cc011fe6d0756fd407b9fdc44681005976f7d"
     },
     "Cloudflare::8265704": {
@@ -8246,16 +8361,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a Forward Deployed Engineer focusing on software development, full-stack architectural depth, and client-facing engineering rather than core infrastructure, DevOps, or SRE automation. Additionally, the location is Sweden, which does not match the candidate's enabled regions.",
+        "ai_note": "The JD lists Sweden as the only available location, and Sweden is not among the enabled regions. The role is customer-embedded software engineering (TypeScript/Rust/Go, full-stack, production code), not an infrastructure- or platform-focused forward deployed role. The 7+ years overall requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 30
+        "ai_score": 15
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "746148b385efe86ace471d8cbd99a93ced86491f2bb3833b1d7d15db3e096563",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274968+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837793+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a Forward Deployed Engineer focusing on software development, full-stack architectural depth, and client-facing engineering rather than core infrastructure, DevOps, or SRE automation. Additionally, the location is Sweden, which does not match the candidate's enabled regions.",
+      "reason": "The JD lists Sweden as the only available location, and Sweden is not among the enabled regions. The role is customer-embedded software engineering (TypeScript/Rust/Go, full-stack, production code), not an infrastructure- or platform-focused forward deployed role. The 7+ years overall requirement is within band.",
       "signature": "a64c803a9e9f8cb0200e7799c6badb184b99dbefcefa97f291320c5847901e6a"
     },
     "Cloudflare::8288769": {
@@ -8280,67 +8395,67 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "outside",
-        "ai_note": "This is a hardware systems and firmware engineering role focusing on OpenBMC, hardware security, and low-level server components, which is entirely outside the scope of DevOps, SRE, and cloud platform engineering.",
+        "ai_note": "Firmware/OpenBMC and embedded hardware role, not DevOps/SRE/platform infrastructure automation. The locations are Austin and Lisbon, which fall outside the enabled India, UAE and Europe location lists, and the role targets the U.S. The JD states no overall experience requirement.",
         "ai_relevance": "irrelevant",
-        "ai_score": 0
+        "ai_score": 8
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "49c324d7402effe70de75d55c784968a8f80d41697d3a171fedd33bcc10290cb",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274884+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837770+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a hardware systems and firmware engineering role focusing on OpenBMC, hardware security, and low-level server components, which is entirely outside the scope of DevOps, SRE, and cloud platform engineering.",
+      "reason": "Firmware/OpenBMC and embedded hardware role, not DevOps/SRE/platform infrastructure automation. The locations are Austin and Lisbon, which fall outside the enabled India, UAE and Europe location lists, and the role targets the U.S. The JD states no overall experience requirement.",
       "signature": "b8deb9ac9dc400b523d5e954b09dd7a375a2581aa3ec7df1a8bf30f5e440a2b7"
     },
     "Cloudflare::8325821": {
       "ai_assessment": {
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
-        "ai_location_fit": "uncertain",
-        "ai_note": "The role is for a Hardware Systems Engineer focused on physical server design, qualification, and data center hardware components rather than software-defined infrastructure automation, SRE, or platform engineering.",
+        "ai_location_fit": "outside",
+        "ai_note": "Hardware server qualification role (CPU/memory/firmware, electrical/thermal design), not infrastructure automation/DevOps. JD lists Austin, TX only, outside enabled regions. No explicit years stated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 15
+        "ai_score": 8
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "a00fb17410c74b4e96cf0077e8a9e9668e718f2226ba20dc1ca1a0ea5bf62ca2",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274822+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837720+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is for a Hardware Systems Engineer focused on physical server design, qualification, and data center hardware components rather than software-defined infrastructure automation, SRE, or platform engineering.",
+      "reason": "Hardware server qualification role (CPU/memory/firmware, electrical/thermal design), not infrastructure automation/DevOps. JD lists Austin, TX only, outside enabled regions. No explicit years stated.",
       "signature": "b3d0fc3e21fb8461925517c06566a8503d1fa04408707a38309776eb60cf235d"
     },
     "Cloudflare::8325834": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "within_band",
-        "ai_location_fit": "uncertain",
-        "ai_note": "The role is for a Hardware Systems Engineer focusing on AI hardware, physical servers, GPUs, power/cooling, and vendor rack qualifications. The candidate's profile is focused on cloud-native DevOps, Kubernetes, and SRE infrastructure software automation, representing a significant mismatch in domain expertise.",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Hardware qualification role (GPU server/rack design, NVLink, power/cooling, vendor RCA), not DevOps/SRE infrastructure automation. Locations are Austin and Lisbon. Lisbon, Portugal is not among the enabled Europe locations. No overall experience requirement is stated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 30
+        "ai_score": 15
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "fc1fa57f3974fff5211d2588c6e6151f426ad7a854e96f085da0d6e078517057",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274852+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837745+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is for a Hardware Systems Engineer focusing on AI hardware, physical servers, GPUs, power/cooling, and vendor rack qualifications. The candidate's profile is focused on cloud-native DevOps, Kubernetes, and SRE infrastructure software automation, representing a significant mismatch in domain expertise.",
+      "reason": "Hardware qualification role (GPU server/rack design, NVLink, power/cooling, vendor RCA), not DevOps/SRE infrastructure automation. Locations are Austin and Lisbon. Lisbon, Portugal is not among the enabled Europe locations. No overall experience requirement is stated.",
       "signature": "546707ef3e259b05b82c829a5d0e87d518d018ce624c846759382008bccc4c0d"
     },
     "Cloudflare::8328562": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "within_band",
-        "ai_location_fit": "outside",
-        "ai_note": "This is a software engineering role focused on building multi-agent AI systems, workflows, and infrastructure planning applications (TypeScript/Cloudflare Workers) rather than DevOps, SRE, or core infrastructure automation. Additionally, the location is outside the candidate's preferences.",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Primarily a TypeScript software engineering role building LLM agent workflows for capacity planning and forecasting on Cloudflare Workers, not infrastructure automation or DevOps/SRE work. Terraform and CI/CD appear only as bonus points. London is an allowed location. No overall years of experience are stated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 35
+        "ai_score": 25
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "972811994b2685b755d485fe306c83df323c813a9d3dba2a094e3a2cdda29ffd",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275028+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837875+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a software engineering role focused on building multi-agent AI systems, workflows, and infrastructure planning applications (TypeScript/Cloudflare Workers) rather than DevOps, SRE, or core infrastructure automation. Additionally, the location is outside the candidate's preferences.",
+      "reason": "Primarily a TypeScript software engineering role building LLM agent workflows for capacity planning and forecasting on Cloudflare Workers, not infrastructure automation or DevOps/SRE work. Terraform and CI/CD appear only as bonus points. London is an allowed location. No overall years of experience are stated.",
       "signature": "59575c20c117a7d871c9f367601bcbadbb9153d7148b207340aa4b4e05570594"
     },
     "Cloudflare::8330512": {
@@ -8382,50 +8497,33 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "uncertain",
-        "ai_note": "This role focuses on software engineering for SDKs, API design, code generation, and Terraform provider maintenance rather than DevOps, SRE, or platform infrastructure operations.",
+        "ai_note": "Software engineering role building SDKs, a Terraform provider, code generation and API versioning in Go/TypeScript/Python, not infrastructure automation. Terraform here means writing the provider, not using it for infra. 5+ years is within band. Location is listed only as Hybrid with no country stated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 30
+        "ai_score": 25
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "9db3be343a8893a471ed89baf9104a5dafefb219be8c6f2a5cfcf2d07cce22b3",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275115+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837940+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This role focuses on software engineering for SDKs, API design, code generation, and Terraform provider maintenance rather than DevOps, SRE, or platform infrastructure operations.",
+      "reason": "Software engineering role building SDKs, a Terraform provider, code generation and API versioning in Go/TypeScript/Python, not infrastructure automation. Terraform here means writing the provider, not using it for infra. 5+ years is within band. Location is listed only as Hybrid with no country stated.",
       "signature": "604c658e730b3575f66192c6d14c217e579604aaa01a8f16b5dbe479ba0464d1"
-    },
-    "Cloudflare::8370313": {
-      "ai_assessment": {
-        "ai_decision": "reject",
-        "ai_experience_fit": "within_band",
-        "ai_location_fit": "outside",
-        "ai_note": "The role is for a Hardware Systems Engineer focusing on server firmware, physical hardware, and data center fleet tooling rather than cloud infrastructure, Kubernetes, or DevOps/SRE platform engineering. Additionally, the listed locations (Austin, NYC, San Francisco, Lisbon, London) do not match the candidate's enabled regions.",
-        "ai_relevance": "irrelevant",
-        "ai_score": 30
-      },
-      "at": "2026-12-13T22:33:00+00:00",
-      "jd_hash": "cd2c6d0e1c4145806a4bb6b800788b4ffd246cafcf6dfd3deef7e5baa0006265",
-      "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274911+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is for a Hardware Systems Engineer focusing on server firmware, physical hardware, and data center fleet tooling rather than cloud infrastructure, Kubernetes, or DevOps/SRE platform engineering. Additionally, the listed locations (Austin, NYC, San Francisco, Lisbon, London) do not match the candidate's enabled regions.",
-      "signature": "08393e45718b58485eb5d28e981ae36b33d01a0b2903ea8ef922fd063152fa5c"
     },
     "Cloudflare::8385867": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "uncertain",
+        "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a customer-facing Forward Deployed Engineer position focusing heavily on full-stack application development, architectural consulting, and sales engineering rather than core infrastructure automation, Kubernetes, or SRE work. Additionally, the listed locations for the job are US-based, which does not match the candidate's preferred regions.",
+        "ai_note": "Customer-facing forward deployed role focused on full-stack app development on the Cloudflare developer platform, compensated under a sales plan, rather than infrastructure automation. Locations are explicitly US-only (Austin, Denver, San Francisco, New York), outside India, UAE and Europe. The 7+ years requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 10
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "0b21cc3ea55ff52720de5e8350ebabb6c4a61519fca3077e9d825acf007e8796",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274997+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837818+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a customer-facing Forward Deployed Engineer position focusing heavily on full-stack application development, architectural consulting, and sales engineering rather than core infrastructure automation, Kubernetes, or SRE work. Additionally, the listed locations for the job are US-based, which does not match the candidate's preferred regions.",
+      "reason": "Customer-facing forward deployed role focused on full-stack app development on the Cloudflare developer platform, compensated under a sales plan, rather than infrastructure automation. Locations are explicitly US-only (Austin, Denver, San Francisco, New York), outside India, UAE and Europe. The 7+ years requirement is within band.",
       "signature": "b6bbb64dd949f9694974b0d4d020d2e780ef4f61b812c0a735a257a3fa294d4c"
     },
     "Cloudflare::8386246": {
@@ -8433,33 +8531,33 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "uncertain",
-        "ai_note": "This is a software engineering role focused on building a Data Loss Prevention (DLP) product primarily using Rust and AI models for data classification, rather than infrastructure automation, SRE, or platform engineering.",
+        "ai_note": "Despite the 'Systems Engineer' title, this is a Rust software engineering role building DLP product features and ML classification. Kubernetes and Prometheus appear only as incidental tooling, not infrastructure automation. Experience is unstated, and the location (Hybrid) is unclear.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 15
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "8d31f3d4a636b0cde31be725b25e25774e0d339a7f95a413b11a04044aa7cb06",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275267+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838020+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a software engineering role focused on building a Data Loss Prevention (DLP) product primarily using Rust and AI models for data classification, rather than infrastructure automation, SRE, or platform engineering.",
+      "reason": "Despite the 'Systems Engineer' title, this is a Rust software engineering role building DLP product features and ML classification. Kubernetes and Prometheus appear only as incidental tooling, not infrastructure automation. Experience is unstated, and the location (Hybrid) is unclear.",
       "signature": "2442b5ba6d5e9d53a6ce47a4810b292919cfd7fa7560b6dd21df7cc773bf8df8"
     },
     "Cloudflare::8386684": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "within_band",
-        "ai_location_fit": "uncertain",
-        "ai_note": "This is a software engineering and developer experience role focusing on JavaScript/TypeScript, CLI development, web frameworks, and authoring tools for Cloudflare Workers rather than a DevOps, SRE, or platform infrastructure engineering role.",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Despite the 'Systems Engineer' title, this is a JS/TypeScript developer-tooling role (CLIs, framework integrations, public APIs) for Cloudflare Workers, not infrastructure automation. London, UK is an allowed location. Overall experience is not stated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 18
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "ab18200f8f3df1e76b8200af0b0dca742b1bf75854489403724103129760cdd7",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275142+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837959+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a software engineering and developer experience role focusing on JavaScript/TypeScript, CLI development, web frameworks, and authoring tools for Cloudflare Workers rather than a DevOps, SRE, or platform infrastructure engineering role.",
+      "reason": "Despite the 'Systems Engineer' title, this is a JS/TypeScript developer-tooling role (CLIs, framework integrations, public APIs) for Cloudflare Workers, not infrastructure automation. London, UK is an allowed location. Overall experience is not stated.",
       "signature": "3c1de8d914326f9f789b427c4a21b7029228d5a4bf153d38f23666ce84230cf3"
     },
     "Cloudflare::8398448": {
@@ -8467,101 +8565,84 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "This is an iOS systems engineering and client development role focused on real-time audio/video, WebRTC, and AVFoundation pipelines on Apple platforms, which does not match DevOps, SRE, or platform engineering responsibilities.",
+        "ai_note": "Despite the 'Systems Engineer' title, this is an iOS realtime audio/video SDK development role (AVFoundation, CallKit, WebRTC), not infrastructure automation. The experience range of 4-7 years fits, and the location is Bengaluru hybrid.",
         "ai_relevance": "irrelevant",
-        "ai_score": 0
+        "ai_score": 8
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "4aac5959fc806148d2457f9414ee09453b34a5233a66708a14e03e0a8f16bfc1",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275294+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838038+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is an iOS systems engineering and client development role focused on real-time audio/video, WebRTC, and AVFoundation pipelines on Apple platforms, which does not match DevOps, SRE, or platform engineering responsibilities.",
+      "reason": "Despite the 'Systems Engineer' title, this is an iOS realtime audio/video SDK development role (AVFoundation, CallKit, WebRTC), not infrastructure automation. The experience range of 4-7 years fits, and the location is Bengaluru hybrid.",
       "signature": "9a0bd112c97a367804a5521216f61652a62a773d173f6852da70243bf62c649e"
     },
     "Cloudflare::8401108": {
       "ai_assessment": {
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
-        "ai_location_fit": "uncertain",
-        "ai_note": "The role is for a Senior Systems Engineer focusing on low-level networking, data plane development, eBPF, and systems programming in Go/Rust, which is a software and systems engineering position rather than a DevOps, SRE, or Cloud Infrastructure Platform role.",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a systems software engineering role, not infrastructure automation: building packet data planes, XDP/eBPF, BGP and firewalls in Go, Rust and C. It does not match the candidate's DevOps/Terraform/Kubernetes platform focus. London hybrid is an allowed location. No overall experience requirement is stated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 30
+        "ai_score": 25
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "2e7e4ba46f9316235c6a0cc5aab516f968d8101a68faaaeced96f059ef8d53cb",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275084+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837917+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is for a Senior Systems Engineer focusing on low-level networking, data plane development, eBPF, and systems programming in Go/Rust, which is a software and systems engineering position rather than a DevOps, SRE, or Cloud Infrastructure Platform role.",
+      "reason": "This is a systems software engineering role, not infrastructure automation: building packet data planes, XDP/eBPF, BGP and firewalls in Go, Rust and C. It does not match the candidate's DevOps/Terraform/Kubernetes platform focus. London hybrid is an allowed location. No overall experience requirement is stated.",
       "signature": "31d918279692f8f772b2c1f40b6fb793ec1c090686d68a5fb687f079347671dc"
-    },
-    "Cloudflare::8401112": {
-      "ai_assessment": {
-        "ai_decision": "reject",
-        "ai_experience_fit": "uncertain",
-        "ai_location_fit": "uncertain",
-        "ai_note": "This is a Distributed Systems Software Engineering role focused on building core network control planes, APIs, and routing services in Go/Rust, rather than a DevOps, SRE, or Infrastructure Platform Engineering role.",
-        "ai_relevance": "irrelevant",
-        "ai_score": 30
-      },
-      "at": "2026-12-13T22:33:00+00:00",
-      "jd_hash": "0914b26186c429a7f844024f856691f506f2c0e8266b2c57345d9c7e1dc71f89",
-      "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274759+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a Distributed Systems Software Engineering role focused on building core network control planes, APIs, and routing services in Go/Rust, rather than a DevOps, SRE, or Infrastructure Platform Engineering role.",
-      "signature": "7e2649a5e27b2a5d7539b04a544a14f382586849bdc0bf7f1590154324438c83"
     },
     "Cloudflare::8401119": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "within_band",
-        "ai_location_fit": "uncertain",
-        "ai_note": "This is a low-level systems programming role focused on network data plane software, eBPF, kernel networking, routers, and switches, rather than DevOps, SRE, or cloud platform infrastructure.",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Core role is systems programming of packet-processing data plane software (Rust/Go/C, XDP/eBPF, DPDK), not infrastructure automation/DevOps/platform work. London is listed, so location is allowed; overall experience requirement is unstated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 15
+        "ai_score": 20
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "3f20c90c0226a462ec62182c606e78ee327c15b7d61927defaaeba53a09c351e",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275318+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838057+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a low-level systems programming role focused on network data plane software, eBPF, kernel networking, routers, and switches, rather than DevOps, SRE, or cloud platform infrastructure.",
+      "reason": "Core role is systems programming of packet-processing data plane software (Rust/Go/C, XDP/eBPF, DPDK), not infrastructure automation/DevOps/platform work. London is listed, so location is allowed; overall experience requirement is unstated.",
       "signature": "7f55d27473f68923c1f0ab17a4b45786206ab6b262387a5809f164315686fa09"
     },
     "Cloudflare::8401122": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "within_band",
-        "ai_location_fit": "uncertain",
-        "ai_note": "This is a low-level systems and network software performance engineering role focusing on packet processing, kernel-level network stacks, eBPF tracing, and C/Rust development. It is completely unrelated to DevOps, SRE, or cloud platform infrastructure automation.",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Despite the 'Systems Engineer' title, this is low-level network software performance engineering (Rust/C/Go packet processing, kernel, NIC, eBPF), not infrastructure automation or platform work. London is listed, so location is allowed. No overall years are stated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 15
+        "ai_score": 22
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "b75dee049f8415f98fbac806462e12becbdba1dab204904b0c3c990abfea2463",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275349+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838079+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a low-level systems and network software performance engineering role focusing on packet processing, kernel-level network stacks, eBPF tracing, and C/Rust development. It is completely unrelated to DevOps, SRE, or cloud platform infrastructure automation.",
+      "reason": "Despite the 'Systems Engineer' title, this is low-level network software performance engineering (Rust/C/Go packet processing, kernel, NIC, eBPF), not infrastructure automation or platform work. London is listed, so location is allowed. No overall years are stated.",
       "signature": "553de999e62440973b4f987a366ade667bac1aea5fc7936f9faad032be736f87"
     },
     "Cloudflare::8406907": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "within_band",
-        "ai_location_fit": "uncertain",
-        "ai_note": "The role is for a Community Engineer focused on developer relations, social outreach, content creation, and community advocacy, rather than a DevOps, SRE, or platform infrastructure engineering role.",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a developer community and social marketing role (content, advocacy, demos), not infrastructure automation, so it doesn't fit the DevOps/SRE/platform profile. The listed locations are Austin and San Francisco only, which fall outside the enabled regions. No overall experience requirement is stated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 10
+        "ai_score": 5
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "f4fc4cb8d0824d1690951997de0b80e91dd1b9de6fdcca7e33f8f81366f9f04d",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274721+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837661+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is for a Community Engineer focused on developer relations, social outreach, content creation, and community advocacy, rather than a DevOps, SRE, or platform infrastructure engineering role.",
+      "reason": "This is a developer community and social marketing role (content, advocacy, demos), not infrastructure automation, so it doesn't fit the DevOps/SRE/platform profile. The listed locations are Austin and San Francisco only, which fall outside the enabled regions. No overall experience requirement is stated.",
       "signature": "8f0c3a112c8308d85f9d709c113bbe034df716c18d3f2afbb9689700d86e8387"
     },
     "Cloudflare::8418051": {
@@ -8569,16 +8650,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is relevant to developer tooling and CI infrastructure, but the location is restricted to Lisbon, Portugal, which does not match the candidate's allowed regions of India, UAE, or Europe (excluding Portugal given candidate's specific preferences, though Europe is generally enabled, the job location is strictly Lisbon and location_status is unknown/outside preferred European hubs).",
+        "ai_note": "The CI infrastructure/platform systems role is relevant, though it is TypeScript-heavy. It requires 3+ years, which is within band. However, the JD explicitly lists Lisbon, Portugal as the only available location, and Portugal is not among the enabled Europe locations.",
         "ai_relevance": "relevant",
-        "ai_score": 45
+        "ai_score": 30
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "f46e2ca51d7ae5e8afa3236712823be75565d867d92ecc08ee7bb4d1a56bcf41",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275232+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838000+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is relevant to developer tooling and CI infrastructure, but the location is restricted to Lisbon, Portugal, which does not match the candidate's allowed regions of India, UAE, or Europe (excluding Portugal given candidate's specific preferences, though Europe is generally enabled, the job location is strictly Lisbon and location_status is unknown/outside preferred European hubs).",
+      "reason": "The CI infrastructure/platform systems role is relevant, though it is TypeScript-heavy. It requires 3+ years, which is within band. However, the JD explicitly lists Lisbon, Portugal as the only available location, and Portugal is not among the enabled Europe locations.",
       "signature": "dddf474def2c71fc753b22956e42d0c48326ca9dccc11e93104a8460da5f2a6d"
     },
     "Cloudflare::8456958": {
@@ -8603,16 +8684,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is for a Systems Engineer focusing on Enterprise Integrations (building SaaS integration workflows, RESTful APIs, and business systems connectivity), which is software engineering rather than DevOps/SRE/platform engineering. Furthermore, the location is Austin, TX, which does not match the candidate's permitted regions.",
+        "ai_note": "Despite the 'Systems Engineer' title, this is a software engineering role building SaaS/ERP integration workflows in Go; Kubernetes and observability are incidental. The JD explicitly lists Austin, TX as the only available location, which is outside the enabled regions. The 3+ year minimum is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 30
+        "ai_score": 12
       },
-      "at": "2026-12-13T22:33:00+00:00",
-      "jd_hash": "0b0e83b6cb03a42ae1ec91734899f9ceb5121b9d7905f137aecf953da965d785",
+      "at": "2026-12-21T06:31:43+00:00",
+      "jd_hash": "0eb05434499d8ab859f2dd30ab706cb7a6b1ff48aa6173e78d2d39903fa878cd",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275172+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837980+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is for a Systems Engineer focusing on Enterprise Integrations (building SaaS integration workflows, RESTful APIs, and business systems connectivity), which is software engineering rather than DevOps/SRE/platform engineering. Furthermore, the location is Austin, TX, which does not match the candidate's permitted regions.",
+      "reason": "Despite the 'Systems Engineer' title, this is a software engineering role building SaaS/ERP integration workflows in Go; Kubernetes and observability are incidental. The JD explicitly lists Austin, TX as the only available location, which is outside the enabled regions. The 3+ year minimum is within band.",
       "signature": "5445fcd74cdc4865581db5af92fdf39bec0546a4278b0d87685fbddada762537"
     },
     "Cloudflare::8472824": {
@@ -8671,16 +8752,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a backend software and search relevance engineering position (Senior Systems Engineer, AI Search) rather than a DevOps, SRE, or infrastructure automation role. Additionally, the job location is Lisbon, Portugal, which does not match the candidate's enabled regions.",
+        "ai_note": "This is a search backend/relevance engineering role (indexing, ranking, search quality), not infrastructure automation or DevOps/SRE. The only listed location is Lisbon, Portugal, which is not among the enabled locations. Overall years of experience are not stated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 15
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "ee9544251da6a707896021e4f5442af0110a0f162c21169be197e3973d1af6c8",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275057+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837896+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a backend software and search relevance engineering position (Senior Systems Engineer, AI Search) rather than a DevOps, SRE, or infrastructure automation role. Additionally, the job location is Lisbon, Portugal, which does not match the candidate's enabled regions.",
+      "reason": "This is a search backend/relevance engineering role (indexing, ranking, search quality), not infrastructure automation or DevOps/SRE. The only listed location is Lisbon, Portugal, which is not among the enabled locations. Overall years of experience are not stated.",
       "signature": "59b7b3fb570eb27788c0b9da416c3457b4b90150602b64858418306613090284"
     },
     "Cloudflare::8476869": {
@@ -8953,16 +9034,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a forward-deployed data/analytics and application engineering role focused on Databricks platforms rather than a DevOps, SRE, or infrastructure automation role. Furthermore, the location is New York, which is outside the candidate's regions.",
+        "ai_note": "Customer-facing data engineering/Spark/app-development FDE role, not infrastructure-focused; located in New York City, USD pay zones, outside enabled India/UAE/Europe regions. 6+ years is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 15
+        "ai_score": 10
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "633b2f87b8fa31b068b99c3eea438f7fd0da00063c60adcc9ea3fc0594be6d48",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.276290+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838574+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a forward-deployed data/analytics and application engineering role focused on Databricks platforms rather than a DevOps, SRE, or infrastructure automation role. Furthermore, the location is New York, which is outside the candidate's regions.",
+      "reason": "Customer-facing data engineering/Spark/app-development FDE role, not infrastructure-focused; located in New York City, USD pay zones, outside enabled India/UAE/Europe regions. 6+ years is within band.",
       "signature": "8f37e137b0985b85880107815a58b9bff4d9829d55437cabc4109593879bb61d"
     },
     "Databricks::8371312002": {
@@ -9084,16 +9165,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a professional services engagement management role focused on client delivery, sales strategy, and account planning, not a DevOps, SRE, or platform engineering role. Furthermore, the location is in the US (Virginia/Washington D.C.) which is outside the enabled regions.",
+        "ai_note": "Engagement manager role focused on PS&T sales, account strategy and leadership, not infrastructure automation. US remote (Virginia/DC) with an active clearance required, which is outside the enabled regions. The 10+ years required falls within the band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 10
+        "ai_score": 3
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "2dcb241149c70b3d40e9b5ebd753958886ec81763430d47630a919eb6029e34d",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275957+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838432+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a professional services engagement management role focused on client delivery, sales strategy, and account planning, not a DevOps, SRE, or platform engineering role. Furthermore, the location is in the US (Virginia/Washington D.C.) which is outside the enabled regions.",
+      "reason": "Engagement manager role focused on PS&T sales, account strategy and leadership, not infrastructure automation. US remote (Virginia/DC) with an active clearance required, which is outside the enabled regions. The 10+ years required falls within the band.",
       "signature": "1ef96c43b3d7f8f8786ebbf57e6d6553fe6124528765c25199e0f49fd5e561ae"
     },
     "Databricks::8494142002": {
@@ -9179,16 +9260,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a Forward Deployed Engineer role focused on data engineering, Spark, and custom application development rather than infrastructure automation, Kubernetes, or SRE. Additionally, the location is Boston, Massachusetts, which is outside the candidate's allowed regions.",
+        "ai_note": "Forward deployed role focused on data engineering, Spark, and customer application delivery, not infrastructure/platform work. It is located in Boston, USA, which is outside the enabled India/UAE/Europe regions. The 6+ years requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 30
+        "ai_score": 10
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "633b2f87b8fa31b068b99c3eea438f7fd0da00063c60adcc9ea3fc0594be6d48",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.276215+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838593+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a Forward Deployed Engineer role focused on data engineering, Spark, and custom application development rather than infrastructure automation, Kubernetes, or SRE. Additionally, the location is Boston, Massachusetts, which is outside the candidate's allowed regions.",
+      "reason": "Forward deployed role focused on data engineering, Spark, and customer application delivery, not infrastructure/platform work. It is located in Boston, USA, which is outside the enabled India/UAE/Europe regions. The 6+ years requirement is within band.",
       "signature": "c643be8b7d238156676ee500560b412e8ed071d29c0220f4597efcc530815096"
     },
     "Databricks::8494155002": {
@@ -9247,33 +9328,33 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a customer-facing Forward Deployed Engineer focusing on data engineering, Spark, analytics, and software applications rather than core infrastructure automation, Kubernetes, or SRE. Additionally, the location is Seoul, South Korea, which falls outside the candidate's enabled regions.",
+        "ai_note": "Customer-facing data engineering/Spark/AI application FDE role, not infrastructure-focused; located in Seoul, South Korea (outside enabled regions) and requires native Korean. 7+ years is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 30
+        "ai_score": 8
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "b1ce0dbaea8e70a43d979d760158f6a0d54dcb88415bbf2eb04a4efffb19a0ce",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275714+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838313+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a customer-facing Forward Deployed Engineer focusing on data engineering, Spark, analytics, and software applications rather than core infrastructure automation, Kubernetes, or SRE. Additionally, the location is Seoul, South Korea, which falls outside the candidate's enabled regions.",
+      "reason": "Customer-facing data engineering/Spark/AI application FDE role, not infrastructure-focused; located in Seoul, South Korea (outside enabled regions) and requires native Korean. 7+ years is within band.",
       "signature": "36eb524a169cb1a7bc67382da75da40c29bf1a6ff240d27858199b64dce0684e"
     },
     "Databricks::8569392002": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "within_band",
+        "ai_experience_fit": "uncertain",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a customer-facing AI Forward Deployed Engineer focusing on data science, application development (RAG, fine-tuning, LangChain), and requires native-level Japanese, whereas the candidate specializes in infrastructure, DevOps, and SRE based in India/EMEA.",
+        "ai_note": "Customer-facing GenAI/data science FDE role (RAG, fine-tuning, pandas/PyTorch), not infrastructure-focused; located in Tokyo, Japan (outside enabled regions) and requires native Japanese. Overall years unstated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 15
+        "ai_score": 5
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "7e5882d7d2a89a21dc89d5e2fafebae0041bc8e9d9b6fd006c03d7e5f5e64954",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275888+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838383+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a customer-facing AI Forward Deployed Engineer focusing on data science, application development (RAG, fine-tuning, LangChain), and requires native-level Japanese, whereas the candidate specializes in infrastructure, DevOps, and SRE based in India/EMEA.",
+      "reason": "Customer-facing GenAI/data science FDE role (RAG, fine-tuning, pandas/PyTorch), not infrastructure-focused; located in Tokyo, Japan (outside enabled regions) and requires native Japanese. Overall years unstated.",
       "signature": "03bfb95e3c8801c192c5c91cf2619da43f5401e19a12bd5f19f029a33b6d9ce1"
     },
     "Databricks::8574655002": {
@@ -9281,16 +9362,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role focuses heavily on data science, application-level GenAI development (RAG, LangChain, PyTorch), and customer-facing software/data engineering rather than infrastructure automation, Kubernetes, or SRE platform work. Furthermore, the location is in Seoul, South Korea, which falls outside the enabled regions.",
+        "ai_note": "Customer-facing GenAI/data science FDE role (RAG, agents, fine-tuning, pandas/PyTorch), not infrastructure-focused; located in Seoul, outside enabled regions; requires native Korean.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 8
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "27776357b8d97acf21435c9fddc2d90f2208f41052512532a5a1556d2816c102",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275647+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838247+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role focuses heavily on data science, application-level GenAI development (RAG, LangChain, PyTorch), and customer-facing software/data engineering rather than infrastructure automation, Kubernetes, or SRE platform work. Furthermore, the location is in Seoul, South Korea, which falls outside the enabled regions.",
+      "reason": "Customer-facing GenAI/data science FDE role (RAG, agents, fine-tuning, pandas/PyTorch), not infrastructure-focused; located in Seoul, outside enabled regions; requires native Korean.",
       "signature": "fb9ca0fd4ac0b5c2dbb87e06c9a07e585b5eca800e567ce6faff0fa51747559d"
     },
     "Databricks::8585019002": {
@@ -9315,16 +9396,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a Forward Delected Data/AI Solutions Engineer focused on data engineering, Spark, and custom application development rather than infrastructure automation or platform engineering. Furthermore, the location is Atlanta, Georgia, which falls outside the candidate's enabled regions.",
+        "ai_note": "Customer-facing, billable FDE role focused on data engineering, Spark, and application development rather than infrastructure or platform work. It is based in Atlanta, US, which is outside the enabled India, UAE and Europe regions. The 6+ years requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 35
+        "ai_score": 10
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "f3132b55ecfd8c7f044b943009ea181b851c0d0a4480cdbcb6326458995e9a7e",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.276129+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838467+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a Forward Delected Data/AI Solutions Engineer focused on data engineering, Spark, and custom application development rather than infrastructure automation or platform engineering. Furthermore, the location is Atlanta, Georgia, which falls outside the candidate's enabled regions.",
+      "reason": "Customer-facing, billable FDE role focused on data engineering, Spark, and application development rather than infrastructure or platform work. It is based in Atlanta, US, which is outside the enabled India, UAE and Europe regions. The 6+ years requirement is within band.",
       "signature": "6f6dcbe298144a47e603ae937661dd8842c2edb862910a5d8c6c0b0976b1c4bd"
     },
     "Databricks::8592937002": {
@@ -9332,16 +9413,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a Forward Deleted Engineer role focusing on data engineering, Spark, and Databricks platform solutions for financial services, rather than infrastructure automation, Kubernetes, or SRE. Furthermore, the location is Boston, Massachusetts, which is outside the candidate's enabled regions.",
+        "ai_note": "A customer-facing FDE role centered on data engineering, Spark, and application development, not infrastructure, Kubernetes, or platform deployment. The 6+ year requirement is within band. The location is Boston, USA, which is outside the enabled regions of India, UAE, and Europe.",
         "ai_relevance": "irrelevant",
-        "ai_score": 35
+        "ai_score": 10
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "f3132b55ecfd8c7f044b943009ea181b851c0d0a4480cdbcb6326458995e9a7e",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.276054+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838484+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a Forward Deleted Engineer role focusing on data engineering, Spark, and Databricks platform solutions for financial services, rather than infrastructure automation, Kubernetes, or SRE. Furthermore, the location is Boston, Massachusetts, which is outside the candidate's enabled regions.",
+      "reason": "A customer-facing FDE role centered on data engineering, Spark, and application development, not infrastructure, Kubernetes, or platform deployment. The 6+ year requirement is within band. The location is Boston, USA, which is outside the enabled regions of India, UAE, and Europe.",
       "signature": "1fc7271686dbe657ae6c9a5db3f6ff39d85950c84a3c7294eaa4942b9bdcf8b7"
     },
     "Databricks::8592938002": {
@@ -9349,16 +9430,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a Forward Deployed Engineer focusing on data engineering, analytics, and software/solutions delivery on the Databricks platform, rather than core infrastructure, Kubernetes, or SRE automation. Additionally, the location is Chicago, Illinois, which does not match the candidate's enabled regions.",
+        "ai_note": "Customer-facing data engineering/Spark/app-development FDE role, not infrastructure-focused; located in Chicago, USD pay zones, outside the enabled India/UAE/Europe regions. The 6+ years requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 35
+        "ai_score": 10
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "f3132b55ecfd8c7f044b943009ea181b851c0d0a4480cdbcb6326458995e9a7e",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.276079+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838519+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a Forward Deployed Engineer focusing on data engineering, analytics, and software/solutions delivery on the Databricks platform, rather than core infrastructure, Kubernetes, or SRE automation. Additionally, the location is Chicago, Illinois, which does not match the candidate's enabled regions.",
+      "reason": "Customer-facing data engineering/Spark/app-development FDE role, not infrastructure-focused; located in Chicago, USD pay zones, outside the enabled India/UAE/Europe regions. The 6+ years requirement is within band.",
       "signature": "2acad1c2dc3a32e0bf734100226061eecc6f95f39db0715d65d11ee797cae95c"
     },
     "Databricks::8592939002": {
@@ -9366,16 +9447,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a Forward Deployed Engineer focusing heavily on data engineering, analytics, application development, and customer-facing solution delivery rather than infrastructure, SRE, or platform engineering. Furthermore, the location is Philadelphia, USA, which is outside the candidate's enabled regions.",
+        "ai_note": "Customer-facing FDE focused on data engineering, Spark, and app development rather than infrastructure or Kubernetes. Location is Philadelphia, USA with USD pay zones, outside enabled regions. The 6+ years requirement fits.",
         "ai_relevance": "irrelevant",
-        "ai_score": 30
+        "ai_score": 10
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "f3132b55ecfd8c7f044b943009ea181b851c0d0a4480cdbcb6326458995e9a7e",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.276104+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838449+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a Forward Deployed Engineer focusing heavily on data engineering, analytics, application development, and customer-facing solution delivery rather than infrastructure, SRE, or platform engineering. Furthermore, the location is Philadelphia, USA, which is outside the candidate's enabled regions.",
+      "reason": "Customer-facing FDE focused on data engineering, Spark, and app development rather than infrastructure or Kubernetes. Location is Philadelphia, USA with USD pay zones, outside enabled regions. The 6+ years requirement fits.",
       "signature": "4539ea806a0fa799fe3850a34c99e6c4f03326aa53c5ed54bd2b08e77b6f85db"
     },
     "Databricks::8592942002": {
@@ -9383,16 +9464,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a Forward Deployed Engineer focusing heavily on data engineering, analytics, application development, and client consulting using the Databricks platform, rather than core DevOps, infrastructure automation, or SRE work. Additionally, the location is New York City, which is outside the candidate's allowed regions.",
+        "ai_note": "Customer-facing, billable FDE role centered on data engineering, Spark and app development rather than infrastructure or Kubernetes platform deployment. It is located in New York City, outside the enabled regions. The 6+ years requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 35
+        "ai_score": 10
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "f3132b55ecfd8c7f044b943009ea181b851c0d0a4480cdbcb6326458995e9a7e",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.276029+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838555+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a Forward Deployed Engineer focusing heavily on data engineering, analytics, application development, and client consulting using the Databricks platform, rather than core DevOps, infrastructure automation, or SRE work. Additionally, the location is New York City, which is outside the candidate's allowed regions.",
+      "reason": "Customer-facing, billable FDE role centered on data engineering, Spark and app development rather than infrastructure or Kubernetes platform deployment. It is located in New York City, outside the enabled regions. The 6+ years requirement is within band.",
       "signature": "c8407b433fb3daae48d1b65e139e39657eed83e1fb7eca388ce88fb1e3bf035b"
     },
     "Databricks::8592951002": {
@@ -9400,16 +9481,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a Forward Deployed Engineer focusing heavily on data engineering, Spark, customer solutions, and application development rather than infrastructure automation or platform engineering. Furthermore, the location (Charlotte, North Carolina) is outside the candidate's enabled regions.",
+        "ai_note": "Forward deployed role focused on customer data engineering, Spark, and app development, not infrastructure. Located in Charlotte, NC (USA) with US pay zones, outside the enabled regions. The 6+ years requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 35
+        "ai_score": 10
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "f3132b55ecfd8c7f044b943009ea181b851c0d0a4480cdbcb6326458995e9a7e",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.276153+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838538+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a Forward Deployed Engineer focusing heavily on data engineering, Spark, customer solutions, and application development rather than infrastructure automation or platform engineering. Furthermore, the location (Charlotte, North Carolina) is outside the candidate's enabled regions.",
+      "reason": "Forward deployed role focused on customer data engineering, Spark, and app development, not infrastructure. Located in Charlotte, NC (USA) with US pay zones, outside the enabled regions. The 6+ years requirement is within band.",
       "signature": "cdf54b771a9a5c8aea42af5a6e0839d1ef05987dab283df08c7ba1c65643976a"
     },
     "Databricks::8592952002": {
@@ -9417,16 +9498,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a customer-facing Forward Deployed Engineer role focused on data engineering, Apache Spark, and application development rather than infrastructure automation, Kubernetes, or SRE platform work. Furthermore, the location (Washington, D.C.) is outside the candidate's enabled regions.",
+        "ai_note": "Customer-facing data engineering/Spark/AI application FDE role, not infrastructure-focused; located in Washington, D.C. (USD pay zones), outside India/UAE/Europe. 6+ years requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 30
+        "ai_score": 10
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "f3132b55ecfd8c7f044b943009ea181b851c0d0a4480cdbcb6326458995e9a7e",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.276177+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838501+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a customer-facing Forward Deployed Engineer role focused on data engineering, Apache Spark, and application development rather than infrastructure automation, Kubernetes, or SRE platform work. Furthermore, the location (Washington, D.C.) is outside the candidate's enabled regions.",
+      "reason": "Customer-facing data engineering/Spark/AI application FDE role, not infrastructure-focused; located in Washington, D.C. (USD pay zones), outside India/UAE/Europe. 6+ years requirement is within band.",
       "signature": "dce6c005e5417e615ac8235659e6f46f60629460b35951cf2c63079fd99af49f"
     },
     "Databricks::8593713002": {
@@ -9522,16 +9603,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a Forward Dejected Engineer focused on backend application development, Spark internals, and customer-facing software delivery in Washington D.C., requiring US citizenship and security clearance, making it a mismatch for infrastructure/platform operations and the candidate's geographic preferences.",
+        "ai_note": "Forward deployed role focused on backend/full-stack software engineering, Spark and application development, not infrastructure. Located in Washington, D.C. with US citizenship and clearance required, outside the enabled regions. Its 6+ years minimum fits the band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 5
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "0e994ed8123443cafef8a6e72f78f22654d82b9a3e4a8ed918da2068a606e85b",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.276341+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838634+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a Forward Dejected Engineer focused on backend application development, Spark internals, and customer-facing software delivery in Washington D.C., requiring US citizenship and security clearance, making it a mismatch for infrastructure/platform operations and the candidate's geographic preferences.",
+      "reason": "Forward deployed role focused on backend/full-stack software engineering, Spark and application development, not infrastructure. Located in Washington, D.C. with US citizenship and clearance required, outside the enabled regions. Its 6+ years minimum fits the band.",
       "signature": "3600e4efb15d248822bd139e56e8e5096bc10374af59b67bf29771aa3dface4e"
     },
     "Databricks::8657488002": {
@@ -9539,16 +9620,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a forward-deployed data engineering and AI consulting role focused on the Databricks platform, client-facing professional services, and application development rather than infrastructure automation, Kubernetes, or SRE work. Additionally, the location is in the US (requiring US security clearance) while the candidate is looking in India, UAE, and Europe.",
+        "ai_note": "US-only public sector FDE role requiring US clearance eligibility. It focuses on data engineering, AI apps and customer solution delivery rather than infrastructure or Kubernetes. Locations are US states, outside India, the UAE and Europe. The 5+ year requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 8
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "6289780af4918fe7de9721e097259f19ff5d3244a387f84e4ad64f5731d0c16a",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.276314+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838611+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a forward-deployed data engineering and AI consulting role focused on the Databricks platform, client-facing professional services, and application development rather than infrastructure automation, Kubernetes, or SRE work. Additionally, the location is in the US (requiring US security clearance) while the candidate is looking in India, UAE, and Europe.",
+      "reason": "US-only public sector FDE role requiring US clearance eligibility. It focuses on data engineering, AI apps and customer solution delivery rather than infrastructure or Kubernetes. Locations are US states, outside India, the UAE and Europe. The 5+ year requirement is within band.",
       "signature": "5d45c0f81ff09882538fc4314b2da074264f52d5a664967db492812d322a4771"
     },
     "Databricks::8739458002": {
@@ -9607,16 +9688,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a full-stack, data engineering, and customer-facing Forward Deployed Engineer role requiring fluency in Japanese and located in Tokyo. It lacks infrastructure automation, SRE, or platform engineering responsibilities.",
+        "ai_note": "Customer-facing full-stack/data engineering FDE (Spark, data pipelines, apps), not infrastructure-focused; based in Tokyo, Japan (outside enabled regions) and requires fluent Japanese. The 8+ years requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 10
+        "ai_score": 5
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "ed91903df0e3a6a418ea586374dcd2f6e2641e148841cdc9523301e40f999864",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275795+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838330+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a full-stack, data engineering, and customer-facing Forward Deployed Engineer role requiring fluency in Japanese and located in Tokyo. It lacks infrastructure automation, SRE, or platform engineering responsibilities.",
+      "reason": "Customer-facing full-stack/data engineering FDE (Spark, data pipelines, apps), not infrastructure-focused; based in Tokyo, Japan (outside enabled regions) and requires fluent Japanese. The 8+ years requirement is within band.",
       "signature": "131745526abfaea12be7753fe3ae7ae4d337d7b6661c4bce8fb3f348bb300f19"
     },
     "Databricks::8741925002": {
@@ -9641,17 +9722,17 @@
         "ai_decision": "reject",
         "ai_experience_fit": "above_band",
         "ai_location_fit": "allowed",
-        "ai_note": "Customer-facing FDE management role focused on software/data/AI solution delivery, not infrastructure automation; requires 15+ years (above the 11-year max) with drop_out_of_band enabled. Remote India location is allowed.",
+        "ai_note": "Senior management role leading customer-facing FDE team building data/AI apps and custom software, not infrastructure automation; requires 15+ years (above 11 max) plus 6+ years managing; Remote India is allowed.",
         "ai_relevance": "irrelevant",
         "ai_score": 5
       },
-      "at": "2026-12-18T10:16:38+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "048fa5e0f7bd4cf3f3a02fd6ae3255f1dc4bd5648a03f2e6213f5dedba4079a9",
       "mode": "ai",
-      "next_review_at": "2026-12-25T10:16:38.530513+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838657+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Customer-facing FDE management role focused on software/data/AI solution delivery, not infrastructure automation; requires 15+ years (above the 11-year max) with drop_out_of_band enabled. Remote India location is allowed.",
-      "signature": "1604e5423eb06d143b1284e2ce734f735cf89ccdb7916cda26d17ff5cfe5fd72"
+      "reason": "Senior management role leading customer-facing FDE team building data/AI apps and custom software, not infrastructure automation; requires 15+ years (above 11 max) plus 6+ years managing; Remote India is allowed.",
+      "signature": "290c5f10313cb82ddcc4a69885d71b02e2a46d245f4863d3c744fdad0ca28c9e"
     },
     "Databricks::8746374002": {
       "ai_assessment": {
@@ -9787,16 +9868,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a finance and cloud cost operations role (Product Finance Senior Manager, Cloud Platform Costs & Operations) rather than a hands-on DevOps, SRE, or platform engineering position. Additionally, the location is in the US, which does not match the candidate's preferred locations.",
+        "ai_note": "This is a finance/FinOps management role (cloud cost forecasting, FP&A), not infrastructure automation. The locations are US-only (Mountain View, San Francisco, Seattle), which fall outside India, UAE and Europe. The 8+ year minimum is within the 11-year limit.",
         "ai_relevance": "irrelevant",
-        "ai_score": 10
+        "ai_score": 3
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "e9af9f98995f88b0fb43fe342151b5739e8ce42abaaca8746e3d9500313175fc",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275862+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838364+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a finance and cloud cost operations role (Product Finance Senior Manager, Cloud Platform Costs & Operations) rather than a hands-on DevOps, SRE, or platform engineering position. Additionally, the location is in the US, which does not match the candidate's preferred locations.",
+      "reason": "This is a finance/FinOps management role (cloud cost forecasting, FP&A), not infrastructure automation. The locations are US-only (Mountain View, San Francisco, Seattle), which fall outside India, UAE and Europe. The 8+ year minimum is within the 11-year limit.",
       "signature": "7d857454e8d80147415475f0ac631d3b726264618f7675fb9b0227bfc6aee40d"
     },
     "Databricks::8823788002": {
@@ -9923,16 +10004,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "This is a Forward Deployed Software Engineering Manager role focused on software applications, customer delivery, and data/AI solutions engineering, rather than an infrastructure automation, DevOps, SRE, or platform engineering role.",
+        "ai_note": "FDE engineering manager role focused on full-stack/apps/data solution delivery and customer revenue metrics, not infrastructure/platform automation; requires 8+ yrs (within band); London is allowed.",
         "ai_relevance": "irrelevant",
-        "ai_score": 30
+        "ai_score": 15
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "98f6f8e84d164a508257f711532b38c0102159c83790c8b0d11f220eec64255f",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275819+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838347+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a Forward Deployed Software Engineering Manager role focused on software applications, customer delivery, and data/AI solutions engineering, rather than an infrastructure automation, DevOps, SRE, or platform engineering role.",
+      "reason": "FDE engineering manager role focused on full-stack/apps/data solution delivery and customer revenue metrics, not infrastructure/platform automation; requires 8+ yrs (within band); London is allowed.",
       "signature": "cce2f187faf0620b7020c0e272371b2dca41e9dcb9150a2ea7199419e544c4f3"
     },
     "Databricks::8910866002": {
@@ -9940,16 +10021,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "This is a sales/services management and account engagement role (Senior Engagement Manager), not a DevOps, SRE, or infrastructure automation role.",
+        "ai_note": "Sales/services engagement management role (booking targets, deal structuring, pipeline) with no infrastructure automation responsibilities. Requires 10+ years customer-facing, which is within the 11-year max. Amsterdam is an allowed location.",
         "ai_relevance": "irrelevant",
-        "ai_score": 10
+        "ai_score": 5
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "f2cbdf57e71331a0644778bf30e0f0935ad60b0e73d1f9854b5c222af864bdd7",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275910+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838399+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a sales/services management and account engagement role (Senior Engagement Manager), not a DevOps, SRE, or infrastructure automation role.",
+      "reason": "Sales/services engagement management role (booking targets, deal structuring, pipeline) with no infrastructure automation responsibilities. Requires 10+ years customer-facing, which is within the 11-year max. Amsterdam is an allowed location.",
       "signature": "57ce09ed2d069714cc17f77341a6ddac2659148ec4ebae70b70aafbd4895b53b"
     },
     "Databricks::8910988002": {
@@ -10008,33 +10089,33 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "allowed",
-        "ai_note": "This is a customer-facing Forward Deployed Engineer role focused on data engineering, Spark, and big data applications rather than core infrastructure automation, Kubernetes platforms, or SRE responsibilities.",
+        "ai_note": "Customer-facing, billable data engineering/Spark/application FDE role (data pipelines, ML integration, apps), not infrastructure/Kubernetes/platform deployment; London is allowed; years unstated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 15
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "e6834ef0bfd31ffdf04fc1a22aca2eba715347dd9b229b5934523e07046c5e24",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275932+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838415+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a customer-facing Forward Deployed Engineer role focused on data engineering, Spark, and big data applications rather than core infrastructure automation, Kubernetes platforms, or SRE responsibilities.",
+      "reason": "Customer-facing, billable data engineering/Spark/application FDE role (data pipelines, ML integration, apps), not infrastructure/Kubernetes/platform deployment; London is allowed; years unstated.",
       "signature": "03ea1d3e37ddbbe635f27bae05858e1dfc44f3fb23ebad99d1f9668bd297d942"
     },
     "Databricks::8929894002": {
       "ai_assessment": {
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
-        "ai_location_fit": "outside",
-        "ai_note": "The role is a customer-facing Forward Deployed AI Engineer position heavily focused on data science, ML application development, RAG, and fine-tuning rather than core infrastructure, platform engineering, or SRE responsibilities. Additionally, the location is Paris, France, which falls outside the candidate's enabled regions.",
+        "ai_location_fit": "uncertain",
+        "ai_note": "Customer-facing GenAI/data science FDE role (RAG, agents, pandas/PyTorch), not infrastructure-focused. Min 4 years is within band. Location is Paris/France-only remote; France is not in the enabled Europe list, so location fit is unclear.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 12
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "b108f6c8cc0d060ab2ddec0a458d59bff7dba9c87655166e15caf7ec2226a5f9",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275670+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838265+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a customer-facing Forward Deployed AI Engineer position heavily focused on data science, ML application development, RAG, and fine-tuning rather than core infrastructure, platform engineering, or SRE responsibilities. Additionally, the location is Paris, France, which falls outside the candidate's enabled regions.",
+      "reason": "Customer-facing GenAI/data science FDE role (RAG, agents, pandas/PyTorch), not infrastructure-focused. Min 4 years is within band. Location is Paris/France-only remote; France is not in the enabled Europe list, so location fit is unclear.",
       "signature": "447ed92a91f98e10ad248c82a7b81860cdb7af457665e5e84f5c0b476c72bacd"
     },
     "Databricks::8930381002": {
@@ -10042,16 +10123,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a customer-facing AI/Data Science Forward Deployed Engineering role focused on building GenAI applications, RAG, and fine-tuning with Python libraries, rather than infrastructure automation or platform engineering. Furthermore, the location is Stockholm, Sweden, which is outside the candidate's enabled regions.",
+        "ai_note": "Customer-facing GenAI/data science FDE role (RAG, agents, PyTorch, extensive data science experience), not infrastructure-focused. Stockholm, Sweden only, with remote limited to the Sweden region; Sweden is not among the enabled locations. Min 4 years is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 10
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "03172415f515ef40dd9847c11bce6e07cd226aece65a29b1748041a94de57da2",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275692+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838282+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a customer-facing AI/Data Science Forward Deployed Engineering role focused on building GenAI applications, RAG, and fine-tuning with Python libraries, rather than infrastructure automation or platform engineering. Furthermore, the location is Stockholm, Sweden, which is outside the candidate's enabled regions.",
+      "reason": "Customer-facing GenAI/data science FDE role (RAG, agents, PyTorch, extensive data science experience), not infrastructure-focused. Stockholm, Sweden only, with remote limited to the Sweden region; Sweden is not among the enabled locations. Min 4 years is within band.",
       "signature": "cb300c86780e74288078439a9a9ecfe6efbb94cb9374589688d69cd68abe0636"
     },
     "Databricks::8931449002": {
@@ -10076,16 +10157,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "outside",
-        "ai_note": "This Forward Deployed Engineer role at Databricks focuses heavily on customer-facing full-stack application development, data engineering, and sales engineering rather than core infrastructure automation, Kubernetes, or SRE responsibilities. Additionally, the location is Brazil, which falls outside the candidate's enabled regions.",
+        "ai_note": "Customer-facing full-stack/data/AI application FDE role, not infrastructure-focused; location is Brazil (Remote Brazil/Sao Paulo), outside enabled India/UAE/Europe regions. No overall experience requirement is stated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 15
+        "ai_score": 5
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "ed27acff0249b7a18a39ed60d8cc05241689c1d9c1bb19c3e6dd05bb9f5301f5",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275737+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838297+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This Forward Deployed Engineer role at Databricks focuses heavily on customer-facing full-stack application development, data engineering, and sales engineering rather than core infrastructure automation, Kubernetes, or SRE responsibilities. Additionally, the location is Brazil, which falls outside the candidate's enabled regions.",
+      "reason": "Customer-facing full-stack/data/AI application FDE role, not infrastructure-focused; location is Brazil (Remote Brazil/Sao Paulo), outside enabled India/UAE/Europe regions. No overall experience requirement is stated.",
       "signature": "b2c245317f3e02feb2a6648b7566dc6eac73250c3e725afc66db98935e4315b1"
     },
     "Databricks::8948868002": {
@@ -11284,16 +11365,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "allowed",
-        "ai_note": "The role is a Forward Deployed Engineer focusing on customer-facing technical engagements, pilots, demos, and sales/solutions engineering rather than core infrastructure automation, Kubernetes, or SRE responsibilities.",
+        "ai_note": "Customer-facing forward deployed role with no infrastructure/Kubernetes/platform focus. It centres on pilots, demos, full-stack debugging, API scripting and solutions/sales engineering, which the candidate's preferences exclude. Bengaluru is an allowed location. Overall experience is unstated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 10
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "41dbb357afcf2b07e12cda9ca5650ff009684b9497ce0e180a0af61b1c6c555d",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274604+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837582+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a Forward Deployed Engineer focusing on customer-facing technical engagements, pilots, demos, and sales/solutions engineering rather than core infrastructure automation, Kubernetes, or SRE responsibilities.",
+      "reason": "Customer-facing forward deployed role with no infrastructure/Kubernetes/platform focus. It centres on pilots, demos, full-stack debugging, API scripting and solutions/sales engineering, which the candidate's preferences exclude. Bengaluru is an allowed location. Overall experience is unstated.",
       "signature": "884166333ac651bf3fe7722279a7d1100d1c0d83fca110caece30bdb6b94808d"
     },
     "HackerRank::8203626": {
@@ -11301,16 +11382,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "outside",
-        "ai_note": "This Forward Deployed Engineer role at HackerRank focuses on customer-facing technical sales, pilots, demos, and web application integrations rather than core infrastructure automation, Kubernetes, or SRE work. Furthermore, the location is in California, which is outside the candidate's enabled regions.",
+        "ai_note": "Customer-facing forward deployed role focused on pilots, demos and full-stack/sales-engineering work, not infrastructure; hybrid in Santa Clara/Mountain View, CA is outside the enabled regions.",
         "ai_relevance": "irrelevant",
-        "ai_score": 10
+        "ai_score": 5
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "5c977a7e425c769ab6fa18bc1bbe9189ff63ae008fc954edff29587b5de2895a",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274561+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837546+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This Forward Deployed Engineer role at HackerRank focuses on customer-facing technical sales, pilots, demos, and web application integrations rather than core infrastructure automation, Kubernetes, or SRE work. Furthermore, the location is in California, which is outside the candidate's enabled regions.",
+      "reason": "Customer-facing forward deployed role focused on pilots, demos and full-stack/sales-engineering work, not infrastructure; hybrid in Santa Clara/Mountain View, CA is outside the enabled regions.",
       "signature": "bac182cd6c281ed23ef97491a1105e19e4bcd1f3e5b2fe79708eda6712b62b57"
     },
     "HelloFresh::8258950": {
@@ -11352,16 +11433,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "The job description is for a Product Manager - Platform Engineering role, whereas the candidate is looking for an engineering role (Senior DevOps, SRE & Platform Engineer). This is a product management role rather than an infrastructure automation or engineering role.",
+        "ai_note": "Product Manager role for ML/Data platforms: it owns strategy, roadmap and user research and explicitly does not implement systems. It is not hands-on infrastructure automation. Bangalore location is allowed, and the 6+ years requirement is within band, but the role is a clear functional mismatch.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 15
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "612d8e4ddccf6d1a4eae535790ec35dedf5bb2d00b3daa00535fbc6a0098455a",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274642+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837609+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The job description is for a Product Manager - Platform Engineering role, whereas the candidate is looking for an engineering role (Senior DevOps, SRE & Platform Engineer). This is a product management role rather than an infrastructure automation or engineering role.",
+      "reason": "Product Manager role for ML/Data platforms: it owns strategy, roadmap and user research and explicitly does not implement systems. It is not hands-on infrastructure automation. Bangalore location is allowed, and the 6+ years requirement is within band, but the role is a clear functional mismatch.",
       "signature": "1aae824052e6bfdcaefe8a08d640b6d430ae82125b12efad440ca98deb24e1f7"
     },
     "J.P. Morgan::210773846": {
@@ -12704,84 +12785,84 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a hands-on backend and application engineering role focused on database integrations, data modeling, and code refactoring rather than infrastructure automation, SRE, or platform engineering. Furthermore, the location is Toronto, Canada, which does not match the candidate's enabled regions.",
+        "ai_note": "Hands-on backend/application engineering role (MongoDB integrations, data models, migrations, production code), not infrastructure automation. The JD explicitly says it is based remotely in Toronto, Canada, which is outside the enabled regions. The 5+ years requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 15
+        "ai_score": 8
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "0cb8f5872a426330f700bb8be7d908aa67467bc521f4ed501a31859d6c25ebc5",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275405+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838120+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a hands-on backend and application engineering role focused on database integrations, data modeling, and code refactoring rather than infrastructure automation, SRE, or platform engineering. Furthermore, the location is Toronto, Canada, which does not match the candidate's enabled regions.",
+      "reason": "Hands-on backend/application engineering role (MongoDB integrations, data models, migrations, production code), not infrastructure automation. The JD explicitly says it is based remotely in Toronto, Canada, which is outside the enabled regions. The 5+ years requirement is within band.",
       "signature": "37443bdd509adbf9bdb6e14b8c41e3b5dcbb4c96d971f1d04bd7ca9b3705f955"
     },
     "MongoDB::8300746": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "uncertain",
+        "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is an End User Computing (EUC) and IT management role focused on corporate endpoints, MDM, macOS/Windows/Linux laptops, and IT operations, whereas the candidate is a cloud DevOps, SRE, and AI/ML infrastructure engineer. Additionally, the location is Palo Alto/San Francisco, which is outside the candidate's enabled regions.",
+        "ai_note": "End-user computing/endpoint management leadership (MDM, Intune, Jamf), not cloud infrastructure, DevOps or SRE. It is based in Palo Alto/San Francisco with commuting required, outside the enabled regions. The 8+ year minimum is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 10
+        "ai_score": 5
       },
-      "at": "2026-12-13T22:33:00+00:00",
-      "jd_hash": "f8941ac5b57590b717112f085c968b1b611b590009afa267ebb0b57b682f2e7c",
+      "at": "2026-12-21T06:31:43+00:00",
+      "jd_hash": "891a4cd87433cf14e28ce7a67bcb60082a30fc71473bc509b5dbace99b4edcd3",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275465+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838141+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is an End User Computing (EUC) and IT management role focused on corporate endpoints, MDM, macOS/Windows/Linux laptops, and IT operations, whereas the candidate is a cloud DevOps, SRE, and AI/ML infrastructure engineer. Additionally, the location is Palo Alto/San Francisco, which is outside the candidate's enabled regions.",
+      "reason": "End-user computing/endpoint management leadership (MDM, Intune, Jamf), not cloud infrastructure, DevOps or SRE. It is based in Palo Alto/San Francisco with commuting required, outside the enabled regions. The 8+ year minimum is within band.",
       "signature": "501c92aca703c0c248476f76ea025e109bda8bd39c53516fbc86c4267260e7f8"
     },
     "MongoDB::8304146": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "above_band",
+        "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a Forward Deployed AI Engineer role focusing on software development, application modernization, database migration, and AI feature prototyping rather than infrastructure automation, Kubernetes, or SRE/platform engineering. Furthermore, the role requires US locations, which falls outside the candidate's enabled regions.",
+        "ai_note": "Forward deployed role focused on application refactoring, database migration and AI app development (Java/Python), not infrastructure. US-only location (remote US or North America offices), outside India/UAE/Europe. 8+ years is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 15
+        "ai_score": 8
       },
-      "at": "2026-12-13T22:33:00+00:00",
-      "jd_hash": "4699c405890099f4fc8648fafaa9be3fd074599c3677ba94095c6f42226472d6",
+      "at": "2026-12-21T06:31:43+00:00",
+      "jd_hash": "bab8bb7a2b2b544bce15790252005c83536b2cc174d56d55a8a280e91d92b667",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275497+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838188+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a Forward Deployed AI Engineer role focusing on software development, application modernization, database migration, and AI feature prototyping rather than infrastructure automation, Kubernetes, or SRE/platform engineering. Furthermore, the role requires US locations, which falls outside the candidate's enabled regions.",
+      "reason": "Forward deployed role focused on application refactoring, database migration and AI app development (Java/Python), not infrastructure. US-only location (remote US or North America offices), outside India/UAE/Europe. 8+ years is within band.",
       "signature": "123fed5148dd7c6c7d3a5045325606123a0e37c2a78eca896f22e628e8269215"
     },
     "MongoDB::8304154": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "below_band",
+        "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "The role focuses on application modernization, professional services, full-stack development, and database migration rather than core DevOps, SRE, or infrastructure platform engineering. Additionally, the candidate falls below the explicit 10+ years requirement.",
+        "ai_note": "Forward deployed role focused on application modernization, full-stack/professional services, code conversion and sales support rather than infrastructure or Kubernetes platform work. The 10+ years required is within the 11-year max, and Bengaluru is an allowed location.",
         "ai_relevance": "irrelevant",
-        "ai_score": 30
+        "ai_score": 12
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "90825ad12fedafff8aa25cb9e5f062c0d916710ec567c3aebe5629ac519df9ba",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275522+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838225+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role focuses on application modernization, professional services, full-stack development, and database migration rather than core DevOps, SRE, or infrastructure platform engineering. Additionally, the candidate falls below the explicit 10+ years requirement.",
+      "reason": "Forward deployed role focused on application modernization, full-stack/professional services, code conversion and sales support rather than infrastructure or Kubernetes platform work. The 10+ years required is within the 11-year max, and Bengaluru is an allowed location.",
       "signature": "7e6ba89e5c304feb6999108957cab81b895154f48cdc83ec6bc939b9ec9e5296"
     },
     "MongoDB::8384766": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "below_band",
+        "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role focuses entirely on Client Platform Engineering, End User Computing (EUC), MDM, and endpoint device management for macOS, Windows, and Linux. This is distinct from cloud infrastructure, Kubernetes, and SRE/DevOps engineering. Furthermore, the location is restricted to U.S. Pacific/Mountain time zones, which is outside the candidate's regions.",
+        "ai_note": "Endpoint/end-user computing management role (MDM, Intune, Jamf), not cloud/DevOps infrastructure. Location is US Pacific/Mountain time zones only, outside India/UAE/Europe. 8+ years is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 10
+        "ai_score": 5
       },
-      "at": "2026-12-13T22:33:00+00:00",
-      "jd_hash": "fda0423776f483005b5f97c009a282dcd2541be606d80caafbd7376f678a7d79",
+      "at": "2026-12-21T06:31:43+00:00",
+      "jd_hash": "adb534535d8d14a7f05b5dd6dea87f6fac1bb4b9aa9a366394e53446477bace7",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.275433+00:00",
+      "next_review_at": "2026-12-28T06:31:43.838165+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role focuses entirely on Client Platform Engineering, End User Computing (EUC), MDM, and endpoint device management for macOS, Windows, and Linux. This is distinct from cloud infrastructure, Kubernetes, and SRE/DevOps engineering. Furthermore, the location is restricted to U.S. Pacific/Mountain time zones, which is outside the candidate's regions.",
+      "reason": "Endpoint/end-user computing management role (MDM, Intune, Jamf), not cloud/DevOps infrastructure. Location is US Pacific/Mountain time zones only, outside India/UAE/Europe. 8+ years is within band.",
       "signature": "5dea454ee24752dfd651d837c7ba398bd3d34de5de5e846467b2f0b256748b61"
     },
     "Morgan Stanley::549801185670": {
@@ -14460,16 +14541,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "The role is a client-facing Forward Deployed Engineer focusing on building AI chat/voice agents, prompts, and business integrations rather than core infrastructure, Kubernetes, or platform automation.",
+        "ai_note": "Forward deployed role centered on building voice/chat AI agents, prompts, flows and client integrations, closer to solutions engineering than infrastructure, Kubernetes or platform deployment. Bangalore/Noida is allowed, and the stated 3-6 years is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 20
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "7e9c146904b0f3d8e3bc82f2059e5c60705492adef0292ad954121b5ab821cf1",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274694+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837643+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a client-facing Forward Deployed Engineer focusing on building AI chat/voice agents, prompts, and business integrations rather than core infrastructure, Kubernetes, or platform automation.",
+      "reason": "Forward deployed role centered on building voice/chat AI agents, prompts, flows and client integrations, closer to solutions engineering than infrastructure, Kubernetes or platform deployment. Bangalore/Noida is allowed, and the stated 3-6 years is within band.",
       "signature": "9481917e686b7556798eb559e7db2d29246b28639e49ff9654c8d48bd2fddbc0"
     },
     "Perplexity::598e1f7d-b802-4de2-99ac-90eb2bc33315": {
@@ -14492,18 +14573,18 @@
     "PhonePe::1000000000006623": {
       "ai_assessment": {
         "ai_decision": "reject",
-        "ai_experience_fit": "above_band",
+        "ai_experience_fit": "below_band",
         "ai_location_fit": "allowed",
-        "ai_note": "The role is an entry-level IT operations and support position focusing on patching, monitoring, and basic administration, which does not match the senior platform engineering and infrastructure automation profile of the candidate.",
+        "ai_note": "Entry-level (0-2 yrs) IT ops/support role focused on patching, monitoring, and AD/DNS admin under supervision rather than infrastructure automation. This is a clear seniority and scope mismatch for a 6-year candidate, with drop_out_of_band enabled. Bengaluru location is allowed.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 15
       },
-      "at": "2026-12-13T22:33:00+00:00",
+      "at": "2026-12-21T06:31:43+00:00",
       "jd_hash": "4630169e95f14ed07a96973b741170cc1c63fc4a6e3c4612c304a28b36ee5f3f",
       "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274414+00:00",
+      "next_review_at": "2026-12-28T06:31:43.837471+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is an entry-level IT operations and support position focusing on patching, monitoring, and basic administration, which does not match the senior platform engineering and infrastructure automation profile of the candidate.",
+      "reason": "Entry-level (0-2 yrs) IT ops/support role focused on patching, monitoring, and AD/DNS admin under supervision rather than infrastructure automation. This is a clear seniority and scope mismatch for a 6-year candidate, with drop_out_of_band enabled. Bengaluru location is allowed.",
       "signature": "7a09e819fe33925f16dc47a7e4e7a83f2d2157498ea9643f9e2072491aca95e6"
     },
     "PhonePe::1000000000008132": {
@@ -16965,23 +17046,6 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "People-management role leading a systems operations team of 15+ monitoring analysts, focused on ITIL, governance and resource allocation. It is operations support management, not hands-on infrastructure automation. 5+ years is within band and Bengaluru is allowed, but the role itself is a clear mismatch.",
       "signature": "59859f1dcde8a8097bc510d20fe77b402243e028d7fdaba21fa1c33e2ce7e003"
-    },
-    "Zeta::bf61238b-c630-4f34-a940-77398c388bb3": {
-      "ai_assessment": {
-        "ai_decision": "reject",
-        "ai_experience_fit": "below_band",
-        "ai_location_fit": "allowed",
-        "ai_note": "The role is a great match for SRE and infrastructure automation at Zeta, but the job explicitly requires 10-15 years of experience while the candidate has 6 years. With drop_out_of_band set to true, this triggers a rejection.",
-        "ai_relevance": "relevant",
-        "ai_score": 60
-      },
-      "at": "2026-12-13T22:33:00+00:00",
-      "jd_hash": "096a69e3dea2b1bb2ca0e6566151ebc002df3d54f935d05d212ad96a4ba6e6d3",
-      "mode": "ai",
-      "next_review_at": "2026-12-20T22:33:00.274506+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a great match for SRE and infrastructure automation at Zeta, but the job explicitly requires 10-15 years of experience while the candidate has 6 years. With drop_out_of_band set to true, this triggers a rejection.",
-      "signature": "fc8982a7a93f495b0471c8a2d45e1d8f83bedc0fff061458faa8b67b32fef6a0"
     }
   },
   "seen": {
