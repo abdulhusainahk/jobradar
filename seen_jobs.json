@@ -2465,6 +2465,39 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/142928240900481734-staff-software-engineer-site-reliability-engineering"
       }
     },
+    "Google::74296652080259782": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 45,
+        "company": "Google",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 12,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "74296652080259782",
+        "location": "United Kingdom",
+        "posted_ts": 0.0,
+        "seniority": "",
+        "tier": "FAANG (SSR HTML, best-effort)",
+        "title": "Gemini Enterprise Software Engineering Manager Site Reliability Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/74296652080259782-gemini-enterprise-software-engineering-manager-site-reliability-engineering"
+      }
+    },
     "Google::76087769406808774": {
       "channels": [
         "telegram",
@@ -5240,6 +5273,44 @@
         "url": "https://careers.trivago.com/apply/8963712002.?gh_jid=8963712002"
       }
     },
+    "Twilio::8507111": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Platform observability engineering (OpenTelemetry, Prometheus, Kubernetes, AWS, IaC) at a product company. Remote UK is within the enabled Europe region. No overall years of experience are stated. The role leans toward software engineering and data pipelines, with ClickHouse and Kafka.",
+        "ai_relevance": "relevant",
+        "ai_score": 80,
+        "company": "Twilio",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Infrastructure As Code",
+            "Kubernetes",
+            "Platform Engineering",
+            "AWS"
+          ],
+          "monitoring_only": false,
+          "score": 63,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "8507111",
+        "location": "Remote - United Kingdom",
+        "posted_ts": 1797883076.0,
+        "seniority": "",
+        "tier": "SaaS · Remote",
+        "title": "DevOps Engineer (Observability)",
+        "url": "https://job-boards.greenhouse.io/twilio/jobs/8507111"
+      }
+    },
     "Wells Fargo::R-570006": {
       "channels": [
         "telegram",
@@ -5472,6 +5543,55 @@
         "tier": "Fintech · Blr/Mum",
         "title": "Manager Site Reliability Engineer",
         "url": "https://jobs.lever.co/zeta/bf61238b-c630-4f34-a940-77398c388bb3"
+      }
+    },
+    "Zscaler::5253921007": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Hands-on DevOps/platform role at a product company: cloud infra provisioning, Kubernetes/Helm, Terraform IaC, CI/CD and DevSecOps. Hybrid in Bangalore (preferred). No explicit years stated; the Sr. Staff title may imply more seniority. There is an odd test-framework sentence, but the listed duties are infrastructure-focused.",
+        "ai_relevance": "relevant",
+        "ai_score": 82,
+        "company": "Zscaler",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Ansible",
+            "Automation",
+            "Azure Devops",
+            "CI/CD",
+            "Cloudformation",
+            "Configuration Management",
+            "Helm",
+            "IaC",
+            "Infrastructure As Code",
+            "Jenkins",
+            "Kubernetes",
+            "Terraform",
+            "AWS",
+            "Azure",
+            "GCP"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "5253921007",
+        "location": "Bangalore, IND",
+        "posted_ts": 1797874101.0,
+        "seniority": "Staff",
+        "tier": "Security cloud · Blr",
+        "title": "Sr. Staff Engineer - DevOps",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253921007"
       }
     },
     "Zscaler::5271549007": {
@@ -8894,6 +9014,23 @@
       "reason": "The role is a customer-facing forward deployed engineer focused on full-stack software development on Cloudflare Workers. It centres on code review and building reference apps, not infrastructure or Kubernetes platform automation. The 7+ years required is within the band (max 11), and London is an allowed location.",
       "signature": "b14215d6bef6d37df3d242eefe39f5f882c20729c04022f47d122d0cafa4a928"
     },
+    "Cloudflare::8494821": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Strong SRE/edge infrastructure automation role, but the JD explicitly lists only US locations (Austin, Denver, Seattle, San Francisco). None are in the enabled India/UAE/Europe regions. The 3-year SRE minimum is within band.",
+        "ai_relevance": "relevant",
+        "ai_score": 20
+      },
+      "at": "2026-12-22T01:20:32+00:00",
+      "jd_hash": "77033bf3fa2e74eba13cdbd3c3fdba59dea250a44390cdfb27b84cc84d1d6085",
+      "mode": "ai",
+      "next_review_at": "2026-12-29T01:20:32.781872+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Strong SRE/edge infrastructure automation role, but the JD explicitly lists only US locations (Austin, Denver, Seattle, San Francisco). None are in the enabled India/UAE/Europe regions. The 3-year SRE minimum is within band.",
+      "signature": "724bbe119004859b8fbf3cc9a61be324af6ed0690e72fbb2913b2566694e0ded"
+    },
     "Cloudflare::8495232": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -12288,6 +12425,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "The role focuses heavily on proprietary enterprise contact center and voice recording technologies (NICE NTR-X, Verint, VoIP) rather than core infrastructure automation, Kubernetes, or modern cloud-native platform engineering.",
       "signature": "65bb2b459f5422559c05b9b55c9e4daf6b45b16c2a8aa6f5ea508a920f8696c5"
+    },
+    "J.P. Morgan::210816113": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Mainframe technology support/ITIL ops role rather than infrastructure automation, and located in Buenos Aires, Argentina, which is outside the enabled regions. The 3+ years requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-22T01:20:32+00:00",
+      "jd_hash": "9b4383a9f2980f724307fccb15b5e77a4b19b09ecc9c5fa6c40e1f9a3d973f08",
+      "mode": "ai",
+      "next_review_at": "2026-12-29T01:20:32.781991+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Mainframe technology support/ITIL ops role rather than infrastructure automation, and located in Buenos Aires, Argentina, which is outside the enabled regions. The 3+ years requirement is within band.",
+      "signature": "87a88a2c8ad539122afde4a06dfd19a259ac8d9d7794c4db16484dede5acf5e0"
     },
     "J.P. Morgan::210816620": {
       "ai_assessment": {},
@@ -16320,6 +16474,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "This is a sales-category forward deployed role building Agentforce voice AI agents, prompts and data pipelines, not infrastructure, Kubernetes or platform work. It is based in Madrid, Spain, which is not in the enabled locations, and requires Spanish. The 3+ years minimum is within band.",
       "signature": "29ee7ca19f7d420a9ca787865d55630e72d23e1b410bf561941e0f63fc2da08d"
+    },
+    "Salesforce::JR373378": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Sales-category forward deployed role focused on building Agentforce agentic AI apps, Apex/LWC and data pipelines, not infrastructure or platform work. DevOps appears only as a nice-to-have. The 6+ years requirement is within band. Oslo, Norway is not among the enabled locations.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-22T01:20:32+00:00",
+      "jd_hash": "44076090b5c14ee626003dc1e7db6c5259ea6a3ef4c69fb75440588b6a8afdb7",
+      "mode": "ai",
+      "next_review_at": "2026-12-29T01:20:32.781955+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Sales-category forward deployed role focused on building Agentforce agentic AI apps, Apex/LWC and data pipelines, not infrastructure or platform work. DevOps appears only as a nice-to-have. The 6+ years requirement is within band. Oslo, Norway is not among the enabled locations.",
+      "signature": "5c158a3595e6bca70c06f3f82464e0d2ba7a211b4d8ad9b9e399725f0828e304"
     },
     "Snowflake::41d2a8ca-5bcc-4e83-9076-f5cf7473da67": {
       "ai_assessment": {
