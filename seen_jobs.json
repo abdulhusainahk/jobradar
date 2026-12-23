@@ -4209,6 +4209,90 @@
         "url": "https://morganstanley.eightfold.ai/careers/job/549801330347"
       }
     },
+    "Morgan Stanley::549801809755": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Azure platform IaC role with Terraform, Python automation, CI/CD, landing zones and networking. It requires 5+ years, which is within band. Glasgow, UK is allowed. The wording is junior-ish despite the Director title, and the employer is a bank rather than a product company.",
+        "ai_relevance": "relevant",
+        "ai_score": 72,
+        "company": "Morgan Stanley",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "CI/CD",
+            "Infrastructure As Code",
+            "Pipeline",
+            "Terraform",
+            "Azure"
+          ],
+          "monitoring_only": false,
+          "score": 93,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "549801809755",
+        "location": "Glasgow, United Kingdom",
+        "posted_ts": 1797897600.0,
+        "seniority": "",
+        "tier": "Finance GCC · Mumbai/Blr",
+        "title": "Cloud Engineer",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801809755"
+      }
+    },
+    "Morgan Stanley::549801809787": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Hands-on Azure cloud platform architecture and automation role covering Terraform modules, Python self-service tooling, infra CI/CD and networking/DNS. Requires 8+ years, which is within the 11-year max. Glasgow, UK falls under the allowed Europe region. Azure-centric financial-services enterprise rather than a product company.",
+        "ai_relevance": "relevant",
+        "ai_score": 72,
+        "company": "Morgan Stanley",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "AKS",
+            "Automation",
+            "Azure Devops",
+            "CI/CD",
+            "Github Actions",
+            "Gitlab Ci",
+            "Jenkins",
+            "Kubernetes",
+            "Terraform",
+            "Azure"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "549801809787",
+        "location": "Glasgow, United Kingdom",
+        "posted_ts": 1797897600.0,
+        "seniority": "Senior",
+        "tier": "Finance GCC · Mumbai/Blr",
+        "title": "Senior Cloud Engineer",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801809787"
+      }
+    },
     "Okta::8130056": {
       "channels": [
         "telegram",
@@ -7610,6 +7694,23 @@
       "reason": "Developer experience/CI/release platform work is relevant to DevOps/platform, but the role is explicitly located in San Francisco, New York and Seattle with a hybrid office requirement, which is outside India, the UAE and Europe. Overall years of experience are not stated.",
       "signature": "be40fd23da43f6fbd48367c41d36e58848338d52c828a346055bec0bb4fb0629"
     },
+    "Anthropic::5517985008": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a legal counsel role that requires a law degree, not an infrastructure or engineering role. The only overlap is the phrase 'Forward Deployed Engineering' in the title. Location is also a mismatch: in-office work in NYC, San Francisco or Seattle at least 3 days a week, none of which are in the enabled regions. Overall experience is not explicitly stated (8+ years of legal experience is only preferred).",
+        "ai_relevance": "irrelevant",
+        "ai_score": 2
+      },
+      "at": "2026-12-23T02:07:00+00:00",
+      "jd_hash": "506bfc964bf7d3a264555e05da7ade8184d2a750439b0129c36b24a4c88b4b87",
+      "mode": "ai",
+      "next_review_at": "2026-12-30T02:07:00.526526+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This is a legal counsel role that requires a law degree, not an infrastructure or engineering role. The only overlap is the phrase 'Forward Deployed Engineering' in the title. Location is also a mismatch: in-office work in NYC, San Francisco or Seattle at least 3 days a week, none of which are in the enabled regions. Overall experience is not explicitly stated (8+ years of legal experience is only preferred).",
+      "signature": "9c115eb6ad0f2103c3f3a6f7979b253be5516e03131bdd88d83e9a585c136f34"
+    },
     "Atlassian::27550": {
       "ai_assessment": {},
       "at": "2026-12-17T00:50:34+00:00",
@@ -8351,6 +8452,23 @@
       "reason": "Despite the DevOps title, the role is a developer concierge support position (resolving developer issues, ticket tracking, knowledge base) rather than infrastructure automation. Pune is allowed. The 10+ years requirement is within the 11-year max.",
       "signature": "865e836f54783e941cf2a44d22ae98a8941af390d049f80a3e48e43c5c4d51ff"
     },
+    "Citi::859039669424": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "This is a low-latency C++/FPGA hardware-software co-design role in trading (HLS, RTL, kernel bypass). It is not DevOps, SRE or platform infrastructure automation. London is an allowed location, and no overall years of experience are stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-23T02:07:00+00:00",
+      "jd_hash": "f6c0b3522343b20a4d8c3e6b25dde0bcfcde5e1c65c1b9067d3b60c93a84c188",
+      "mode": "ai",
+      "next_review_at": "2026-12-30T02:07:00.526916+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This is a low-latency C++/FPGA hardware-software co-design role in trading (HLS, RTL, kernel bypass). It is not DevOps, SRE or platform infrastructure automation. London is an allowed location, and no overall years of experience are stated.",
+      "signature": "b95e79df66c398677c3e816811c75a640fc65d9f3a5e010e30dc51e1f5807c16"
+    },
     "ClickHouse::86f88674-eb78-4abc-93f4-c8be453d15ae": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -8996,6 +9114,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "This is a search backend/relevance engineering role (indexing, ranking, search quality), not infrastructure automation or DevOps/SRE. The only listed location is Lisbon, Portugal, which is not among the enabled locations. Overall years of experience are not stated.",
       "signature": "59b7b3fb570eb27788c0b9da416c3457b4b90150602b64858418306613090284"
+    },
+    "Cloudflare::8476821": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Customer-facing software-engineering FDE role (full-stack, TypeScript/Rust/Go, sales comp plan), not an infrastructure/platform automation role. The JD lists only US locations (Austin, Denver, SF, NY, DC). The 7+ years requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 12
+      },
+      "at": "2026-12-23T02:07:00+00:00",
+      "jd_hash": "7869669b08cfef221ffcac44df402476531f0074d97b272c44d422a81b43cd74",
+      "mode": "ai",
+      "next_review_at": "2026-12-30T02:07:00.526432+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Customer-facing software-engineering FDE role (full-stack, TypeScript/Rust/Go, sales comp plan), not an infrastructure/platform automation role. The JD lists only US locations (Austin, Denver, SF, NY, DC). The 7+ years requirement is within band.",
+      "signature": "ac09d64e1892dde10fc180485444b9d48fc7449f6af2ae1a443db4046ae090c8"
     },
     "Cloudflare::8476869": {
       "ai_assessment": {
@@ -12470,6 +12605,23 @@
       "reason": "Hong Kong is outside the enabled regions (India, UAE, Europe). The role is mostly about electronic trading algorithms and front-office support, with only some SRE duties and no real infrastructure automation. The 6+ years required is within band.",
       "signature": "c790b626366ab7a6f6b3f60f590fedb195715f700509b28a1728339743f28660"
     },
+    "J.P. Morgan::210818680": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Despite the 'AI/ML Platform' title, this is an ML/software engineering role: model development and training, data pipelines, Java, and front-end HTML/CSS. Infrastructure automation is minimal, with Kubernetes only a preferred skill. London is an allowed location. No overall years of experience are stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 22
+      },
+      "at": "2026-12-23T02:07:00+00:00",
+      "jd_hash": "482d543e3927216c588928e276c917d7bb3d2a307aeb63daf7afca56b1072ebf",
+      "mode": "ai",
+      "next_review_at": "2026-12-30T02:07:00.526845+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Despite the 'AI/ML Platform' title, this is an ML/software engineering role: model development and training, data pipelines, Java, and front-end HTML/CSS. Infrastructure automation is minimal, with Kubernetes only a preferred skill. London is an allowed location. No overall years of experience are stated.",
+      "signature": "bb38162462ddfaceb66f81175e50f8c0547d6fb7b31fd8bd27fcf612a0a6ff94"
+    },
     "Mastercard::R-277889": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -13182,6 +13334,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Hong Kong is outside the enabled regions (India, UAE, Europe), and the JD requires 15+ years, above the 11-year max. Drop_out_of_band is true. The role is senior ITIL production-management and people leadership rather than hands-on infrastructure automation.",
       "signature": "e7ac5109a8711fad234a1b9e326042893206648d84927b9dcfe381afe56c51d4"
+    },
+    "Morgan Stanley::549801728336": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "above_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Bengaluru is an allowed location, but the role is enterprise vendor-app administration (Celonis/Sapience), ITIL production support and ETL/SQL work, not infrastructure automation. It also explicitly requires 12+ years, above the 11-year max, and drop_out_of_band is true.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 12
+      },
+      "at": "2026-12-23T02:07:00+00:00",
+      "jd_hash": "c80e9e994992ddc126ef03b48d66cbe0d38c51fdab74844439be004d162eb066",
+      "mode": "ai",
+      "next_review_at": "2026-12-30T02:07:00.526868+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Bengaluru is an allowed location, but the role is enterprise vendor-app administration (Celonis/Sapience), ITIL production support and ETL/SQL work, not infrastructure automation. It also explicitly requires 12+ years, above the 11-year max, and drop_out_of_band is true.",
+      "signature": "47d9a0a558990ff5de60c1d09fbd3c98a5a3a95862c9fe362308a8016e80da9c"
     },
     "N26::8268322": {
       "ai_assessment": {},
@@ -14837,6 +15006,40 @@
       "reason": "Tokyo, Japan only (hybrid 3 days in office), which is outside the enabled India/UAE/Europe regions. The role is also largely IT/identity admin (JumpCloud, PingID, Jira) with only partial infrastructure work. The 3+ years requirement is within band.",
       "signature": "894c0ddfdfa1af2144075111812e0f1dd8e31fffe2aeb6ebfadb4895b8e76f0e"
     },
+    "PayPal::274923957915": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The DevSecOps work is relevant: CI/CD pipelines, GKE, Docker and supply-chain security. Experience (1+ years minimum, 3+ preferred) is within band. However, the job is explicitly in Guatemala (Virtual), which is outside the enabled regions of India, the UAE and Europe.",
+        "ai_relevance": "relevant",
+        "ai_score": 20
+      },
+      "at": "2026-12-23T02:07:00+00:00",
+      "jd_hash": "3071b73710318ccc2fa18d3776b64375bedd95a390b809b4dd92c7d4be9cf6e6",
+      "mode": "ai",
+      "next_review_at": "2026-12-30T02:07:00.526957+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The DevSecOps work is relevant: CI/CD pipelines, GKE, Docker and supply-chain security. Experience (1+ years minimum, 3+ preferred) is within band. However, the job is explicitly in Guatemala (Virtual), which is outside the enabled regions of India, the UAE and Europe.",
+      "signature": "4cc38484c3b1f09f72d19d4bef38122011658d5d72ae6958bdb6b2c6ecf8b442"
+    },
+    "PayPal::274923957923": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "below_band",
+        "ai_location_fit": "outside",
+        "ai_note": "The role itself is relevant DevSecOps/CI-CD work: Harness pipelines, Docker, GKE, supply chain security. But it is located in Guatemala (Virtual), which is outside the enabled India, UAE and Europe regions. It is also a junior role (1+ years minimum, 3+ preferred) against the candidate's 6 years, which counts as below band.",
+        "ai_relevance": "relevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-23T02:07:00+00:00",
+      "jd_hash": "3071b73710318ccc2fa18d3776b64375bedd95a390b809b4dd92c7d4be9cf6e6",
+      "mode": "ai",
+      "next_review_at": "2026-12-30T02:07:00.526988+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The role itself is relevant DevSecOps/CI-CD work: Harness pipelines, Docker, GKE, supply chain security. But it is located in Guatemala (Virtual), which is outside the enabled India, UAE and Europe regions. It is also a junior role (1+ years minimum, 3+ preferred) against the candidate's 6 years, which counts as below band.",
+      "signature": "b5356e5a84709315609dfa8a39e93b8469a57ced13d18a69d22c4bf8d82f78ba"
+    },
     "Paytm::7e33e30e-af1e-4f21-ae0c-b91881731bb7": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -15165,16 +15368,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a customer-facing Sales/Delivery Forward Deployed Engineer position focused on full-stack application development, AI agent implementation, data pipelines, and sales support rather than core infrastructure, Kubernetes, or DevOps platform automation. Additionally, the location is Switzerland, which is outside the candidate's enabled regions.",
+        "ai_note": "Sales-category forward deployed role centered on agentic AI apps, prompts, data pipelines and full-stack delivery, not infrastructure. Zurich, Switzerland is outside the enabled regions (India, UAE, listed Europe locations). The 3+ years requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 10
       },
-      "at": "2026-12-07T14:16:36+00:00",
+      "at": "2026-12-23T02:07:00+00:00",
       "jd_hash": "ad92d192044786af8deef522349e094aae5a6dcf7ba5e873ad71c1d3d6783f4d",
       "mode": "ai",
-      "next_review_at": "2026-12-14T14:16:36.692108+00:00",
+      "next_review_at": "2026-12-30T02:07:00.526639+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a customer-facing Sales/Delivery Forward Deployed Engineer position focused on full-stack application development, AI agent implementation, data pipelines, and sales support rather than core infrastructure, Kubernetes, or DevOps platform automation. Additionally, the location is Switzerland, which is outside the candidate's enabled regions.",
+      "reason": "Sales-category forward deployed role centered on agentic AI apps, prompts, data pipelines and full-stack delivery, not infrastructure. Zurich, Switzerland is outside the enabled regions (India, UAE, listed Europe locations). The 3+ years requirement is within band.",
       "signature": "389878ffb103f42ccbfb90f06fb4ec881cf9be1dce61f1e763d2538eefa5d409"
     },
     "Salesforce::JR349219": {
@@ -15215,17 +15418,17 @@
       "ai_assessment": {
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
-        "ai_location_fit": "uncertain",
-        "ai_note": "Forward deployed role centered on building Agentforce agentic apps, Salesforce Apex/LWC and data pipelines (sales category), not infrastructure or Kubernetes deployment. The 6+ years requirement fits. Location is Spain (Barcelona/Madrid), which is not among the listed Europe locations, so location fit is uncertain.",
+        "ai_location_fit": "outside",
+        "ai_note": "Sales-category forward deployed role building Agentforce/Salesforce agentic apps (Apex, LWC, data pipelines), not infrastructure/Kubernetes. Requires Spanish fluency. Location is Barcelona/Madrid, Spain, which is not in the configured Europe list. The 6+ years requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 12
+        "ai_score": 10
       },
-      "at": "2026-11-12T20:26:22+00:00",
+      "at": "2026-12-23T02:07:00+00:00",
       "jd_hash": "9f016bf29299a0bbe87469a05073baa814c5f25bccee9110417edb6f379ae6a7",
       "mode": "ai",
-      "next_review_at": "2026-11-19T20:26:22.560415+00:00",
+      "next_review_at": "2026-12-30T02:07:00.526737+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Forward deployed role centered on building Agentforce agentic apps, Salesforce Apex/LWC and data pipelines (sales category), not infrastructure or Kubernetes deployment. The 6+ years requirement fits. Location is Spain (Barcelona/Madrid), which is not among the listed Europe locations, so location fit is uncertain.",
+      "reason": "Sales-category forward deployed role building Agentforce/Salesforce agentic apps (Apex, LWC, data pipelines), not infrastructure/Kubernetes. Requires Spanish fluency. Location is Barcelona/Madrid, Spain, which is not in the configured Europe list. The 6+ years requirement is within band.",
       "signature": "c5d5b670b9b0fe03c1d1794ab23125ed296acd41c622e98ec170b3f7a3b7b528"
     },
     "Salesforce::JR350080": {
@@ -15433,13 +15636,20 @@
       "signature": "9616fddaedcd115a960f308c3605acece818fd4313256829e8d014e0e0d4fdf7"
     },
     "Salesforce::JR355426": {
-      "ai_assessment": {},
-      "at": "2026-12-14T14:48:06+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Forward deployed role focused on building agentic AI solutions, full-stack work, data pipelines and customer delivery under the Sales category, not infrastructure automation. It also requires Polish and is based in Warsaw, Poland, which is not among the enabled locations. The stated 3+ years falls within the experience band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-23T02:07:00+00:00",
       "jd_hash": "97b8940c4c836ea9da0868be0107981f463ee70ff67c4a4a4dc62cdb86771620",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-14T20:48:06.885046+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-30T02:07:00.526584+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
+      "reason": "Forward deployed role focused on building agentic AI solutions, full-stack work, data pipelines and customer delivery under the Sales category, not infrastructure automation. It also requires Polish and is based in Warsaw, Poland, which is not among the enabled locations. The stated 3+ years falls within the experience band.",
       "signature": "3e217e0444ca0bf23d51a700face0e9802a890d8d94db6f7f14e69d92c5af35a"
     },
     "Salesforce::JR356714": {
@@ -15562,14 +15772,21 @@
       "signature": "f2b521c57ef6f05d31d66e8e97af9fbab3ab8e643f6d6e22d1b18c84c1a148f5"
     },
     "Salesforce::JR360310": {
-      "ai_assessment": {},
-      "at": "2026-10-30T07:22:07+00:00",
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a business process consulting role (ERP/supply chain Blueprints, executive advisory, PRDs), not infrastructure, Kubernetes or platform deployment. All listed locations are US cities, outside the enabled India, UAE and Europe regions. The 5+ years requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 3
+      },
+      "at": "2026-12-23T02:07:00+00:00",
       "jd_hash": "0ed042cd68f4ce3f46b9b0ef4ff53259dcdf0fe41e75eb2d34bdaa1b9c93561f",
-      "mode": "heuristic",
-      "next_review_at": "2026-10-30T13:22:07.548619+00:00",
+      "mode": "ai",
+      "next_review_at": "2026-12-30T02:07:00.526687+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
-      "signature": "0d0bb31408bb8791e15ce9de0263920f779ab5e3aebe1a94397c1000fced781d"
+      "reason": "This is a business process consulting role (ERP/supply chain Blueprints, executive advisory, PRDs), not infrastructure, Kubernetes or platform deployment. All listed locations are US cities, outside the enabled India, UAE and Europe regions. The 5+ years requirement is within band.",
+      "signature": "086b76f9e986c6dbc713f74a1893e24121050f0c42d7ad5005ff8e6aab4ee2fa"
     },
     "Salesforce::JR360467": {
       "ai_assessment": {
@@ -16728,17 +16945,17 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "Business systems software engineering (Salesforce/Certinia, workflow automation, integrations), not infrastructure/DevOps/SRE. Dublin is allowed; 7+ years is within band.",
+        "ai_note": "This is a business systems software engineering role building Salesforce/Certinia tooling, integrations and AI automations for Professional Services, not infrastructure, Kubernetes or platform automation. Dublin is an allowed location, and the 7+ year requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 12
+        "ai_score": 15
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-23T02:07:00+00:00",
       "jd_hash": "29aa56e548b07590bf7ecd33eb549aafd9deb466042dac0cef8c8f3b75d12e38",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964665+00:00",
+      "next_review_at": "2026-12-30T02:07:00.526783+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Business systems software engineering (Salesforce/Certinia, workflow automation, integrations), not infrastructure/DevOps/SRE. Dublin is allowed; 7+ years is within band.",
-      "signature": "f39ca654827e85548b5261ba2089630b48df845dd16fb088ac7ac80391ed9ffd"
+      "reason": "This is a business systems software engineering role building Salesforce/Certinia tooling, integrations and AI automations for Professional Services, not infrastructure, Kubernetes or platform automation. Dublin is an allowed location, and the 7+ year requirement is within band.",
+      "signature": "7bc9a86954535041a5a1dc9dcf2d5b5a44ce7ce4af2865c539a86fe0501d122e"
     },
     "Stripe::8474306": {
       "ai_assessment": {
@@ -16756,6 +16973,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Location is San Francisco/Seattle only, which is outside India/UAE/Europe. The role is developer productivity for mobile/firmware release and device testing, so it only partly fits infrastructure work. The 10+ years required is within the 11-year band.",
       "signature": "ff1cef8100352d1fcd0e429b470722fbedf5ea36a506759a215c414966814c98"
+    },
+    "Stripe::8506653": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "uncertain",
+        "ai_note": "This is a Sales Ops AI tooling and business-analytics role (SQL, internal GTM tools, PM-style specs), with no infrastructure, Kubernetes or platform work. Experience is 6+ years, within band. Location is Seattle/SF/Remote with no explicit allowed region.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 8
+      },
+      "at": "2026-12-23T02:07:00+00:00",
+      "jd_hash": "b68fd6f789b7e8c9304b3c90fd0b1d220f88456052d38b8d52f83784c392a4c2",
+      "mode": "ai",
+      "next_review_at": "2026-12-30T02:07:00.526822+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This is a Sales Ops AI tooling and business-analytics role (SQL, internal GTM tools, PM-style specs), with no infrastructure, Kubernetes or platform work. Experience is 6+ years, within band. Location is Seattle/SF/Remote with no explicit allowed region.",
+      "signature": "59b7e52a0e2e5d1a3057aaa3a8a5c6d03cd6a8c4f5dc8e32144a10f250401941"
     },
     "Sumo Logic::8349107": {
       "ai_assessment": {
