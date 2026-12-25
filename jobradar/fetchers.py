@@ -461,6 +461,10 @@ def pcsx(c: dict) -> list[dict]:
     return _pcsx(c, c["host"], c["domain"])
 
 
+def _rate_limited(error: Exception) -> bool:
+    return isinstance(error, requests.HTTPError) and error.response is not None and error.response.status_code == 429
+
+
 def workday(c: dict) -> list[dict]:
     """Paginate CXS search and resolve multi-location summaries before filtering."""
     host, site = c["host"], c["site"]
@@ -468,6 +472,7 @@ def workday(c: dict) -> list[dict]:
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
     seen, out = set(), []
     unavailable = False
+    details_rate_limited = False
     next_request_at = 0.0
 
     def identity(row):
@@ -513,7 +518,7 @@ def workday(c: dict) -> list[dict]:
                 except (KeyError, TypeError, ValueError, AttributeError, IndexError) as error:
                     _error(c, f"workday record {path}", error)
                     continue
-                if re.fullmatch(r"\d+\s+Locations?", job["location"], re.I):
+                if not details_rate_limited and re.fullmatch(r"\d+\s+Locations?", job["location"], re.I):
                     try:
                         info = _get(f"{base}{path}")["jobPostingInfo"]
                         location = _locations([info.get("location")] +
@@ -527,6 +532,9 @@ def workday(c: dict) -> list[dict]:
                         job["posted_ts"] = _iso_ts(info.get("startDate")) or job["posted_ts"]
                     except Exception as e:
                         _error(c, f"workday locations {path}", e)
+                        if _rate_limited(e):
+                            details_rate_limited = True
+                            _log(f"[rate-limit] {c['name']}: skipping further location lookups this run")
                 out.append(job)
                 seen.add(path)
     return out

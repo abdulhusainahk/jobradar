@@ -250,6 +250,15 @@ class DeliveryTests(unittest.TestCase):
             result = notify.dispatch([job()])
         self.assertEqual(result, {"telegram": {state.key(job()): False}})
 
+    def test_rejected_email_credentials_are_reported_as_such(self):
+        self.enable_email()
+        rejection = notify.smtplib.SMTPAuthenticationError(535, b"Username and Password not accepted")
+        with patch.object(notify.smtplib, "SMTP") as smtp, patch.object(notify, "_log") as log:
+            smtp.return_value.__enter__.return_value.auth.side_effect = rejection
+            result = notify.dispatch([job()])
+        self.assertEqual(result, {"email": {state.key(job()): False}})
+        self.assertIn("rejected EMAIL_USER/EMAIL_APP_PASSWORD (535)", log.call_args.args[0])
+
     def test_empty_email_destination_falls_back_and_refusals_fail(self):
         self.enable_email()
         deliveries = []

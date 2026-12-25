@@ -192,6 +192,12 @@ def send_telegram(jobs: list[dict]) -> dict[str, bool]:
 
 
 # ---------------- Email ----------------
+def _authenticate(smtp: smtplib.SMTP, user: str, password: str) -> None:
+    # login() retries a second mechanism after Gmail's 535 and reports that disconnect instead of the rejection.
+    smtp.user, smtp.password = user, password
+    smtp.auth("PLAIN", smtp.auth_plain)
+
+
 def send_email(jobs: list[dict]) -> dict[str, bool]:
     outcomes = {key(job): False for job in jobs}
     user = os.environ.get("EMAIL_USER")
@@ -224,7 +230,8 @@ def send_email(jobs: list[dict]) -> dict[str, bool]:
     try:
         with smtplib.SMTP("smtp.gmail.com", 587, timeout=30) as s:
             s.starttls()
-            s.login(user, pw)
+            s.ehlo()
+            _authenticate(s, user, pw)
             refused = s.sendmail(user, [a.strip() for a in to.split(",") if a.strip()],
                                  msg.as_string())
             if refused:
@@ -232,6 +239,9 @@ def send_email(jobs: list[dict]) -> dict[str, bool]:
                 return outcomes
         _log("[email] sent digest")
         return {job_key: True for job_key in outcomes}
+    except smtplib.SMTPAuthenticationError as exc:
+        _log(f"[email] Gmail rejected EMAIL_USER/EMAIL_APP_PASSWORD ({exc.smtp_code}); replace the app password secret")
+        return outcomes
     except Exception as exc:
         _log(f"[email] delivery failed ({type(exc).__name__})")
         return outcomes

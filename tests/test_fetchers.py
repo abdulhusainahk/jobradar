@@ -142,6 +142,20 @@ class FetcherTests(unittest.TestCase):
         self.assertEqual(jobs[0]["location"], "2 Locations")
         self.assertIn("detail unavailable", " ".join(fetchers.FETCH_ERRORS))
 
+    def test_workday_rate_limited_details_stop_further_location_lookups(self):
+        company = {"name": "Example", "ats": "workday", "host": "example.wd5.myworkdayjobs.com",
+                   "site": "Careers", "queries": ["devops"]}
+        rows = [{"externalPath": f"/job/{n}", "title": "DevOps", "locationsText": "2 Locations",
+                 "bulletFields": [f"R{n}"]} for n in range(3)]
+        response = fetchers.requests.Response()
+        response.status_code = 429
+        limited = fetchers.requests.HTTPError("429 Too Many Requests", response=response)
+        with patch.object(fetchers, "_post", return_value={"total": 3, "jobPostings": rows}), \
+                patch.object(fetchers, "_get", side_effect=limited) as detail:
+            jobs = fetchers.fetch_company(company)
+        self.assertEqual([job["id"] for job in jobs], ["R0", "R1", "R2"])
+        self.assertEqual(detail.call_count, 1)
+
     def test_workday_bad_identity_does_not_drop_valid_peers_or_later_pages(self):
         company = {"name": "NVIDIA", "ats": "workday", "host": "nvidia.wd5.myworkdayjobs.com",
                    "site": "NVIDIAExternalCareerSite", "queries": ["devops"]}
