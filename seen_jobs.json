@@ -4535,6 +4535,138 @@
         "url": "https://morganstanley.eightfold.ai/careers/job/549801809787"
       }
     },
+    "NVIDIA::JR2028031": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 20,
+        "company": "NVIDIA",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 0,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "JR2028031",
+        "location": "Israel, Yokneam",
+        "posted_ts": 1795687353.121227,
+        "seniority": "",
+        "tier": "MANGO · Pune/Blr/Hyd",
+        "title": "Lab Infrastructure and Integrated Systems Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Yokneam/Lab-Infrastructure-and-Integrated-Systems-Engineer_JR2028031"
+      }
+    },
+    "NVIDIA::JR2029062": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "uncertain",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 45,
+        "company": "NVIDIA",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 12,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "JR2029062",
+        "location": "2 Locations",
+        "posted_ts": 1795687353.121204,
+        "seniority": "",
+        "tier": "MANGO · Pune/Blr/Hyd",
+        "title": "Firmware DevOps and Infrastructure Manager",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Yokneam/Firmware-DevOps-and-Infrastructure-Manager_JR2029062"
+      }
+    },
+    "NVIDIA::JR2029070": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "uncertain",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 35,
+        "company": "NVIDIA",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 20,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "JR2029070",
+        "location": "Israel, Yokneam",
+        "posted_ts": 1795687353.121198,
+        "seniority": "Senior",
+        "tier": "MANGO · Pune/Blr/Hyd",
+        "title": "Senior DevOps & Software Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-DevOps-Engineer_JR2029070"
+      }
+    },
+    "NVIDIA::JR2029244": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 25,
+        "company": "NVIDIA",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 20,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "JR2029244",
+        "location": "Israel, Yokneam",
+        "posted_ts": 1795687353.121212,
+        "seniority": "Senior",
+        "tier": "MANGO · Pune/Blr/Hyd",
+        "title": "Senior Software and DevOps Development Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-and-DevOps-Development-Engineer_JR2029244-1"
+      }
+    },
     "Okta::8130056": {
       "channels": [
         "telegram",
@@ -13965,16 +14097,6 @@
       "reason": "The SRE infrastructure role is relevant, and the 8+ year minimum is within the 11-year band. However, the JD explicitly lists only Taipei and Hsinchu in Taiwan, which falls outside the enabled India, UAE and Europe regions.",
       "signature": "dedab8ec7dc1724dc04358807c52ec9532272c0ca1c7d7c50335e16063a7531b"
     },
-    "NVIDIA::JR2028031": {
-      "ai_assessment": {},
-      "at": "2026-11-22T20:37:18+00:00",
-      "jd_hash": "74de5d8b20c45a381ab7f98fa0a27fcfe44f04b3fb96b8476903a996b70ad8ae",
-      "mode": "heuristic",
-      "next_review_at": "2026-11-23T02:37:18.819137+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
-      "signature": "fc826cdbf66f5b734b37983124e7cc9549cee57f6dabb316a5a4dcae56d2447c"
-    },
     "NVIDIA::JR2028283": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -14053,26 +14175,6 @@
       "reason": "Forward deployed Palantir Foundry/AIP application and data-pipeline role for supply chain, not infrastructure automation. It requires 12+ years, above the 11-year max, and is located in Yokneam, Israel, which is outside the enabled regions.",
       "signature": "c2055e8574f0c280b6bc5d5fa87768433fcfee5e8b97c529d7ec960f9061a224"
     },
-    "NVIDIA::JR2029062": {
-      "ai_assessment": {},
-      "at": "2026-12-13T22:33:00+00:00",
-      "jd_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-14T04:33:00.279061+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
-      "signature": "20b04c9ab9482c19aedf7d4ef78e65ea0538eec3351ab0f85a300768aaedee99"
-    },
-    "NVIDIA::JR2029070": {
-      "ai_assessment": {},
-      "at": "2026-12-13T22:33:00+00:00",
-      "jd_hash": "dd8639e6796c90d747d1fa49603839bd130a86524cfb0ed09e9ecabc38bfce7a",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-14T04:33:00.279042+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "🎓 5+ yrs",
-      "signature": "8932d6b4328a0febcec4f166e372547e7861b8827a4b923a4d64d07a40762cd3"
-    },
     "NVIDIA::JR2029097": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -14089,16 +14191,6 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Strong SRE/Kubernetes infra role (5+ yrs, within band), but the location is Tel Aviv/Raanana, Israel, which is outside the enabled regions (India, UAE, Europe) and no remote option is stated.",
       "signature": "4b58cb00ede5ceeb330a25edff3e81f95840c62d09fdd02112ad9af06c3a0a08"
-    },
-    "NVIDIA::JR2029244": {
-      "ai_assessment": {},
-      "at": "2026-12-13T22:33:00+00:00",
-      "jd_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "mode": "heuristic",
-      "next_review_at": "2026-12-14T04:33:00.279076+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Heuristic matching rejected this role",
-      "signature": "3d46ba1898bf2b198d56eaea6af874b73cd11fd13d756127f1878b0540210030"
     },
     "NVIDIA::JR2030952": {
       "ai_assessment": {},
