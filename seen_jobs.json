@@ -7132,16 +7132,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Customer-facing AWS support/advisory role rather than infrastructure automation, which the candidate explicitly does not want. It is based in Mexico City, outside the enabled regions (India, UAE, Europe). The 3+ years overall requirement is within band.",
+        "ai_note": "Customer-facing AWS support/advisory role, not infrastructure automation; the candidate prefers to avoid pure support work. Located in Mexico City, which is outside the enabled India, UAE and Europe regions. Its 3+ years requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 10
+        "ai_score": 12
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-26T18:25:30+00:00",
       "jd_hash": "2e3a4acdd163bd0b1730034697bb26db4c435a33101a9d4574b86d89cde09ec3",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964490+00:00",
+      "next_review_at": "2027-01-02T18:25:30.363399+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Customer-facing AWS support/advisory role rather than infrastructure automation, which the candidate explicitly does not want. It is based in Mexico City, outside the enabled regions (India, UAE, Europe). The 3+ years overall requirement is within band.",
+      "reason": "Customer-facing AWS support/advisory role, not infrastructure automation; the candidate prefers to avoid pure support work. Located in Mexico City, which is outside the enabled India, UAE and Europe regions. Its 3+ years requirement is within band.",
       "signature": "106dc2bc88b106844fdee4378ab04d526292ddae4ed83114a53a8b36c678d3a3"
     },
     "Amazon::10606798": {
@@ -8876,16 +8876,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "Java/Spring Boot application development role for credit risk and capital systems at Citi, using AI agents to build software. Kubernetes, CI/CD and MCP are incidental, not core infra automation. Forward-deployed here means app dev, not platform work. London is an allowed location, and 8+ years falls within the band.",
+        "ai_note": "Java/Spring application development role for credit risk systems using AI coding agents; forward-deployed label but not infrastructure/platform work. London is allowed; 8+ years is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 12
+        "ai_score": 15
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-26T18:25:30+00:00",
       "jd_hash": "8dc1d6d457bf44fa0c604d7569a322194f18e89a2708c2051a271d07167a6b8d",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.965027+00:00",
+      "next_review_at": "2027-01-02T18:25:30.363493+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Java/Spring Boot application development role for credit risk and capital systems at Citi, using AI agents to build software. Kubernetes, CI/CD and MCP are incidental, not core infra automation. Forward-deployed here means app dev, not platform work. London is an allowed location, and 8+ years falls within the band.",
+      "reason": "Java/Spring application development role for credit risk systems using AI coding agents; forward-deployed label but not infrastructure/platform work. London is allowed; 8+ years is within band.",
       "signature": "34d1ba1663fa78c5fa1fb5dd01323905aa6c3627465fc05a18c0a8c3f693d74d"
     },
     "Citi::859039480426": {
@@ -8893,16 +8893,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "Java/Spring Boot applications development role building risk and capital calculation apps with AI agents. The forward-deployed label means business-facing app delivery, not infrastructure. Kubernetes, CI/CD and DevSecOps are incidental tool mentions. London is allowed, and 5+ years is within band.",
+        "ai_note": "Java/Spring Boot applications development role for credit risk and capital software, using AI agents to build apps. Kubernetes, CI/CD and DevSecOps are incidental, and the forward-deployed work is not infrastructure-focused. London is allowed; 5+ years is within band.",
         "ai_relevance": "irrelevant",
         "ai_score": 15
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-26T18:25:30+00:00",
       "jd_hash": "0d4d50e6b3813276787bd99a27b9f1658e25e6c600c8181ef2212225a9d53437",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.965008+00:00",
+      "next_review_at": "2027-01-02T18:25:30.363573+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Java/Spring Boot applications development role building risk and capital calculation apps with AI agents. The forward-deployed label means business-facing app delivery, not infrastructure. Kubernetes, CI/CD and DevSecOps are incidental tool mentions. London is allowed, and 5+ years is within band.",
+      "reason": "Java/Spring Boot applications development role for credit risk and capital software, using AI agents to build apps. Kubernetes, CI/CD and DevSecOps are incidental, and the forward-deployed work is not infrastructure-focused. London is allowed; 5+ years is within band.",
       "signature": "b64d80e5f52cff293131b35ddfdc3842ae89d0105a16fb9fc52716e75a3147cb"
     },
     "Citi::859039480492": {
@@ -8910,16 +8910,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "Applications development role: AI-agent-driven software engineering for credit risk/capital apps (Python/Java, FastAPI). Forward-deployed here means client-facing product dev, not infrastructure. London is allowed; 8+ yrs is within band.",
+        "ai_note": "Applications development role building Python/Java risk and capital software with AI coding agents. Forward-deployed here means client-facing software engineering, not infrastructure. The Kubernetes, CI/CD and MCP mentions are incidental. The 8+ years requirement is within band, and London is allowed.",
         "ai_relevance": "irrelevant",
         "ai_score": 15
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-26T18:25:30+00:00",
       "jd_hash": "d00572d8ac20a63c64aac3909f7c44307b623a5b03281e3ce97bb9f94df885ad",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.965067+00:00",
+      "next_review_at": "2027-01-02T18:25:30.363519+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Applications development role: AI-agent-driven software engineering for credit risk/capital apps (Python/Java, FastAPI). Forward-deployed here means client-facing product dev, not infrastructure. London is allowed; 8+ yrs is within band.",
+      "reason": "Applications development role building Python/Java risk and capital software with AI coding agents. Forward-deployed here means client-facing software engineering, not infrastructure. The Kubernetes, CI/CD and MCP mentions are incidental. The 8+ years requirement is within band, and London is allowed.",
       "signature": "cf6fa4f8cd25a4a9dd846367abbc26dbc7b913e22fa23dc3e789fef2a880a1d1"
     },
     "Citi::859039480598": {
@@ -8927,16 +8927,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "Fullstack React/FastAPI application development role (front-end centred, UX, agent UI). Kubernetes/CI/CD deployment is incidental, not infrastructure automation. The 8+ years required is within band, and London is allowed.",
+        "ai_note": "Fullstack React/FastAPI application development role for an AI platform UI. Kubernetes and CI/CD are only incidental deployment mentions, with no real infrastructure automation focus. 8+ years is within band, and London is an allowed location.",
         "ai_relevance": "irrelevant",
-        "ai_score": 10
+        "ai_score": 12
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-26T18:25:30+00:00",
       "jd_hash": "77ac8cb27463062f232736985cae1eccdb403e2d250c4822549e1e1202531488",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.965046+00:00",
+      "next_review_at": "2027-01-02T18:25:30.363543+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Fullstack React/FastAPI application development role (front-end centred, UX, agent UI). Kubernetes/CI/CD deployment is incidental, not infrastructure automation. The 8+ years required is within band, and London is allowed.",
+      "reason": "Fullstack React/FastAPI application development role for an AI platform UI. Kubernetes and CI/CD are only incidental deployment mentions, with no real infrastructure automation focus. 8+ years is within band, and London is an allowed location.",
       "signature": "0ad301330a16c2d314a339670e4afdb26076f060077d1648e7e39db1223da39e"
     },
     "Citi::859039483546": {
@@ -14836,16 +14836,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "uncertain",
-        "ai_note": "Data science lead role (causal inference, SQL/Python analytics) supporting the FDE org. It carries no infrastructure automation duties, so it is a clear mismatch despite the forward deployed keyword. The 7+ years requirement is within band. Location is San Francisco (Remote), and remote eligibility for India, UAE or Europe is unclear.",
+        "ai_note": "This is a data science and causal inference role measuring FDE impact (SQL/Python analytics), with no infrastructure automation. The candidate explicitly excludes data science forward deployed roles. The 7+ years requirement is within band. Location is San Francisco (Remote), with no evidence the role is open in India, UAE or Europe.",
         "ai_relevance": "irrelevant",
         "ai_score": 5
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-26T18:25:30+00:00",
       "jd_hash": "248c8985b61421a45d097af1d9deb9ac302bd28dbadefe2192a0dbc639748298",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964382+00:00",
+      "next_review_at": "2027-01-02T18:25:30.363296+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Data science lead role (causal inference, SQL/Python analytics) supporting the FDE org. It carries no infrastructure automation duties, so it is a clear mismatch despite the forward deployed keyword. The 7+ years requirement is within band. Location is San Francisco (Remote), and remote eligibility for India, UAE or Europe is unclear.",
+      "reason": "This is a data science and causal inference role measuring FDE impact (SQL/Python analytics), with no infrastructure automation. The candidate explicitly excludes data science forward deployed roles. The 7+ years requirement is within band. Location is San Francisco (Remote), with no evidence the role is open in India, UAE or Europe.",
       "signature": "47a3d813e9d3aea4078b7663fe1b0b3c172fdf0a0ce9ca3c641f69a22b0f3a96"
     },
     "OpenAI::7b90b83c-ec28-4e65-a235-6675e37b91c3": {
@@ -15091,16 +15091,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "uncertain",
-        "ai_note": "This is a Technical Program Manager role focused on customer project management, product roadmap, pricing and go-to-market, not hands-on infrastructure automation. No overall experience requirement is stated. The location is San Francisco (Remote) with no evidence that India, UAE or Europe is eligible.",
+        "ai_note": "Technical Program Manager role focused on customer project management, roadmap, pricing and go-to-market for an AI optimization platform, not hands-on infrastructure automation. No overall years are stated. The location is San Francisco (Remote), with no evidence it allows India, UAE or Europe, and it mentions possible US export-control status requirements.",
         "ai_relevance": "irrelevant",
         "ai_score": 12
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-26T18:25:30+00:00",
       "jd_hash": "45b7914efdee0301f88ff81de6da4d612ccf7353c83dc3981b885cfd0d1de1e6",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964456+00:00",
+      "next_review_at": "2027-01-02T18:25:30.363366+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a Technical Program Manager role focused on customer project management, product roadmap, pricing and go-to-market, not hands-on infrastructure automation. No overall experience requirement is stated. The location is San Francisco (Remote) with no evidence that India, UAE or Europe is eligible.",
+      "reason": "Technical Program Manager role focused on customer project management, roadmap, pricing and go-to-market for an AI optimization platform, not hands-on infrastructure automation. No overall years are stated. The location is San Francisco (Remote), with no evidence it allows India, UAE or Europe, and it mentions possible US export-control status requirements.",
       "signature": "534d1333ac820a015ac197592924666c768f3453b7f1bab09fd4747f3a0b26e0"
     },
     "OpenAI::a5d7531f-2440-49c4-90dd-6dd4039910de": {
@@ -17161,16 +17161,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Sales-category forward deployed role building Agentforce voice AI agents, prompts and data pipelines for customers; it is not infrastructure or Kubernetes deployment. It requires 3+ years of experience, which is within band. Madrid, Spain is not among the enabled locations, and the role requires Spanish.",
+        "ai_note": "A sales-category forward deployed role building Agentforce voice agents, prompts and data pipelines, not infrastructure or Kubernetes deployment. Madrid, Spain is not in the enabled Europe locations. It also requires Spanish. Experience of 3+ years is within band.",
         "ai_relevance": "irrelevant",
         "ai_score": 10
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-26T18:25:30+00:00",
       "jd_hash": "d0bfb8b0d850e3c6d79d18a8f48913d1db19994d399fabb448c440ded965ee6a",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964636+00:00",
+      "next_review_at": "2027-01-02T18:25:30.363463+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Sales-category forward deployed role building Agentforce voice AI agents, prompts and data pipelines for customers; it is not infrastructure or Kubernetes deployment. It requires 3+ years of experience, which is within band. Madrid, Spain is not among the enabled locations, and the role requires Spanish.",
+      "reason": "A sales-category forward deployed role building Agentforce voice agents, prompts and data pipelines, not infrastructure or Kubernetes deployment. Madrid, Spain is not in the enabled Europe locations. It also requires Spanish. Experience of 3+ years is within band.",
       "signature": "2a9fcac5a84f8eb8a1829adc3c790524d7b245753ec24abbffca4c6a1b472100"
     },
     "Salesforce::JR373222": {
@@ -17178,16 +17178,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a sales-category forward deployed role building Agentforce voice AI agents, prompts and data pipelines, not infrastructure, Kubernetes or platform work. It is based in Madrid, Spain, which is not in the enabled locations, and requires Spanish. The 3+ years minimum is within band.",
+        "ai_note": "Sales-category forward deployed role focused on building AI voice agents, prompts, data pipelines and customer delivery, not infrastructure or Kubernetes. It is located in Madrid, Spain, which is not among the enabled locations, and requires Spanish. The 3+ years requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 8
+        "ai_score": 10
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-26T18:25:30+00:00",
       "jd_hash": "d0bfb8b0d850e3c6d79d18a8f48913d1db19994d399fabb448c440ded965ee6a",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964606+00:00",
+      "next_review_at": "2027-01-02T18:25:30.363432+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a sales-category forward deployed role building Agentforce voice AI agents, prompts and data pipelines, not infrastructure, Kubernetes or platform work. It is based in Madrid, Spain, which is not in the enabled locations, and requires Spanish. The 3+ years minimum is within band.",
+      "reason": "Sales-category forward deployed role focused on building AI voice agents, prompts, data pipelines and customer delivery, not infrastructure or Kubernetes. It is located in Madrid, Spain, which is not among the enabled locations, and requires Spanish. The 3+ years requirement is within band.",
       "signature": "29ee7ca19f7d420a9ca787865d55630e72d23e1b410bf561941e0f63fc2da08d"
     },
     "Salesforce::JR373378": {
