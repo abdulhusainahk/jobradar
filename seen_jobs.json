@@ -4144,6 +4144,43 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818429"
       }
     },
+    "Mastercard::R-292176": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "SRE-style platform role in Pune covering Kubernetes/PaaS/pipeline incident response with automation coding; ops/on-call heavy (vSphere, Cloud Foundry, Concourse), so it leans support, but automation is real. No years stated.",
+        "ai_relevance": "relevant",
+        "ai_score": 68,
+        "company": "Mastercard",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "Kubernetes",
+            "Pipeline"
+          ],
+          "monitoring_only": false,
+          "score": 65,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "R-292176",
+        "location": "Pune, India",
+        "posted_ts": 1796105806.293625,
+        "seniority": "Senior",
+        "tier": "Finance GCC · Pune/Vadodara",
+        "title": "Senior Platform Engineer",
+        "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Platform-Engineer_R-292176"
+      }
+    },
     "Mastercard::R-294727": {
       "channels": [
         "telegram",
@@ -4634,6 +4671,49 @@
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-DevOps-Engineer_JR2029070"
       }
     },
+    "NVIDIA::JR2029182": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "The role is a hybrid of AI infrastructure and application work: Kubernetes/Helm, GPU workloads, CI/CD, observability and L3 ops, plus heavy agentic AI/RAG and backend API development. 5+ years required; based in Pune, India.",
+        "ai_relevance": "relevant",
+        "ai_score": 72,
+        "company": "NVIDIA",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Azure Devops",
+            "CI/CD",
+            "Docker",
+            "Github Actions",
+            "Gitlab Ci",
+            "Helm",
+            "Jenkins",
+            "Kubernetes",
+            "Azure"
+          ],
+          "monitoring_only": false,
+          "score": 100,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "JR2029182",
+        "location": "India, Pune",
+        "posted_ts": 1796276863.35484,
+        "seniority": "Senior",
+        "tier": "MANGO · Pune/Blr/Hyd",
+        "title": "Senior Software Engineer, AI Infrastructure Solutions",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Senior-Software-Engineer--AI-Infrastructure-Solutions_JR2029182"
+      }
+    },
     "NVIDIA::JR2029244": {
       "channels": [
         "telegram",
@@ -4665,6 +4745,149 @@
         "tier": "MANGO · Pune/Blr/Hyd",
         "title": "Senior Software and DevOps Development Engineer",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-and-DevOps-Development-Engineer_JR2029244-1"
+      }
+    },
+    "NVIDIA::JR2029598": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 55,
+        "company": "NVIDIA",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 20,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "JR2029598",
+        "location": "India, Bengaluru",
+        "posted_ts": 1796276985.970259,
+        "seniority": "Senior",
+        "tier": "MANGO · Pune/Blr/Hyd",
+        "title": "Senior Network Site Reliability Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Network-Site-Reliability-Engineer_JR2029598"
+      }
+    },
+    "NVIDIA::JR2031213": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "uncertain",
+        "ai_note": "SRE-team role building AI agents for on-call, toil reduction and capacity planning; fits candidate's SRE plus LLMOps/MCP skills, though it is research/data-heavy (PhD or equivalent). A 7+ year minimum is within the 11-year max. Location is only '2 Locations' and salary is in USD, so it may be US-only, but the JD gives no explicit location.",
+        "ai_relevance": "relevant",
+        "ai_score": 60,
+        "company": "NVIDIA",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "Kubernetes"
+          ],
+          "monitoring_only": false,
+          "score": 50,
+          "tier": "🟡 Moderate fit"
+        },
+        "id": "JR2031213",
+        "location": "2 Locations",
+        "posted_ts": 1796449786.945526,
+        "seniority": "Senior",
+        "tier": "MANGO · Pune/Blr/Hyd",
+        "title": "Senior AI Tools Engineer, SRE Operations - GeForce NOW",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-AI-Tools-Engineer--SRE-Operations---GeForce-NOW_JR2031213"
+      }
+    },
+    "NVIDIA::JR2031312": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": true,
+        "ai_decision": "keep",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "SRE role in Bengaluru with IaC/automation, but heavily specialized in enterprise backup/storage (Cohesity, Commvault, NAS/SAN) outside candidate's core stack; 10+ years required, which is within the 11-year max.",
+        "ai_relevance": "relevant",
+        "ai_score": 55,
+        "company": "NVIDIA",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "Configuration Management",
+            "Infrastructure As Code",
+            "Kubernetes"
+          ],
+          "monitoring_only": false,
+          "score": 80,
+          "tier": "🟢 Strong DevOps fit"
+        },
+        "id": "JR2031312",
+        "location": "India, Bengaluru",
+        "posted_ts": 1797054586.945503,
+        "seniority": "Senior",
+        "tier": "MANGO · Pune/Blr/Hyd",
+        "title": "Senior Site Reliability Engineer – Backup and Data Protection",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Site-Reliability-Engineer---Backup-and-Data-Protection_JR2031312"
+      }
+    },
+    "NVIDIA::JR2031905": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "uncertain",
+        "ai_note": "Build platform/SRE infrastructure role (remote execution, caching, reliability, Kubernetes) is relevant; 5+ years fits. Location '4 Locations' with USD salary ranges gives no evidence of India/UAE/Europe, so location is unclear.",
+        "ai_relevance": "relevant",
+        "ai_score": 60,
+        "company": "NVIDIA",
+        "fit": {
+          "has_jd": true,
+          "matched": [
+            "Automation",
+            "Kubernetes"
+          ],
+          "monitoring_only": false,
+          "score": 50,
+          "tier": "🟡 Moderate fit"
+        },
+        "id": "JR2031905",
+        "location": "4 Locations",
+        "posted_ts": 1798005077.225847,
+        "seniority": "Senior",
+        "tier": "MANGO · Pune/Blr/Hyd",
+        "title": "Senior Build Systems and Infrastructure Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Build-Systems-and-Infrastructure-Engineer_JR2031905"
       }
     },
     "Okta::8130056": {
@@ -8587,34 +8810,34 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Business analyst role focused on transformation, operating-model design and prototyping, with no infrastructure, Kubernetes or platform work. 'Forward deployed' here is not infra-focused. The only locations named are New York and Atlanta (US), which are outside the enabled regions. The 3–5 year requirement is within band, since its upper limit is not two years below the candidate's 6.",
+        "ai_note": "Forward Deployed Business Analyst role focused on business analysis, operating-model design and prototyping, with no infrastructure automation. The location is New York/Atlanta, which is outside the enabled regions. The 3–5 year range is not more than two years below the candidate's 6 years, so experience is within band.",
         "ai_relevance": "irrelevant",
         "ai_score": 3
       },
-      "at": "2026-12-26T02:13:33+00:00",
-      "jd_hash": "ddb28319a8a96eda5406ce077893b587413a8cae9a99e72c29ee37860eb5d31e",
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "ff6fe4aab8ac6e4281170c249bb65783cb3d598cc3a6eb9443d1e914444894af",
       "mode": "ai",
-      "next_review_at": "2027-01-02T02:13:33.964065+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088400+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Business analyst role focused on transformation, operating-model design and prototyping, with no infrastructure, Kubernetes or platform work. 'Forward deployed' here is not infra-focused. The only locations named are New York and Atlanta (US), which are outside the enabled regions. The 3–5 year requirement is within band, since its upper limit is not two years below the candidate's 6.",
-      "signature": "4a828a5ad809422c96e85e12d5f70d270b8e22b42d64d2ae01f79ecbd3122666"
+      "reason": "Forward Deployed Business Analyst role focused on business analysis, operating-model design and prototyping, with no infrastructure automation. The location is New York/Atlanta, which is outside the enabled regions. The 3–5 year range is not more than two years below the candidate's 6 years, so experience is within band.",
+      "signature": "ab2eca03e574f708b6e676db4423bc675cbfd35c1710d7442905518a19c5fe1c"
     },
     "BlackRock::R266862": {
       "ai_assessment": {
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
-        "ai_location_fit": "uncertain",
-        "ai_note": "Business analyst role focused on transformation, operating-model design and AI-assisted prototyping; no infrastructure, Kubernetes or platform automation duties. Overall experience of 3-5 years is within band. Location is listed only as '2 Locations', so fit is unclear.",
+        "ai_location_fit": "outside",
+        "ai_note": "Business analyst/transformation role with no infrastructure automation work; the 'forward deployed' label does not make it a platform role. Located in Singapore/Hong Kong, outside the enabled regions. The 3–5 year requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 5
+        "ai_score": 3
       },
-      "at": "2026-12-26T02:13:33+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "1ad82cdb8ee59140523044305a1a1d1783dfc614dabecd8474f14349cf90feb2",
       "mode": "ai",
-      "next_review_at": "2027-01-02T02:13:33.964048+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088375+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Business analyst role focused on transformation, operating-model design and AI-assisted prototyping; no infrastructure, Kubernetes or platform automation duties. Overall experience of 3-5 years is within band. Location is listed only as '2 Locations', so fit is unclear.",
-      "signature": "3557714414799e90b9bbbda993dc2614063bd6de909a5e81723b3b6a8ef02f80"
+      "reason": "Business analyst/transformation role with no infrastructure automation work; the 'forward deployed' label does not make it a platform role. Located in Singapore/Hong Kong, outside the enabled regions. The 3–5 year requirement is within band.",
+      "signature": "4899482519c53af8c2392d1f5c214290351cb69f3ea99befa8de4d0729183ea7"
     },
     "BlackRock::R266884": {
       "ai_assessment": {
@@ -9935,6 +10158,40 @@
       "reason": "Backend Go/LLM agent software engineering role, not infrastructure automation; Kubernetes, CI/CD and monitoring are only incidental. Location is Bucharest, Romania, which is not among the enabled locations (Romania is not in the configured Europe list). The 5+ years requirement is within band.",
       "signature": "699711add2ed08af6c2a5b75d69b7f5afb98332fab68e079b1f91c4ac8780599"
     },
+    "CrowdStrike::R31374": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "above_band",
+        "ai_location_fit": "uncertain",
+        "ai_note": "This is a principal product/strategy role, not hands-on infrastructure automation: it covers roadmaps, requirements, metrics and stakeholder alignment. It also requires 12+ years, above the 11-year max, and drop_out_of_band is true. Location ('7 Locations') is unclear; only US and Canada pay ranges are listed.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "5b2f62623ca3d8fb9e1142fc931e741ab0efa34bf36f56a7ab1b83978c04f717",
+      "mode": "ai",
+      "next_review_at": "2027-01-03T07:08:03.088642+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This is a principal product/strategy role, not hands-on infrastructure automation: it covers roadmaps, requirements, metrics and stakeholder alignment. It also requires 12+ years, above the 11-year max, and drop_out_of_band is true. Location ('7 Locations') is unclear; only US and Canada pay ranges are listed.",
+      "signature": "c6c57905e843831b2af2d1bdddc8ec18d90cc9bc4a5455f66f9bd08726dfc5e8"
+    },
+    "CrowdStrike::R31448": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "above_band",
+        "ai_location_fit": "uncertain",
+        "ai_note": "The role is an AI/ML platform job that involves real infrastructure work: Kubernetes, GPU, multi-cloud deployment and agentic orchestration. However, it explicitly requires 15+ years of overall experience, which is above the 11-year maximum, and drop_out_of_band is true. The location ('9 Locations', remote) is unclear, and the salary details are US-only.",
+        "ai_relevance": "relevant",
+        "ai_score": 20
+      },
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "927be4719daa49cdceb100e4ca6871b182ad4fb6826a83406f1602e8ee21850c",
+      "mode": "ai",
+      "next_review_at": "2027-01-03T07:08:03.088615+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "The role is an AI/ML platform job that involves real infrastructure work: Kubernetes, GPU, multi-cloud deployment and agentic orchestration. However, it explicitly requires 15+ years of overall experience, which is above the 11-year maximum, and drop_out_of_band is true. The location ('9 Locations', remote) is unclear, and the salary details are US-only.",
+      "signature": "cedf4caf7e8a1dbc1da93eac3802aa5dd598f6ab95c5806a4b0c7cf9196221e2"
+    },
     "Databricks::8341313002": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -10217,17 +10474,17 @@
         "ai_decision": "reject",
         "ai_experience_fit": "above_band",
         "ai_location_fit": "allowed",
-        "ai_note": "Customer-facing management role leading Big Data/data engineering teams (Spark, Hadoop), not infrastructure automation; requires 12+ years overall, above the 11-year max. Location (Remote India/Bengaluru) is acceptable.",
+        "ai_note": "Customer-facing FDE management role focused on data engineering/Big Data (Spark, Hadoop) and GenAI app delivery, not infrastructure automation; requires 12+ years (above 11 max) and team leadership of data engineers. Remote India is allowed.",
         "ai_relevance": "irrelevant",
-        "ai_score": 8
+        "ai_score": 10
       },
-      "at": "2026-12-26T02:13:33+00:00",
-      "jd_hash": "f9ca4beb4debfed5f58f2e9721b4ad5f9a577119b3b41ca4d79af0796b6f5008",
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "a71378c4d99f88e2843f73cf77236dd88ffa476f6cf70a2a2888f73309bea0e7",
       "mode": "ai",
-      "next_review_at": "2027-01-02T02:13:33.962888+00:00",
+      "next_review_at": "2027-01-03T07:08:03.087750+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Customer-facing management role leading Big Data/data engineering teams (Spark, Hadoop), not infrastructure automation; requires 12+ years overall, above the 11-year max. Location (Remote India/Bengaluru) is acceptable.",
-      "signature": "6194dc9a8b61f399ce4d22efde4f3948ce621dcdceb4c46e2546c00de3d7e7c7"
+      "reason": "Customer-facing FDE management role focused on data engineering/Big Data (Spark, Hadoop) and GenAI app delivery, not infrastructure automation; requires 12+ years (above 11 max) and team leadership of data engineers. Remote India is allowed.",
+      "signature": "065675a08c6a914ca267bf0cdbff6d50212dd04778f1227e9c06185888d637ff"
     },
     "Databricks::8540455002": {
       "ai_assessment": {
@@ -11824,6 +12081,23 @@
       "reason": "🎓 5+ yrs",
       "signature": "63243ff19b937de7f64a7da04e68c445ef08f98c12a929238a814613a626a204"
     },
+    "HPE::1183701": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "above_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Infra automation/private cloud leadership role is relevant, but it requires 15+ years (above the 11-year max), and the JD explicitly limits candidates to residence in US states (UT, PA, MD, AL, OH, OK) with US citizenship and Secret clearance, which is outside the enabled regions.",
+        "ai_relevance": "relevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "0a5510d0662668672aeabed6575c07b1538c804563c1bfd69b6da5734334ccef",
+      "mode": "ai",
+      "next_review_at": "2027-01-03T07:08:03.088576+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Infra automation/private cloud leadership role is relevant, but it requires 15+ years (above the 11-year max), and the JD explicitly limits candidates to residence in US states (UT, PA, MD, AL, OH, OK) with US citizenship and Secret clearance, which is outside the enabled regions.",
+      "signature": "6ad81b9212d24234c4e4986b153f080f5e212ee3ed77a51af6fc1a74753da4c3"
+    },
     "HPE::1188791": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -11863,67 +12137,67 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Strong SRE/IaC/Kubernetes role and a 6+ year requirement fits, but the job is hybrid in San Juan/Aguadilla, Puerto Rico, with mandatory office attendance twice a week. That is outside the enabled India, UAE and Europe regions.",
+        "ai_note": "A strong hands-on SRE/IaC role (Terraform, GKE/EKS, CI/CD, Prometheus) with a 6+ year minimum, which is within band. However, the JD mandates attending the San Juan, Puerto Rico office twice a week. That is outside the enabled regions (India, UAE, Europe).",
         "ai_relevance": "relevant",
-        "ai_score": 20
+        "ai_score": 25
       },
-      "at": "2026-11-14T18:32:30+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "6cad840909f4d3d4c1ccf1c9fff5853b4ae98a2e18985896bed94ccfe32d760c",
       "mode": "ai",
-      "next_review_at": "2026-11-21T18:32:30.008226+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088485+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Strong SRE/IaC/Kubernetes role and a 6+ year requirement fits, but the job is hybrid in San Juan/Aguadilla, Puerto Rico, with mandatory office attendance twice a week. That is outside the enabled India, UAE and Europe regions.",
-      "signature": "67925023a8de9adfd4bf2eeb2240302362d57d15e2a37e01529ae71def276233"
+      "reason": "A strong hands-on SRE/IaC role (Terraform, GKE/EKS, CI/CD, Prometheus) with a 6+ year minimum, which is within band. However, the JD mandates attending the San Juan, Puerto Rico office twice a week. That is outside the enabled regions (India, UAE, Europe).",
+      "signature": "8faf81e4edde309ee18373081e56a02f7ce0441eb73b3846c8054cf5116fcf79"
     },
     "HPE::1200146": {
       "ai_assessment": {
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Strong SRE/IaC/Kubernetes role, and the 10+ years minimum is within the 11-year band. However, it is hybrid with mandatory twice-weekly attendance at the San Juan, Puerto Rico office, which is outside the enabled India, UAE and Europe regions.",
+        "ai_note": "This is a strong SRE/infrastructure role covering IaC, Kubernetes, CI/CD and observability. However, it requires hybrid attendance at the San Juan, Puerto Rico office twice a week (#puertorico), which is outside the enabled India, UAE and Europe regions. The 10-year minimum is within the 11-year band.",
         "ai_relevance": "relevant",
-        "ai_score": 15
+        "ai_score": 20
       },
-      "at": "2026-11-14T18:32:30+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "d9d1c0ddd093a21d9f9b6e00577ac2f844c575c1a10434558f84151d272f6464",
       "mode": "ai",
-      "next_review_at": "2026-11-21T18:32:30.008253+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088509+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Strong SRE/IaC/Kubernetes role, and the 10+ years minimum is within the 11-year band. However, it is hybrid with mandatory twice-weekly attendance at the San Juan, Puerto Rico office, which is outside the enabled India, UAE and Europe regions.",
-      "signature": "64dab539c18a8858ae55f195071965a0097a58d05603f4e7d6737f5b5ac6ea0a"
+      "reason": "This is a strong SRE/infrastructure role covering IaC, Kubernetes, CI/CD and observability. However, it requires hybrid attendance at the San Juan, Puerto Rico office twice a week (#puertorico), which is outside the enabled India, UAE and Europe regions. The 10-year minimum is within the 11-year band.",
+      "signature": "f77532c8e47073bf2e79dc14e0129bc3a4491548741d85088b4df107a1fee7c5"
     },
     "HPE::1200147": {
       "ai_assessment": {
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Strong SRE/IaC role, and the 10-year minimum is within the 11-year max. However, the location is San Juan/Aguadilla, Puerto Rico, with mandatory office attendance twice a week, which is outside the enabled India, UAE and Europe regions.",
+        "ai_note": "Strong SRE/IaC role (Terraform, GKE/EKS, CI/CD, observability) and the 10-year minimum is within the 11-year max, but the JD mandates twice-weekly attendance at the San Juan, Puerto Rico office, outside the enabled India, UAE and Europe regions.",
         "ai_relevance": "relevant",
-        "ai_score": 15
+        "ai_score": 20
       },
-      "at": "2026-11-14T18:32:30+00:00",
-      "jd_hash": "2db656bae12d670ab63612caf097229ec2b340f8ff01506008756dc5988a5c4a",
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "e0d616ce5abc6eb7d64125d8cbf09683615985dbefb869d2ec1a1777d754cb31",
       "mode": "ai",
-      "next_review_at": "2026-11-21T18:32:30.008282+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088530+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Strong SRE/IaC role, and the 10-year minimum is within the 11-year max. However, the location is San Juan/Aguadilla, Puerto Rico, with mandatory office attendance twice a week, which is outside the enabled India, UAE and Europe regions.",
-      "signature": "7d056aa160ba18f7ad75e80d9c1277a8ddd2714d84b40d555b9141cc13f4df51"
+      "reason": "Strong SRE/IaC role (Terraform, GKE/EKS, CI/CD, observability) and the 10-year minimum is within the 11-year max, but the JD mandates twice-weekly attendance at the San Juan, Puerto Rico office, outside the enabled India, UAE and Europe regions.",
+      "signature": "3ca100f4c6a67bb09ac7e3b7ff7f71b1475da340567ba9de8598340c068e505d"
     },
     "HPE::1200151": {
       "ai_assessment": {
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Strong SRE/IaC role (6+ yrs, within band), but it is hybrid with mandatory attendance at the San Juan, Puerto Rico office twice a week, which is outside the enabled India/UAE/Europe regions.",
+        "ai_note": "Strong SRE/infra automation match (IaC, AWS/GCP, K8s, CI/CD, observability) with a 6+ year minimum, but it is hybrid with mandatory San Juan, Puerto Rico office attendance, outside the enabled India/UAE/Europe regions.",
         "ai_relevance": "relevant",
         "ai_score": 20
       },
-      "at": "2026-11-14T18:32:30+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "6cad840909f4d3d4c1ccf1c9fff5853b4ae98a2e18985896bed94ccfe32d760c",
       "mode": "ai",
-      "next_review_at": "2026-11-21T18:32:30.008199+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088457+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Strong SRE/IaC role (6+ yrs, within band), but it is hybrid with mandatory attendance at the San Juan, Puerto Rico office twice a week, which is outside the enabled India/UAE/Europe regions.",
+      "reason": "Strong SRE/infra automation match (IaC, AWS/GCP, K8s, CI/CD, observability) with a 6+ year minimum, but it is hybrid with mandatory San Juan, Puerto Rico office attendance, outside the enabled India/UAE/Europe regions.",
       "signature": "f66511e616173e83fb0f5d492ac4d32b7986f553a6fef37abf9da0891c3f6f8b"
     },
     "HPE::1203154": {
@@ -11942,6 +12216,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Technical Product Manager role (specs, triage, field support), not infrastructure automation. Onsite in Texas/California/Colorado, US, which is outside the enabled India/UAE/Europe regions. 5+ years is within band.",
       "signature": "4e613512ee4d5c4d8f51459b5ce90d2ba9b0b4f3b66574a03aff5d63a4de4bfa"
+    },
+    "HPE::1203341": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "below_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Despite the SRE title, this is an entry-level sales-support lab/demo role (POCs, customer demos) with only basic scripting, not infrastructure automation. The 0-3 year range is well below the candidate's 6 years, so it is out of band with drop_out_of_band set. Location is listed as '2 Locations', but salary is stated only for Texas and Virginia, suggesting the US.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "7c92ea7910bc384f0e4119344662fd1e8af7f4c35ea0c9300cfc946beb6f8ae8",
+      "mode": "ai",
+      "next_review_at": "2027-01-03T07:08:03.088552+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Despite the SRE title, this is an entry-level sales-support lab/demo role (POCs, customer demos) with only basic scripting, not infrastructure automation. The 0-3 year range is well below the candidate's 6 years, so it is out of band with drop_out_of_band set. Location is listed as '2 Locations', but salary is stated only for Texas and Virginia, suggesting the US.",
+      "signature": "8b34fd236fca5cdd3e63f60047dcd9e20a429df8c12c5c39616f3147b542204e"
     },
     "HPE::1204750": {
       "ai_assessment": {
@@ -12611,16 +12902,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Cloud platform infrastructure role (IaC, Kubernetes, networking) is relevant and 8+ years is within band, but the JD explicitly places it in Shanghai, China, which is outside the enabled regions (India, UAE, Europe).",
+        "ai_note": "Strong cloud platform/IaC/Kubernetes infrastructure role and 8+ years is within the 11-year band, but the JD explicitly places it in Shanghai, China, which is outside the enabled India, UAE and Europe regions.",
         "ai_relevance": "relevant",
-        "ai_score": 15
+        "ai_score": 20
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "7dabfbc1a8b38411243b1b8415552fc44c951f369f16a24bb91c48341ccb7fe7",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964991+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088160+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Cloud platform infrastructure role (IaC, Kubernetes, networking) is relevant and 8+ years is within band, but the JD explicitly places it in Shanghai, China, which is outside the enabled regions (India, UAE, Europe).",
+      "reason": "Strong cloud platform/IaC/Kubernetes infrastructure role and 8+ years is within the 11-year band, but the JD explicitly places it in Shanghai, China, which is outside the enabled India, UAE and Europe regions.",
       "signature": "e4d9b8abf4c79ab9fa9881217d1a3efa862a71a9f5bae2b9c4961f5bf909dd20"
     },
     "J.P. Morgan::210804053": {
@@ -12628,16 +12919,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "SRE manager role is relevant and 5+ years fits, but the location is Buenos Aires, Argentina, which is outside the enabled regions (India, UAE, Europe).",
+        "ai_note": "SRE lead role is relevant and 5+ years fits, but the location is Buenos Aires, Argentina, which is outside the enabled India/UAE/Europe regions.",
         "ai_relevance": "relevant",
         "ai_score": 15
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "679a1c2bfaadc8efb47fb284a017824ab99489c27d1ed674e2c441f106a5be5b",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964973+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088142+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "SRE manager role is relevant and 5+ years fits, but the location is Buenos Aires, Argentina, which is outside the enabled regions (India, UAE, Europe).",
+      "reason": "SRE lead role is relevant and 5+ years fits, but the location is Buenos Aires, Argentina, which is outside the enabled India/UAE/Europe regions.",
       "signature": "4100a2e86c0396d8aa33c0070c9f88bb405025f5062a8d30e8645701f9c19a29"
     },
     "J.P. Morgan::210804187": {
@@ -12662,16 +12953,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "outside",
-        "ai_note": "Infrastructure-heavy role (OpenShift/Kubernetes, Terraform, automation) fits well, but it is located in Buenos Aires, Argentina, which is outside the enabled regions (India, UAE, Europe). No years of experience are stated.",
+        "ai_note": "Strong infra automation role (OpenShift/Kubernetes, Terraform, VMware), but it is located in Buenos Aires, Argentina, which is outside the enabled India/UAE/Europe regions. Overall experience is not stated.",
         "ai_relevance": "relevant",
         "ai_score": 20
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "83f02088932795a6338e75a2ab3ee7d00b8e3ccb5ab52a7dcfc1ee4538bfa346",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964936+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088104+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Infrastructure-heavy role (OpenShift/Kubernetes, Terraform, automation) fits well, but it is located in Buenos Aires, Argentina, which is outside the enabled regions (India, UAE, Europe). No years of experience are stated.",
+      "reason": "Strong infra automation role (OpenShift/Kubernetes, Terraform, VMware), but it is located in Buenos Aires, Argentina, which is outside the enabled India/UAE/Europe regions. Overall experience is not stated.",
       "signature": "8522111a1902902a6dcf41bcfe7e4c2c85e85a01aa7326a8506004e16475e431"
     },
     "J.P. Morgan::210806222": {
@@ -12730,16 +13021,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Location is Metro Manila, Philippines, which is outside the enabled regions (India, UAE, Europe). The role is also mainly application production support with some SRE automation. It requires 5+ years of experience, which is within band.",
+        "ai_note": "Located in Metro Manila, Philippines, which is outside the enabled regions (India, UAE, Europe). The role is also mostly application production support with some SRE and IaC work, and it is at a bank rather than a product company. The 5+ year requirement fits the experience band.",
         "ai_relevance": "uncertain",
-        "ai_score": 15
+        "ai_score": 20
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "9d42be3a0038140b3dce95e4ca5289aba664f3b03e191cc5f88849bc76e9545f",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964850+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088016+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Location is Metro Manila, Philippines, which is outside the enabled regions (India, UAE, Europe). The role is also mainly application production support with some SRE automation. It requires 5+ years of experience, which is within band.",
+      "reason": "Located in Metro Manila, Philippines, which is outside the enabled regions (India, UAE, Europe). The role is also mostly application production support with some SRE and IaC work, and it is at a bank rather than a product company. The 5+ year requirement fits the experience band.",
       "signature": "7cec5c34d7da09fb28b174873505a46a4738e965481c9d589400d9b7c279be58"
     },
     "J.P. Morgan::210807771": {
@@ -12798,16 +13089,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "outside",
-        "ai_note": "Windows/Citrix VDI QA testing role in Shanghai, China; not DevOps/SRE infrastructure automation and location is outside enabled regions.",
+        "ai_note": "QA testing role for Windows/Citrix VDI images with PowerShell; not DevOps/SRE/platform automation. Location is Shanghai, China, which is outside the enabled regions. Overall experience is not stated.",
         "ai_relevance": "irrelevant",
         "ai_score": 5
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "6118f7b2f87bf2270ca11fdacd1c532f6b7b1f2ea1a789bf63767a69a88a0f20",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964954+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088123+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Windows/Citrix VDI QA testing role in Shanghai, China; not DevOps/SRE infrastructure automation and location is outside enabled regions.",
+      "reason": "QA testing role for Windows/Citrix VDI images with PowerShell; not DevOps/SRE/platform automation. Location is Shanghai, China, which is outside the enabled regions. Overall experience is not stated.",
       "signature": "34173f3e3674e7421f0fefd9c857fff70ad919808a8bfc6ebab5e1acc2ff1683"
     },
     "J.P. Morgan::210808679": {
@@ -12849,16 +13140,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is in Buenos Aires, Argentina, which is outside the enabled India, UAE and Europe regions. It is also a Windows/Hyper-V/PowerShell platform role, which fits the candidate's cloud and Kubernetes stack poorly. The 7+ year requirement is within band.",
+        "ai_note": "Hyper-V/Windows platform SRE role with PowerShell automation (adjacent, though off the candidate's cloud/K8s stack); 7+ years is within band, but the JD explicitly places it in Buenos Aires, Argentina, outside the enabled India/UAE/Europe regions.",
         "ai_relevance": "relevant",
-        "ai_score": 15
+        "ai_score": 20
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "27eb56b1ff1b660d301b23ccf1a70e875fe8b2a2dd78444e464621eb4ba80bb6",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964868+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088036+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is in Buenos Aires, Argentina, which is outside the enabled India, UAE and Europe regions. It is also a Windows/Hyper-V/PowerShell platform role, which fits the candidate's cloud and Kubernetes stack poorly. The 7+ year requirement is within band.",
+      "reason": "Hyper-V/Windows platform SRE role with PowerShell automation (adjacent, though off the candidate's cloud/K8s stack); 7+ years is within band, but the JD explicitly places it in Buenos Aires, Argentina, outside the enabled India/UAE/Europe regions.",
       "signature": "6a779a8ebeb12cec5ce6d25156b5e025d14fcc8f8b20b913d993e0cb3173b410"
     },
     "J.P. Morgan::210809553": {
@@ -12934,16 +13225,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Strong infrastructure/platform DevOps role with 10+ years required, which is within the band (max 11). However, it is located in Buenos Aires, Argentina, which is outside the enabled India/UAE/Europe regions.",
+        "ai_note": "The role is strongly relevant DevOps/platform work: IaC, Kubernetes/OpenShift, CI/CD and observability. The 10+ year requirement is within the 11-year max. However, it is based in Buenos Aires, Argentina, which is outside the enabled India, UAE and Europe regions.",
         "ai_relevance": "relevant",
-        "ai_score": 20
+        "ai_score": 15
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "d5c92fdc380529906200e0cc17c5b6e0bc9e8e92664cd23fc0a532747dc8f4b9",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964902+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088071+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Strong infrastructure/platform DevOps role with 10+ years required, which is within the band (max 11). However, it is located in Buenos Aires, Argentina, which is outside the enabled India/UAE/Europe regions.",
+      "reason": "The role is strongly relevant DevOps/platform work: IaC, Kubernetes/OpenShift, CI/CD and observability. The 10+ year requirement is within the 11-year max. However, it is based in Buenos Aires, Argentina, which is outside the enabled India, UAE and Europe regions.",
       "signature": "667b73d85d630511f7ee67543fb4125da321fe795b72691f65cc03629012ba55"
     },
     "J.P. Morgan::210810439": {
@@ -12951,16 +13242,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Location is Buenos Aires, Argentina, which falls outside the enabled India/UAE/Europe regions. The role itself is Windows/Hyper-V production support with some PowerShell automation, a weak match for the candidate's cloud/Kubernetes profile. The 2+ years requirement is within band.",
+        "ai_note": "Location is Buenos Aires, Argentina, which is outside the enabled regions (India/UAE/Europe). The role is Windows/Hyper-V production support with some PowerShell automation, a weak match for the candidate's cloud/Kubernetes stack. 2+ years overall experience is within band.",
         "ai_relevance": "uncertain",
-        "ai_score": 15
+        "ai_score": 20
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "b1f786edbfeaa0ae603fecc4adb78b7b34014409ad8aa9aa433fa1cb28e7dd78",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964886+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088055+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Location is Buenos Aires, Argentina, which falls outside the enabled India/UAE/Europe regions. The role itself is Windows/Hyper-V production support with some PowerShell automation, a weak match for the candidate's cloud/Kubernetes profile. The 2+ years requirement is within band.",
+      "reason": "Location is Buenos Aires, Argentina, which is outside the enabled regions (India/UAE/Europe). The role is Windows/Hyper-V production support with some PowerShell automation, a weak match for the candidate's cloud/Kubernetes stack. 2+ years overall experience is within band.",
       "signature": "c5040e5a70e8886ea335ebdca1302f5ae194e4b422f4eb2b1fe6ac8fc9af3153"
     },
     "J.P. Morgan::210810467": {
@@ -12968,16 +13259,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Located in Buenos Aires, Argentina, which is outside the enabled India/UAE/Europe regions. The role is also a Windows Hyper-V/WSFC/PowerShell platform job, a poor match for the candidate's cloud/Kubernetes/Terraform profile. The 7+ year requirement is within band.",
-        "ai_relevance": "irrelevant",
-        "ai_score": 12
+        "ai_note": "Buenos Aires, Argentina is outside the enabled regions (India, UAE, Europe). The role is also Windows/Hyper-V/PowerShell-centric, a weak match for the candidate's cloud/Kubernetes/Terraform stack. The 7+ years required is within band.",
+        "ai_relevance": "relevant",
+        "ai_score": 20
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "5e2992d1fa383086c9eca422cb39d5c2bf0db02778241c11d04e149e974fc33e",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964919+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088088+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Located in Buenos Aires, Argentina, which is outside the enabled India/UAE/Europe regions. The role is also a Windows Hyper-V/WSFC/PowerShell platform job, a poor match for the candidate's cloud/Kubernetes/Terraform profile. The 7+ year requirement is within band.",
+      "reason": "Buenos Aires, Argentina is outside the enabled regions (India, UAE, Europe). The role is also Windows/Hyper-V/PowerShell-centric, a weak match for the candidate's cloud/Kubernetes/Terraform stack. The 7+ years required is within band.",
       "signature": "3bf9c0c02a9f47d84afbb738057d62493341e6c1f7922030f5c9e5215b1ffa82"
     },
     "J.P. Morgan::210810837": {
@@ -12985,16 +13276,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "Location is acceptable (Hyderabad/Bengaluru) and experience is within band (5+/7+ years, below the 11-year max), but the role is specialized VMware NSX/VCF SDN network engineering. It requires deep NSX, BGP/MPLS and data-center fabric expertise plus VCP-NV/CCNP certifications, which falls outside the candidate's cloud/Kubernetes platform profile despite overlapping Terraform and SRE practices.",
+        "ai_note": "Role is a specialist VMware VCF/NSX SDN network engineering position. It requires deep NSX-T, vSAN and ESXi experience, data-center networking (BGP, MPLS, VRF) and VCP-NV/CCNP DC certification. The candidate's cloud-native GCP/K8s/Terraform DevOps profile is a clear mismatch despite the SRE and automation mentions. The 7+ year minimum is within band, and Hyderabad/Bengaluru are allowed locations.",
         "ai_relevance": "irrelevant",
-        "ai_score": 25
+        "ai_score": 30
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "adc6ad978b2facbc27ff73be482250c898daefd74ccadd6669893377598dad94",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964756+00:00",
+      "next_review_at": "2027-01-03T07:08:03.087916+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Location is acceptable (Hyderabad/Bengaluru) and experience is within band (5+/7+ years, below the 11-year max), but the role is specialized VMware NSX/VCF SDN network engineering. It requires deep NSX, BGP/MPLS and data-center fabric expertise plus VCP-NV/CCNP certifications, which falls outside the candidate's cloud/Kubernetes platform profile despite overlapping Terraform and SRE practices.",
+      "reason": "Role is a specialist VMware VCF/NSX SDN network engineering position. It requires deep NSX-T, vSAN and ESXi experience, data-center networking (BGP, MPLS, VRF) and VCP-NV/CCNP DC certification. The candidate's cloud-native GCP/K8s/Terraform DevOps profile is a clear mismatch despite the SRE and automation mentions. The 7+ year minimum is within band, and Hyderabad/Bengaluru are allowed locations.",
       "signature": "3f3f1e5091f17f25dca4f50819c5f5962ec8d61f2e67299bef3981291baaecfe"
     },
     "J.P. Morgan::210811110": {
@@ -13019,16 +13310,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "outside",
-        "ai_note": "Location is Switzerland, which is not among the enabled regions (India, UAE, Europe list). The role is primarily Windows administration (SCCM, SCOM, AD) with capacity governance and on-call support, not cloud or Kubernetes platform automation. Overall experience required is unstated.",
+        "ai_note": "Switzerland is not in the enabled regions (India, UAE, Europe list). The role is primarily Windows administration (SCCM, SCOM, AD), plus capacity process and on-call support, rather than cloud or Kubernetes infrastructure automation. No overall experience requirement is stated.",
         "ai_relevance": "irrelevant",
         "ai_score": 12
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "e3b6e6041eb5c2d542e9ecbacaa745a9bd356977f922669e3953fe7d5d59536d",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964811+00:00",
+      "next_review_at": "2027-01-03T07:08:03.087976+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Location is Switzerland, which is not among the enabled regions (India, UAE, Europe list). The role is primarily Windows administration (SCCM, SCOM, AD) with capacity governance and on-call support, not cloud or Kubernetes platform automation. Overall experience required is unstated.",
+      "reason": "Switzerland is not in the enabled regions (India, UAE, Europe list). The role is primarily Windows administration (SCCM, SCOM, AD), plus capacity process and on-call support, rather than cloud or Kubernetes infrastructure automation. No overall experience requirement is stated.",
       "signature": "b1c699b64e30db1e4a5d3f563721dc76d9f974d4eddab752d9837213b69a53f9"
     },
     "J.P. Morgan::210813270": {
@@ -13036,16 +13327,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Relevant SRE role (5+ years, IaC, observability, Kubernetes, AWS hybrid), but the JD explicitly places it in Buenos Aires, Argentina, outside the enabled India/UAE/Europe regions.",
+        "ai_note": "Relevant SRE role at J.P. Morgan requiring 5+ years (within band), but explicitly located in Buenos Aires, Argentina, which is outside the enabled India, UAE and Europe regions.",
         "ai_relevance": "relevant",
         "ai_score": 20
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "7fa3a48c2384560b8c633921e03bcf46021719be18eebb406432e0620efe2096",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964830+00:00",
+      "next_review_at": "2027-01-03T07:08:03.087997+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Relevant SRE role (5+ years, IaC, observability, Kubernetes, AWS hybrid), but the JD explicitly places it in Buenos Aires, Argentina, outside the enabled India/UAE/Europe regions.",
+      "reason": "Relevant SRE role at J.P. Morgan requiring 5+ years (within band), but explicitly located in Buenos Aires, Argentina, which is outside the enabled India, UAE and Europe regions.",
       "signature": "0aa07996b514f917a2928b8100946125c806a8d249954358bae87effce3bdec7"
     },
     "J.P. Morgan::210813914": {
@@ -13097,16 +13388,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Hong Kong is outside the enabled regions (India, UAE, Europe). The role is mostly about electronic trading algorithms and front-office support, with only some SRE duties and no real infrastructure automation. The 6+ years required is within band.",
+        "ai_note": "The role is based in Hong Kong, which is outside the enabled regions (India, UAE, Europe). Despite the DevOps title, the duties centre on algorithmic trading strategies and the e-trading business, not infrastructure automation. The stated minimum of 6 years is within band.",
         "ai_relevance": "irrelevant",
         "ai_score": 12
       },
-      "at": "2026-12-19T13:04:40+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "7a4ea6bbb3c7bf21303390d41dc8dc66ac3ab9a8cb94b58b560856b9c88800bf",
       "mode": "ai",
-      "next_review_at": "2026-12-26T13:04:40.964776+00:00",
+      "next_review_at": "2027-01-03T07:08:03.087942+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Hong Kong is outside the enabled regions (India, UAE, Europe). The role is mostly about electronic trading algorithms and front-office support, with only some SRE duties and no real infrastructure automation. The 6+ years required is within band.",
+      "reason": "The role is based in Hong Kong, which is outside the enabled regions (India, UAE, Europe). Despite the DevOps title, the duties centre on algorithmic trading strategies and the e-trading business, not infrastructure automation. The stated minimum of 6 years is within band.",
       "signature": "c790b626366ab7a6f6b3f60f590fedb195715f700509b28a1728339743f28660"
     },
     "J.P. Morgan::210818680": {
@@ -13199,16 +13490,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "outside",
-        "ai_note": "The role is a strong technical match: hands-on platform engineering with Kubernetes, CI/CD, Terraform/Ansible IaC and automation. It is rejected because the job is in O'Fallon, Missouri, US, with US pay ranges, which is outside the enabled India, UAE and Europe regions. The JD states no overall experience requirement.",
+        "ai_note": "Hands-on platform role with Kubernetes, Terraform and CI/CD automation is relevant, but the JD explicitly places it in O'Fallon, Missouri (US pay range), outside the enabled India/UAE/Europe regions. No overall years of experience are stated.",
         "ai_relevance": "relevant",
         "ai_score": 20
       },
-      "at": "2026-11-12T20:26:22+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "d3d404231d7b35b4b3c6a05371cee690aa9c9223789452628fd48e795d2af42d",
       "mode": "ai",
-      "next_review_at": "2026-11-19T20:26:22.560634+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088177+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is a strong technical match: hands-on platform engineering with Kubernetes, CI/CD, Terraform/Ansible IaC and automation. It is rejected because the job is in O'Fallon, Missouri, US, with US pay ranges, which is outside the enabled India, UAE and Europe regions. The JD states no overall experience requirement.",
+      "reason": "Hands-on platform role with Kubernetes, Terraform and CI/CD automation is relevant, but the JD explicitly places it in O'Fallon, Missouri (US pay range), outside the enabled India/UAE/Europe regions. No overall years of experience are stated.",
       "signature": "56f41375212c2da1cdc8719894d27db849ac5464be39b1fef72f6f2545cd5e89"
     },
     "Mastercard::R-291845": {
@@ -13403,17 +13694,17 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "outside",
-        "ai_note": "Forward-deployed AI application and change-leadership role (agents, Copilot Studio, coaching), not infrastructure or platform work. US-only locations (NY, VA, GA) are outside the enabled regions. No overall years of experience are stated.",
+        "ai_note": "Forward-deployed AI transformation/coaching role building agents and Copilot solutions, not infrastructure/Kubernetes/platform work; pay ranges list only US locations (NY, Virginia, Georgia); years unstated.",
         "ai_relevance": "irrelevant",
-        "ai_score": 8
+        "ai_score": 10
       },
-      "at": "2026-11-09T20:22:46+00:00",
-      "jd_hash": "afb7c5e9d2e4fd461dd9e6d494ece9625e9886bdb34843102121a00370478740",
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "778662820abd1a3034dabc08dca42dd2ed32230f72679052cb0052dd23a5eeb6",
       "mode": "ai",
-      "next_review_at": "2026-11-16T20:22:46.619511+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088206+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Forward-deployed AI application and change-leadership role (agents, Copilot Studio, coaching), not infrastructure or platform work. US-only locations (NY, VA, GA) are outside the enabled regions. No overall years of experience are stated.",
-      "signature": "1f47c41bcab86095b463faa46889bc5bcc2195e10ce2254778154edc64a2f257"
+      "reason": "Forward-deployed AI transformation/coaching role building agents and Copilot solutions, not infrastructure/Kubernetes/platform work; pay ranges list only US locations (NY, Virginia, Georgia); years unstated.",
+      "signature": "774ad6c0c7fc11d5b543f15a7312c12861585e9e1fd072bc27522c3f0db45635"
     },
     "Microsoft::1970393556927480": {
       "ai_assessment": {
@@ -14068,16 +14359,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Location is Yokneam, Israel, which is outside the enabled regions (India, UAE, Europe). The role is a network-operations SRE (BGP/OSPF, enterprise and data-center networking) with partial overlap with the candidate's skills. The 10-year minimum is within the 11-year max.",
+        "ai_note": "Network SRE role with automation (10+ yrs, within band), but explicitly located in Yokneam, Israel, which is outside the enabled regions (India, UAE, Europe). It is also network-ops heavy rather than cloud/K8s platform work.",
         "ai_relevance": "relevant",
-        "ai_score": 15
+        "ai_score": 20
       },
-      "at": "2026-11-11T06:50:49+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "1379cebec3fab318392443f86443b7f1da564f6698b2b4fb4ae6922e48902799",
       "mode": "ai",
-      "next_review_at": "2026-11-18T06:50:49.622665+00:00",
+      "next_review_at": "2027-01-03T07:08:03.087871+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Location is Yokneam, Israel, which is outside the enabled regions (India, UAE, Europe). The role is a network-operations SRE (BGP/OSPF, enterprise and data-center networking) with partial overlap with the candidate's skills. The 10-year minimum is within the 11-year max.",
+      "reason": "Network SRE role with automation (10+ yrs, within band), but explicitly located in Yokneam, Israel, which is outside the enabled regions (India, UAE, Europe). It is also network-ops heavy rather than cloud/K8s platform work.",
       "signature": "5345419ae0f0379aa82752a226ae1c9e622099d252e0ca60a7bbd76533e62d5d"
     },
     "NVIDIA::JR2027831": {
@@ -14085,16 +14376,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The SRE infrastructure role is relevant, and the 8+ year minimum is within the 11-year band. However, the JD explicitly lists only Taipei and Hsinchu in Taiwan, which falls outside the enabled India, UAE and Europe regions.",
+        "ai_note": "Relevant SRE infrastructure role with automation, Kubernetes and SLO work, and the 8+ years required is within band. However, the JD explicitly locates it in Taipei/Hsinchu, Taiwan, which is outside the enabled India, UAE and Europe regions.",
         "ai_relevance": "relevant",
-        "ai_score": 15
+        "ai_score": 20
       },
-      "at": "2026-11-14T18:32:30+00:00",
+      "at": "2026-12-27T07:08:03+00:00",
       "jd_hash": "5abc939ddcd1c4fb9c12014a144f391bb7f4843da8ce35a77bd64699df07f973",
       "mode": "ai",
-      "next_review_at": "2026-11-21T18:32:30.007608+00:00",
+      "next_review_at": "2027-01-03T07:08:03.087842+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The SRE infrastructure role is relevant, and the 8+ year minimum is within the 11-year band. However, the JD explicitly lists only Taipei and Hsinchu in Taiwan, which falls outside the enabled India, UAE and Europe regions.",
+      "reason": "Relevant SRE infrastructure role with automation, Kubernetes and SLO work, and the 8+ years required is within band. However, the JD explicitly locates it in Taipei/Hsinchu, Taiwan, which is outside the enabled India, UAE and Europe regions.",
       "signature": "dedab8ec7dc1724dc04358807c52ec9532272c0ca1c7d7c50335e16063a7531b"
     },
     "NVIDIA::JR2028283": {
@@ -14191,6 +14482,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Strong SRE/Kubernetes infra role (5+ yrs, within band), but the location is Tel Aviv/Raanana, Israel, which is outside the enabled regions (India, UAE, Europe) and no remote option is stated.",
       "signature": "4b58cb00ede5ceeb330a25edff3e81f95840c62d09fdd02112ad9af06c3a0a08"
+    },
+    "NVIDIA::JR2030041": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "above_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Strong infra-heavy SRE role (DNS, automation, Terraform, containers) in Bengaluru, but it requires 12+ years, above the 11-year max, and drop_out_of_band is true.",
+        "ai_relevance": "relevant",
+        "ai_score": 30
+      },
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "a074200e7e3f3fbda19764e5791c5b80f38d5f55f7b6f25527c9f1c545f92f20",
+      "mode": "ai",
+      "next_review_at": "2027-01-03T07:08:03.087895+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Strong infra-heavy SRE role (DNS, automation, Terraform, containers) in Bengaluru, but it requires 12+ years, above the 11-year max, and drop_out_of_band is true.",
+      "signature": "2eb152b8c8ebad5cda206502926f10e5a07dd0e11d9c3b873449d6bf45e68908"
     },
     "NVIDIA::JR2030952": {
       "ai_assessment": {},
@@ -17511,33 +17819,50 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Application security principal role (SAST/DAST/pen testing) in Brooklyn Park, MN, US hybrid onsite, which is outside the enabled regions. 10+ years is within the 11-year max, but the role is AppSec, not infra automation.",
+        "ai_note": "Principal AppSec role (SAST/DAST, pen testing, threat modeling) at Target, Brooklyn Park, MN, USA. It is security-focused rather than infrastructure automation, though it includes some DevSecOps CI/CD work. The 10+ year requirement is within band. The location is in the US, remote is limited to the country of the primary work location, and the US is outside the enabled India, UAE and Europe regions.",
         "ai_relevance": "irrelevant",
-        "ai_score": 10
+        "ai_score": 12
       },
-      "at": "2026-11-15T07:01:17+00:00",
-      "jd_hash": "c46512ba5ae593e6d2f80ff29812efd335c4eff0856ab4e954f712d4d1b2094e",
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "921d7cc24fdc175a1313fa934fcaba6e4b0bc902542fb240dcc3dc630820ddf1",
       "mode": "ai",
-      "next_review_at": "2026-11-22T07:01:17.522567+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088284+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Application security principal role (SAST/DAST/pen testing) in Brooklyn Park, MN, US hybrid onsite, which is outside the enabled regions. 10+ years is within the 11-year max, but the role is AppSec, not infra automation.",
+      "reason": "Principal AppSec role (SAST/DAST, pen testing, threat modeling) at Target, Brooklyn Park, MN, USA. It is security-focused rather than infrastructure automation, though it includes some DevSecOps CI/CD work. The 10+ year requirement is within band. The location is in the US, remote is limited to the country of the primary work location, and the US is outside the enabled India, UAE and Europe regions.",
       "signature": "6b5b0d600aec1948f7f45456f2106e72162c57418dc579d12ddbcdeda8ee9a52"
+    },
+    "Target::R0000454141": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Kubernetes-native PostgreSQL platform automation role (CNPG, Ansible) is relevant and 5+ years fits, but it is hybrid at Target HQ in Brooklyn Park, MN, USA, and work cannot be performed outside the US. That is outside the enabled regions (India, UAE, Europe).",
+        "ai_relevance": "relevant",
+        "ai_score": 20
+      },
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "96090bdcf8c6f9844dda8e7f59fc6f040736fbfd0bfd273a793582620971adef",
+      "mode": "ai",
+      "next_review_at": "2027-01-03T07:08:03.088261+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Kubernetes-native PostgreSQL platform automation role (CNPG, Ansible) is relevant and 5+ years fits, but it is hybrid at Target HQ in Brooklyn Park, MN, USA, and work cannot be performed outside the US. That is outside the enabled regions (India, UAE, Europe).",
+      "signature": "ffb2576c0f7f5aa734ffb31522d2e60b59bf7837bf1b85fe0fe9d71b90780524"
     },
     "Target::R0000475423": {
       "ai_assessment": {
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Locations are Brooklyn Park, MN and Sunnyvale, CA (US). Remote is offered, but work cannot be done outside the primary work location's country, so it falls outside India/UAE/Europe. The role leans toward AI application and SDK engineering more than infrastructure. Its 8+ year minimum is within the 11-year band.",
+        "ai_note": "The role is US-only (Brooklyn Park, MN and Sunnyvale, CA), with USD pay and remote work restricted to the primary work-location country. None of the enabled regions (India, UAE, Europe) apply. It is also mainly AI application and SDK software engineering rather than infrastructure automation. The 8+ year requirement is within band.",
         "ai_relevance": "uncertain",
         "ai_score": 15
       },
-      "at": "2026-11-09T20:22:46+00:00",
-      "jd_hash": "baaebc17bcff8e37c4ee5f6ed3601553156e4eef2085e13c4f57b6a4f266476e",
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "8c5e84b95af3c405cba5b258ec3bc6016b6bbbcd111dc4796a84f8148ec638b5",
       "mode": "ai",
-      "next_review_at": "2026-11-16T20:22:46.619548+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088235+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Locations are Brooklyn Park, MN and Sunnyvale, CA (US). Remote is offered, but work cannot be done outside the primary work location's country, so it falls outside India/UAE/Europe. The role leans toward AI application and SDK engineering more than infrastructure. Its 8+ year minimum is within the 11-year band.",
+      "reason": "The role is US-only (Brooklyn Park, MN and Sunnyvale, CA), with USD pay and remote work restricted to the primary work-location country. None of the enabled regions (India, UAE, Europe) apply. It is also mainly AI application and SDK software engineering rather than infrastructure automation. The 8+ year requirement is within band.",
       "signature": "0f08b76bc5c2e99c2a7a54cbc9a242be0fb956c8002e1e50791effb32a16ddbf"
     },
     "Target::R0000475426": {
@@ -17562,16 +17887,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "The role is AI application software engineering (building LLM and agentic apps for product teams), not infrastructure or platform deployment. It is also hybrid at Target HQ in Brooklyn Park, Minnesota (USA), and work cannot be performed outside the US, which falls outside India, UAE and Europe. Experience (5+ years) is within band.",
+        "ai_note": "Forward deployed role focused on building AI applications and software development, not infrastructure. The job is hybrid at Target HQ in Brooklyn Park, MN (USA), and work cannot be performed outside the US, which is not an enabled region. The 5+ years requirement is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 12
+        "ai_score": 10
       },
-      "at": "2026-11-15T07:01:17+00:00",
-      "jd_hash": "fe3b97c17a17a9a37b8c2efc4428765d36e29704b68e001ec8743ea41a350130",
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "137f48da77ea358c5d9a53a096034a0eac903d0a1d8e4a6138cd41197e48b2b4",
       "mode": "ai",
-      "next_review_at": "2026-11-22T07:01:17.522593+00:00",
+      "next_review_at": "2027-01-03T07:08:03.088303+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is AI application software engineering (building LLM and agentic apps for product teams), not infrastructure or platform deployment. It is also hybrid at Target HQ in Brooklyn Park, Minnesota (USA), and work cannot be performed outside the US, which falls outside India, UAE and Europe. Experience (5+ years) is within band.",
+      "reason": "Forward deployed role focused on building AI applications and software development, not infrastructure. The job is hybrid at Target HQ in Brooklyn Park, MN (USA), and work cannot be performed outside the US, which is not an enabled region. The 5+ years requirement is within band.",
       "signature": "a5fa438adc0deac3317eb8aed72203f94b706207acf7d70782a62988d73ff55f"
     },
     "Target::R0000480043": {
@@ -17590,6 +17915,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Location is Brooklyn Park, MN (US), and work cannot be done outside the US, so it is outside the enabled regions. The role is an AI application/software-development FDE (Java/Python, LLM apps, SDKs), not infrastructure automation. Its 5+ years requirement is within band.",
       "signature": "e72c2a033dfa3e6f6828b7493a7f3f87e4fd25fae7a6c390ccdb3abd5d14e039"
+    },
+    "Target::R0000482170": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Brooklyn Park, MN (USA) hybrid role; work must be performed in the US, outside India/UAE/Europe. The role is also mainly backend/software development (Java/Kotlin agent platform services, APIs, SDKs), not infrastructure automation. The 5+ years requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "f9593a48c71412bf797d791916033ef48addf4f37ab90d12bbdd920aea1ce8ed",
+      "mode": "ai",
+      "next_review_at": "2027-01-03T07:08:03.088329+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Brooklyn Park, MN (USA) hybrid role; work must be performed in the US, outside India/UAE/Europe. The role is also mainly backend/software development (Java/Kotlin agent platform services, APIs, SDKs), not infrastructure automation. The 5+ years requirement is within band.",
+      "signature": "c6e247bc61d43d638d9ff49e5247e77208e2fd8a8908f739c57609c6d7973184"
     },
     "Together AI::4753072007": {
       "ai_assessment": {},
@@ -18130,6 +18472,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "People-management role leading a systems operations team of 15+ monitoring analysts, focused on ITIL, governance and resource allocation. It is operations support management, not hands-on infrastructure automation. 5+ years is within band and Bengaluru is allowed, but the role itself is a clear mismatch.",
       "signature": "59859f1dcde8a8097bc510d20fe77b402243e028d7fdaba21fa1c33e2ce7e003"
+    },
+    "Wells Fargo::R-588276": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a network and B2B integration migration role (BGP/OSPF, Cisco Nexus/Arista, MFT, Connect:Direct, Apigee), not DevOps/SRE platform automation. The JD lists explicit US locations (Iselin NJ, Charlotte NC, St. Louis MO), which are outside the enabled regions, and visa sponsorship is not offered. The 5+ years requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 10
+      },
+      "at": "2026-12-27T07:08:03+00:00",
+      "jd_hash": "3df3c02204cb89fad6df1aacaee4de901958bbed81ee5c1a47cb7375832a4299",
+      "mode": "ai",
+      "next_review_at": "2027-01-03T07:08:03.088350+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This is a network and B2B integration migration role (BGP/OSPF, Cisco Nexus/Arista, MFT, Connect:Direct, Apigee), not DevOps/SRE platform automation. The JD lists explicit US locations (Iselin NJ, Charlotte NC, St. Louis MO), which are outside the enabled regions, and visa sponsorship is not offered. The 5+ years requirement is within band.",
+      "signature": "f4579eb6a697486aadd24eb77091a2493a08660d845e08861555913e0befc2a2"
     }
   },
   "seen": {
