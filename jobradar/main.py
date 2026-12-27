@@ -78,10 +78,7 @@ def run() -> int:
     fetched_keys: set[str] = set()
     total_seen = 0
     source_health = []
-    for company in companies:
-        before = len(fetchers.FETCH_ERRORS)
-        jobs = fetchers.fetch_company(company)
-        errors = fetchers.FETCH_ERRORS[before:]
+    for company, (jobs, errors) in zip(companies, fetchers.fetch_all(companies)):
         source_health.append({"company": company["name"], "roles": len(jobs),
                               "status": ("partial" if jobs else "failed") if errors else "healthy",
                               "errors": errors})

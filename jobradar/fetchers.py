@@ -17,8 +17,10 @@ import html as _htmllib
 import json
 import re
 import sys
+import threading
 import time
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from urllib.parse import parse_qs, urlencode, urljoin, urlparse
@@ -30,6 +32,7 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (JobRadar; +github.com/abdulhusainahk/jobr
 
 # Main clears this list at the start of a polling run.
 FETCH_ERRORS: list[str] = []
+_SOURCE = threading.local()
 
 # Default role queries for portals that need a search term.
 DEFAULT_QUERIES = [
@@ -48,10 +51,17 @@ def _log(msg: str) -> None:
     print(msg, file=sys.stderr)
 
 
+def _source_errors() -> list[str]:
+    if not hasattr(_SOURCE, "errors"):
+        _SOURCE.errors = []
+    return _SOURCE.errors
+
+
 def _error(c: dict, context: str, error: object) -> None:
     detail = re.sub(r"https?://\S+", "<url>", str(error))
     message = f"{context}: {detail}"
     FETCH_ERRORS.append(f"{c['name']}: {message}")
+    _source_errors().append(f"{c['name']}: {message}")
     _log(f"[err]  {c['name']}: {message}")
 
 
@@ -718,7 +728,7 @@ _FETCHERS = {
 
 
 def fetch_company(c: dict) -> list[dict]:
-    error_count = len(FETCH_ERRORS)
+    _SOURCE.errors = []
     fn = _FETCHERS.get(str(c.get("ats", "")).lower())
     if not fn:
         _error(c, "source", f"unknown ats {c.get('ats')!r}")
@@ -728,7 +738,7 @@ def fetch_company(c: dict) -> list[dict]:
     except Exception as e:  # noqa: BLE001 — resilience by design
         _error(c, str(c.get("ats")), e)
         return []
-    if len(FETCH_ERRORS) > error_count:
+    if _source_errors():
         status = "partial" if jobs else "failed"
         _log(f"[{status}] {c['name']}: {len(jobs)} roles; fetch failures recorded")
     elif jobs:
@@ -736,3 +746,35 @@ def fetch_company(c: dict) -> list[dict]:
     else:
         _log(f"[empty] {c['name']}: source returned no roles")
     return jobs
+
+
+def fetch_company_with_errors(c: dict) -> tuple[list[dict], list[str]]:
+    _SOURCE.errors = []
+    jobs = fetch_company(c)
+    return jobs, list(_source_errors())
+
+
+def source_lane(c: dict) -> str:
+    """Sources sharing a lane share infrastructure and its rate limits."""
+    ats = str(c.get("ats", "")).lower()
+    if ats != "workday":
+        return ats
+    cluster = str(c.get("host", "")).split(".")[1:2]
+    return f"workday:{cluster[0] if cluster else ''}"
+
+
+def fetch_all(companies: list[dict]) -> list[tuple[list[dict], list[str]]]:
+    """Fetch lanes concurrently and each lane's sources in turn; results keep config order."""
+    lanes: dict[str, list[int]] = {}
+    for index, company in enumerate(companies):
+        lanes.setdefault(source_lane(company), []).append(index)
+    results: list = [None] * len(companies)
+
+    def fetch_lane(indexes: list[int]) -> None:
+        for index in indexes:
+            results[index] = fetch_company_with_errors(companies[index])
+
+    with ThreadPoolExecutor(max_workers=max(1, len(lanes))) as pool:
+        for lane in [pool.submit(fetch_lane, indexes) for indexes in lanes.values()]:
+            lane.result()
+    return results
