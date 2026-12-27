@@ -1,4 +1,5 @@
 import json
+import threading
 import unittest
 from unittest.mock import patch
 from urllib.parse import parse_qs, urlparse
@@ -141,6 +142,35 @@ class FetcherTests(unittest.TestCase):
         self.assertEqual(jobs[0]["id"], "R1")
         self.assertEqual(jobs[0]["location"], "2 Locations")
         self.assertIn("detail unavailable", " ".join(fetchers.FETCH_ERRORS))
+
+    def test_lanes_run_concurrently_while_shared_infrastructure_stays_serial(self):
+        companies = [{"name": "A", "ats": "workday", "host": "a.wd5.myworkdayjobs.com"},
+                     {"name": "Slow", "ats": "greenhouse"},
+                     {"name": "B", "ats": "workday", "host": "b.wd5.myworkdayjobs.com"},
+                     {"name": "C", "ats": "workday", "host": "c.wd1.myworkdayjobs.com"}]
+        self.assertEqual([fetchers.source_lane(c) for c in companies],
+                         ["workday:wd5", "greenhouse", "workday:wd5", "workday:wd1"])
+        both_lanes_started = threading.Barrier(3, timeout=5)
+        active, overlaps = set(), []
+
+        def fetch(company):
+            lane = fetchers.source_lane(company)
+            overlaps.append(lane in active)
+            active.add(lane)
+            if company["name"] != "B":
+                both_lanes_started.wait()
+            if company["name"] == "Slow":
+                fetchers._error(company, "source", "unavailable")
+                active.discard(lane)
+                return []
+            active.discard(lane)
+            return [{"id": company["name"]}]
+
+        with patch.object(fetchers, "fetch_company", side_effect=fetch):
+            results = fetchers.fetch_all(companies)
+        self.assertEqual([[job["id"] for job in jobs] for jobs, _ in results], [["A"], [], ["B"], ["C"]])
+        self.assertEqual([errors for _, errors in results], [[], ["Slow: source: unavailable"], [], []])
+        self.assertFalse(any(overlaps))
 
     def test_workday_rate_limited_details_stop_further_location_lookups(self):
         company = {"name": "Example", "ats": "workday", "host": "example.wd5.myworkdayjobs.com",

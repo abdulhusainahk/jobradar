@@ -85,7 +85,7 @@ class MonitorHealthTests(unittest.TestCase):
     def test_partial_coverage_is_visible_without_masking_a_critical_failure(self):
         def source(company):
             if company["name"] == "Other":
-                fetchers.FETCH_ERRORS.append("Other: unavailable")
+                fetchers._error(company, "source", "unavailable")
             return []
         with patch.object(fetchers, "fetch_company", side_effect=source):
             self.assertEqual(main.run(), 0)
@@ -96,7 +96,7 @@ class MonitorHealthTests(unittest.TestCase):
 
     def test_all_source_failure_is_hard_failure(self):
         def source(company):
-            fetchers.FETCH_ERRORS.append(company["name"] + ": unavailable")
+            fetchers._error(company, "source", "unavailable")
             return []
         with patch.object(fetchers, "fetch_company", side_effect=source):
             self.assertEqual(main.run(), 1)
