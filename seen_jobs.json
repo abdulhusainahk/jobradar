@@ -1,6 +1,39 @@
 {
   "initialized": true,
   "pending": {
+    "Adobe::R172263": {
+      "channels": [
+        "telegram",
+        "email"
+      ],
+      "delivered": [
+        "telegram"
+      ],
+      "job": {
+        "_india": false,
+        "ai_decision": "uncertain",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "uncertain",
+        "ai_note": "Full job description unavailable; retained for manual review.",
+        "ai_relevance": "uncertain",
+        "ai_score": 20,
+        "company": "Adobe",
+        "fit": {
+          "has_jd": false,
+          "matched": [],
+          "monitoring_only": false,
+          "score": 20,
+          "tier": "⚪ Unscored (no JD)"
+        },
+        "id": "R172263",
+        "location": "San Jose",
+        "posted_ts": 1797859951.664233,
+        "seniority": "Senior",
+        "tier": "Product GCC",
+        "title": "Senior SAP Platform Engineer",
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-SAP-Platform-Engineer_R172263"
+      }
+    },
     "Adobe::R173250": {
       "channels": [
         "telegram",
@@ -12137,51 +12170,51 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "A strong hands-on SRE/IaC role (Terraform, GKE/EKS, CI/CD, Prometheus) with a 6+ year minimum, which is within band. However, the JD mandates attending the San Juan, Puerto Rico office twice a week. That is outside the enabled regions (India, UAE, Europe).",
+        "ai_note": "Strong SRE/infrastructure-automation match (IaC, Kubernetes, CI/CD, observability) with a 6+ years minimum that fits the band. However, it is a hybrid role requiring office attendance twice a week in San Juan, Puerto Rico, which is outside the enabled regions (India, UAE, Europe).",
         "ai_relevance": "relevant",
-        "ai_score": 25
+        "ai_score": 20
       },
-      "at": "2026-12-27T07:08:03+00:00",
+      "at": "2026-12-27T14:15:28+00:00",
       "jd_hash": "6cad840909f4d3d4c1ccf1c9fff5853b4ae98a2e18985896bed94ccfe32d760c",
       "mode": "ai",
-      "next_review_at": "2027-01-03T07:08:03.088485+00:00",
+      "next_review_at": "2027-01-03T14:15:28.707948+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "A strong hands-on SRE/IaC role (Terraform, GKE/EKS, CI/CD, Prometheus) with a 6+ year minimum, which is within band. However, the JD mandates attending the San Juan, Puerto Rico office twice a week. That is outside the enabled regions (India, UAE, Europe).",
-      "signature": "8faf81e4edde309ee18373081e56a02f7ce0441eb73b3846c8054cf5116fcf79"
+      "reason": "Strong SRE/infrastructure-automation match (IaC, Kubernetes, CI/CD, observability) with a 6+ years minimum that fits the band. However, it is a hybrid role requiring office attendance twice a week in San Juan, Puerto Rico, which is outside the enabled regions (India, UAE, Europe).",
+      "signature": "67925023a8de9adfd4bf2eeb2240302362d57d15e2a37e01529ae71def276233"
     },
     "HPE::1200146": {
       "ai_assessment": {
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "This is a strong SRE/infrastructure role covering IaC, Kubernetes, CI/CD and observability. However, it requires hybrid attendance at the San Juan, Puerto Rico office twice a week (#puertorico), which is outside the enabled India, UAE and Europe regions. The 10-year minimum is within the 11-year band.",
+        "ai_note": "Strong SRE/IaC role, but it is hybrid with mandatory twice-weekly attendance at the San Juan, Puerto Rico office, which is outside the enabled India/UAE/Europe regions. The 10+ year minimum is within the 11-year max.",
         "ai_relevance": "relevant",
-        "ai_score": 20
+        "ai_score": 15
       },
-      "at": "2026-12-27T07:08:03+00:00",
+      "at": "2026-12-27T14:15:28+00:00",
       "jd_hash": "d9d1c0ddd093a21d9f9b6e00577ac2f844c575c1a10434558f84151d272f6464",
       "mode": "ai",
-      "next_review_at": "2027-01-03T07:08:03.088509+00:00",
+      "next_review_at": "2027-01-03T14:15:28.708022+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "This is a strong SRE/infrastructure role covering IaC, Kubernetes, CI/CD and observability. However, it requires hybrid attendance at the San Juan, Puerto Rico office twice a week (#puertorico), which is outside the enabled India, UAE and Europe regions. The 10-year minimum is within the 11-year band.",
-      "signature": "f77532c8e47073bf2e79dc14e0129bc3a4491548741d85088b4df107a1fee7c5"
+      "reason": "Strong SRE/IaC role, but it is hybrid with mandatory twice-weekly attendance at the San Juan, Puerto Rico office, which is outside the enabled India/UAE/Europe regions. The 10+ year minimum is within the 11-year max.",
+      "signature": "64dab539c18a8858ae55f195071965a0097a58d05603f4e7d6737f5b5ac6ea0a"
     },
     "HPE::1200147": {
       "ai_assessment": {
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Strong SRE/IaC role (Terraform, GKE/EKS, CI/CD, observability) and the 10-year minimum is within the 11-year max, but the JD mandates twice-weekly attendance at the San Juan, Puerto Rico office, outside the enabled India, UAE and Europe regions.",
+        "ai_note": "Strong SRE/IaC role (Terraform, GKE/EKS, CI/CD, observability), and the 10+ year minimum is within the 11-year limit. However, it is hybrid in San Juan/Aguadilla, Puerto Rico, with mandatory office attendance twice a week. That is outside the enabled regions (India, UAE, Europe).",
         "ai_relevance": "relevant",
-        "ai_score": 20
+        "ai_score": 15
       },
-      "at": "2026-12-27T07:08:03+00:00",
+      "at": "2026-12-27T14:15:28+00:00",
       "jd_hash": "e0d616ce5abc6eb7d64125d8cbf09683615985dbefb869d2ec1a1777d754cb31",
       "mode": "ai",
-      "next_review_at": "2027-01-03T07:08:03.088530+00:00",
+      "next_review_at": "2027-01-03T14:15:28.708052+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Strong SRE/IaC role (Terraform, GKE/EKS, CI/CD, observability) and the 10-year minimum is within the 11-year max, but the JD mandates twice-weekly attendance at the San Juan, Puerto Rico office, outside the enabled India, UAE and Europe regions.",
-      "signature": "3ca100f4c6a67bb09ac7e3b7ff7f71b1475da340567ba9de8598340c068e505d"
+      "reason": "Strong SRE/IaC role (Terraform, GKE/EKS, CI/CD, observability), and the 10+ year minimum is within the 11-year limit. However, it is hybrid in San Juan/Aguadilla, Puerto Rico, with mandatory office attendance twice a week. That is outside the enabled regions (India, UAE, Europe).",
+      "signature": "7d056aa160ba18f7ad75e80d9c1277a8ddd2714d84b40d555b9141cc13f4df51"
     },
     "HPE::1200151": {
       "ai_assessment": {
