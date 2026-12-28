@@ -1407,16 +1407,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Hardware reliability engineering for robot actuators (motors, DFMEA, life testing), not DevOps/SRE. Located in Shenzhen, China, which is outside the enabled regions. The 5+ years requirement is within band.",
+        "ai_note": "Hardware reliability engineering role for robot actuators (motors, bearings, DFMEA, life testing), not DevOps/SRE. The role is located in Shenzhen, China, which is outside the enabled regions (India, UAE, Europe).",
         "ai_relevance": "irrelevant",
         "ai_score": 2
       },
-      "at": "2026-12-21T15:59:54+00:00",
+      "at": "2026-12-28T22:55:30+00:00",
       "jd_hash": "827c6c3372825fa7573c1c654053113b7fbe5b35ff5288b96deeb377b3706ace",
       "mode": "ai",
-      "next_review_at": "2026-12-28T15:59:54.081943+00:00",
+      "next_review_at": "2027-01-04T22:55:30.032826+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Hardware reliability engineering for robot actuators (motors, DFMEA, life testing), not DevOps/SRE. Located in Shenzhen, China, which is outside the enabled regions. The 5+ years requirement is within band.",
+      "reason": "Hardware reliability engineering role for robot actuators (motors, bearings, DFMEA, life testing), not DevOps/SRE. The role is located in Shenzhen, China, which is outside the enabled regions (India, UAE, Europe).",
       "signature": "c9b3db9f57441f4131d296edd8e2a3fe6c519fecd1f6e6c309451e0a8dc5b96a"
     },
     "Amazon::10635966": {
@@ -3576,16 +3576,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "uncertain",
         "ai_location_fit": "outside",
-        "ai_note": "Forward deployed applied-AI agent development role (LLM agents, Python/TS, frontend, customer-facing), not infrastructure. Located in Japan/Tokyo remote, which is outside enabled regions, and requires Japanese fluency. No overall years of experience are stated.",
+        "ai_note": "Forward deployed role focused on building LLM agents, applied AI, and full-stack work (Python/TS, frontend), not infrastructure or platform deployment. It is located in Japan/Tokyo, which is outside the enabled regions, and requires Japanese fluency. No overall years of experience are stated.",
         "ai_relevance": "irrelevant",
         "ai_score": 8
       },
-      "at": "2026-12-21T15:59:54+00:00",
+      "at": "2026-12-28T22:55:30+00:00",
       "jd_hash": "875d076126ab7175d3ef3f70786e554dd5ef5fcc5fd4aee958fad07dbc5fbd93",
       "mode": "ai",
-      "next_review_at": "2026-12-28T15:59:54.081918+00:00",
+      "next_review_at": "2027-01-04T22:55:30.032788+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Forward deployed applied-AI agent development role (LLM agents, Python/TS, frontend, customer-facing), not infrastructure. Located in Japan/Tokyo remote, which is outside enabled regions, and requires Japanese fluency. No overall years of experience are stated.",
+      "reason": "Forward deployed role focused on building LLM agents, applied AI, and full-stack work (Python/TS, frontend), not infrastructure or platform deployment. It is located in Japan/Tokyo, which is outside the enabled regions, and requires Japanese fluency. No overall years of experience are stated.",
       "signature": "52dcbfa65482e5cd9196cf1958f29d800ce85d7fd21aaab8097702f2775089c9"
     },
     "Cohere::735f26a3-9456-49e2-8f84-23804534cfe4": {
@@ -4573,16 +4573,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "US-only public sector FDE (clearance required) focused on data engineering, AI apps and customer delivery, not infrastructure/Kubernetes. Locations are all US, outside India/UAE/Europe. 5+ yrs is within band.",
+        "ai_note": "Forward deployed role centered on data engineering, AI apps and app development (not infra/Kubernetes); US-only locations with US clearance requirement, outside India/UAE/Europe. 5+ years is within band.",
         "ai_relevance": "irrelevant",
-        "ai_score": 8
+        "ai_score": 5
       },
-      "at": "2026-12-21T15:59:54+00:00",
+      "at": "2026-12-28T22:55:30+00:00",
       "jd_hash": "5e8e0035c6aaf07220b8f2213954dd20628a5bfc3573759a4b41696d483553cf",
       "mode": "ai",
-      "next_review_at": "2026-12-28T15:59:54.081879+00:00",
+      "next_review_at": "2027-01-04T22:55:30.032739+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "US-only public sector FDE (clearance required) focused on data engineering, AI apps and customer delivery, not infrastructure/Kubernetes. Locations are all US, outside India/UAE/Europe. 5+ yrs is within band.",
+      "reason": "Forward deployed role centered on data engineering, AI apps and app development (not infra/Kubernetes); US-only locations with US clearance requirement, outside India/UAE/Europe. 5+ years is within band.",
       "signature": "f676d524ee94fa997206d35bd8b77cca344ce7c18c97a2c884b64855e22a889b"
     },
     "Databricks::8845270002": {
@@ -9835,16 +9835,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "allowed",
-        "ai_note": "Compliance/audit-evidence ops management role (people management, artifact prep), not infrastructure automation; 10-14 yrs is within the 11-year max but a stretch for 6 yrs. Bengaluru is allowed.",
+        "ai_note": "Bengaluru location is allowed and the 10–14 year range fits the band, but the role is a people-manager position focused on compliance evidence and audit readiness, not infrastructure automation, which is a clear mismatch with the candidate's preferences.",
         "ai_relevance": "irrelevant",
         "ai_score": 25
       },
-      "at": "2026-12-21T15:59:54+00:00",
+      "at": "2026-12-28T22:55:30+00:00",
       "jd_hash": "e487b5462adf7baec5a0d98fa63db92023552ad8d16a7cfab4845328fd9ab3b0",
       "mode": "ai",
-      "next_review_at": "2026-12-28T15:59:54.081805+00:00",
+      "next_review_at": "2027-01-04T22:55:30.032660+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Compliance/audit-evidence ops management role (people management, artifact prep), not infrastructure automation; 10-14 yrs is within the 11-year max but a stretch for 6 yrs. Bengaluru is allowed.",
+      "reason": "Bengaluru location is allowed and the 10–14 year range fits the band, but the role is a people-manager position focused on compliance evidence and audit readiness, not infrastructure automation, which is a clear mismatch with the candidate's preferences.",
       "signature": "702bd76535a74c5380b9d8930041d80e9e03628b213a0fd5780d33fcb5150333"
     },
     "Rubrik::8273808": {
@@ -12990,6 +12990,7 @@
     "Google::114745070573232838": "2026-08-27T10:06:41+00:00",
     "Google::114800855487521478": "2026-11-04T17:47:16+00:00",
     "Google::115172208828916422": "2026-07-06T16:03:39+00:00",
+    "Google::116457030310339270": "2026-12-28T22:55:32+00:00",
     "Google::116496170347307718": "2026-12-27T19:57:19+00:00",
     "Google::117327053513990854": "2026-09-25T15:40:48+00:00",
     "Google::117380930657493702": "2026-09-08T17:10:21+00:00",
