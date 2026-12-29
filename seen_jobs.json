@@ -3406,16 +3406,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Strong SRE/edge infrastructure automation role, but the JD explicitly lists only US locations (Austin, Denver, Seattle, San Francisco). None are in the enabled India/UAE/Europe regions. The 3-year SRE minimum is within band.",
+        "ai_note": "Strong SRE/edge infrastructure automation role (3 yrs SRE required, within band), but the JD explicitly lists only US locations (Austin, Denver, Seattle, San Francisco). None of these are in the enabled India, UAE or Europe regions.",
         "ai_relevance": "relevant",
-        "ai_score": 20
+        "ai_score": 25
       },
-      "at": "2026-12-22T01:20:32+00:00",
+      "at": "2026-12-29T07:17:01+00:00",
       "jd_hash": "77033bf3fa2e74eba13cdbd3c3fdba59dea250a44390cdfb27b84cc84d1d6085",
       "mode": "ai",
-      "next_review_at": "2026-12-29T01:20:32.781872+00:00",
+      "next_review_at": "2027-01-05T07:17:01.840831+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Strong SRE/edge infrastructure automation role, but the JD explicitly lists only US locations (Austin, Denver, Seattle, San Francisco). None are in the enabled India/UAE/Europe regions. The 3-year SRE minimum is within band.",
+      "reason": "Strong SRE/edge infrastructure automation role (3 yrs SRE required, within band), but the JD explicitly lists only US locations (Austin, Denver, Seattle, San Francisco). None of these are in the enabled India, UAE or Europe regions.",
       "signature": "724bbe119004859b8fbf3cc9a61be324af6ed0690e72fbb2913b2566694e0ded"
     },
     "Cloudflare::8495232": {
@@ -7039,16 +7039,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Mainframe technology support/ITIL ops role rather than infrastructure automation, and located in Buenos Aires, Argentina, which is outside the enabled regions. The 3+ years requirement is within band.",
+        "ai_note": "Mainframe production support role (Technology Support III, ITIL-focused) without infrastructure automation, located in Buenos Aires, Argentina, outside the enabled regions; 3+ years is within band.",
         "ai_relevance": "irrelevant",
         "ai_score": 10
       },
-      "at": "2026-12-22T01:20:32+00:00",
+      "at": "2026-12-29T07:17:01+00:00",
       "jd_hash": "9b4383a9f2980f724307fccb15b5e77a4b19b09ecc9c5fa6c40e1f9a3d973f08",
       "mode": "ai",
-      "next_review_at": "2026-12-29T01:20:32.781991+00:00",
+      "next_review_at": "2027-01-05T07:17:01.841034+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Mainframe technology support/ITIL ops role rather than infrastructure automation, and located in Buenos Aires, Argentina, which is outside the enabled regions. The 3+ years requirement is within band.",
+      "reason": "Mainframe production support role (Technology Support III, ITIL-focused) without infrastructure automation, located in Buenos Aires, Argentina, outside the enabled regions; 3+ years is within band.",
       "signature": "87a88a2c8ad539122afde4a06dfd19a259ac8d9d7794c4db16484dede5acf5e0"
     },
     "J.P. Morgan::210816620": {
@@ -7094,6 +7094,23 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "Despite the 'AI/ML Platform' title, the role is ML/data science and full-stack application development: model training, data pipelines, Java, and HTML/CSS front-end. Kubernetes, CI/CD and MLOps are incidental or preferred skills, not infrastructure automation. London is an allowed location; overall experience is unstated.",
       "signature": "cbac7511446e48cd4720100e1ca0c8941ab488d75abdcb624a5c31292ac59b46"
+    },
+    "J.P. Morgan::210819281": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "allowed",
+        "ai_note": "Role is SD-WAN network engineering and architecture (routing, overlay/underlay, HLD/LLD), not cloud/Kubernetes/IaC DevOps or platform automation. The location (Bengaluru/Hyderabad) and the 5+ years requirement fit, but the domain is a clear mismatch.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 20
+      },
+      "at": "2026-12-29T07:17:01+00:00",
+      "jd_hash": "563b47284279c003c8c4fa48447e7be2a3ad2757039a92ab813fffb420fd372c",
+      "mode": "ai",
+      "next_review_at": "2027-01-05T07:17:01.840993+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Role is SD-WAN network engineering and architecture (routing, overlay/underlay, HLD/LLD), not cloud/Kubernetes/IaC DevOps or platform automation. The location (Bengaluru/Hyderabad) and the 5+ years requirement fit, but the domain is a clear mismatch.",
+      "signature": "94c0cdab69659fa43c641786316a3fe8dc2b310c30702089aeb31e78c9e3a69e"
     },
     "Mastercard::R-275688": {
       "ai_assessment": {
@@ -10260,16 +10277,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Forward deployed role focused on agentic AI apps, Slack integrations, full-stack and customer delivery, not infrastructure. The location is New York with US pay ranges, outside the India, UAE and Europe regions. Experience of 3+ years (6-10 for senior) fits the band.",
+        "ai_note": "Forward deployed role centered on agentic AI apps, Slack integrations, full-stack and data pipelines with customer-facing delivery, not infrastructure/Kubernetes. Located in New York with US salary; not in an enabled region. Experience requirement of 3+/6-10 years fits.",
         "ai_relevance": "irrelevant",
         "ai_score": 8
       },
-      "at": "2026-11-10T15:23:26+00:00",
+      "at": "2026-12-29T07:17:01+00:00",
       "jd_hash": "cc24a99598566479c8c12b8c22b1461eb44a13782abedb0343f1ef1143c30c3a",
       "mode": "ai",
-      "next_review_at": "2026-11-17T15:23:26.374621+00:00",
+      "next_review_at": "2027-01-05T07:17:01.840951+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Forward deployed role focused on agentic AI apps, Slack integrations, full-stack and customer delivery, not infrastructure. The location is New York with US pay ranges, outside the India, UAE and Europe regions. Experience of 3+ years (6-10 for senior) fits the band.",
+      "reason": "Forward deployed role centered on agentic AI apps, Slack integrations, full-stack and data pipelines with customer-facing delivery, not infrastructure/Kubernetes. Located in New York with US salary; not in an enabled region. Experience requirement of 3+/6-10 years fits.",
       "signature": "3b2a74eb497d6a99ea1b74a37088f9a8fd8cc05e958844d5dce1c08dc966e011"
     },
     "Salesforce::JR353330": {
@@ -11402,16 +11419,16 @@
         "ai_decision": "reject",
         "ai_experience_fit": "within_band",
         "ai_location_fit": "outside",
-        "ai_note": "Sales-category forward deployed role focused on building Agentforce agentic AI apps, Apex/LWC and data pipelines, not infrastructure or platform work. DevOps appears only as a nice-to-have. The 6+ years requirement is within band. Oslo, Norway is not among the enabled locations.",
+        "ai_note": "Forward Deployed role in the Sales category focused on Agentforce app development, Apex/LWC, and data modeling rather than infrastructure or platform work. The location is Oslo, Norway, which is not in the enabled Europe list. The 6+ years requirement is within band.",
         "ai_relevance": "irrelevant",
         "ai_score": 10
       },
-      "at": "2026-12-22T01:20:32+00:00",
+      "at": "2026-12-29T07:17:01+00:00",
       "jd_hash": "44076090b5c14ee626003dc1e7db6c5259ea6a3ef4c69fb75440588b6a8afdb7",
       "mode": "ai",
-      "next_review_at": "2026-12-29T01:20:32.781955+00:00",
+      "next_review_at": "2027-01-05T07:17:01.840910+00:00",
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "Sales-category forward deployed role focused on building Agentforce agentic AI apps, Apex/LWC and data pipelines, not infrastructure or platform work. DevOps appears only as a nice-to-have. The 6+ years requirement is within band. Oslo, Norway is not among the enabled locations.",
+      "reason": "Forward Deployed role in the Sales category focused on Agentforce app development, Apex/LWC, and data modeling rather than infrastructure or platform work. The location is Oslo, Norway, which is not in the enabled Europe list. The 6+ years requirement is within band.",
       "signature": "5c158a3595e6bca70c06f3f82464e0d2ba7a211b4d8ad9b9e399725f0828e304"
     },
     "Snowflake::41d2a8ca-5bcc-4e83-9076-f5cf7473da67": {
