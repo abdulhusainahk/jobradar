@@ -1487,6 +1487,40 @@
       "reason": "Senior engineering org management role (managing managers, 5+ yrs org management) for AI solution delivery, not hands-on infra automation; located in Singapore, outside enabled regions.",
       "signature": "ed09a16461e219270d6e2c3d1cf4453fe5edc32ec9b46d3c94e7d039a9b3257a"
     },
+    "Amazon::10638424": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "Forward deployed role focused on building AI applications (multi-agent, RAG, React/TypeScript), customer-facing software development rather than infrastructure/Kubernetes/platform deployment. London is allowed. No overall years stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 25
+      },
+      "at": "2026-12-29T17:27:42+00:00",
+      "jd_hash": "c3a68c15be17fa0842bc1a7518acc7983c7c5d6eb07c0be4ab965341e847ac73",
+      "mode": "ai",
+      "next_review_at": "2027-01-05T17:27:42.086687+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Forward deployed role focused on building AI applications (multi-agent, RAG, React/TypeScript), customer-facing software development rather than infrastructure/Kubernetes/platform deployment. London is allowed. No overall years stated.",
+      "signature": "0915a9162d143897832ae9a89c8efb02ff93a6bb5bc98a27d96c4f9b200ad5a3"
+    },
+    "Amazon::10638427": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "London is an allowed location, but this forward deployed role centres on building production AI applications (RAG, agents, React/TypeScript/Python software development) as an SDE embedded with customers. That is not infrastructure, Kubernetes or platform deployment. Overall years of experience are not stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 22
+      },
+      "at": "2026-12-29T17:27:42+00:00",
+      "jd_hash": "39acba2dac68ff1eda5d76e71b2e4da1ac2bed60cce310cd13b6b6cc620d666a",
+      "mode": "ai",
+      "next_review_at": "2027-01-05T17:27:42.086606+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "London is an allowed location, but this forward deployed role centres on building production AI applications (RAG, agents, React/TypeScript/Python software development) as an SDE embedded with customers. That is not infrastructure, Kubernetes or platform deployment. Overall years of experience are not stated.",
+      "signature": "af5b3ec127844ece04343b2e5d7437ec37d40390b780da8822991d6b838469c2"
+    },
     "Amazon::3147063": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -13024,6 +13058,7 @@
     "Google::123521561096266438": "2026-11-11T17:40:00+00:00",
     "Google::124000446996980422": "2026-10-22T18:29:00+00:00",
     "Google::124088771657245382": "2026-11-11T17:40:00+00:00",
+    "Google::124979413656707782": "2026-12-29T17:27:44+00:00",
     "Google::125086141714965190": "2026-10-12T19:27:52+00:00",
     "Google::126802595330040518": "2026-10-17T13:50:59+00:00",
     "Google::127457591532888774": "2026-11-02T11:35:47+00:00",
@@ -14041,7 +14076,8 @@
     "Zscaler::5279058007": "2026-11-04T17:47:16+00:00",
     "Zscaler::5298619007": "2026-12-27T19:57:19+00:00",
     "Zscaler::5298621007": "2026-12-27T19:57:19+00:00",
-    "Zscaler::5318468007": "2026-12-27T19:57:19+00:00"
+    "Zscaler::5318468007": "2026-12-27T19:57:19+00:00",
+    "Zscaler::5324348007": "2026-12-29T17:27:44+00:00"
   },
   "version": 2
 }
