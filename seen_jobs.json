@@ -2772,6 +2772,23 @@
       "reason": "This is a low-latency C++/FPGA hardware-software co-design role in electronic trading (Applications Development), not DevOps, SRE or platform infrastructure automation. London is an allowed location. No overall years of experience are stated.",
       "signature": "b95e79df66c398677c3e816811c75a640fc65d9f3a5e010e30dc51e1f5807c16"
     },
+    "ClickHouse::34f9f534-67af-46ff-89a9-b3e0dece6a85": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Customer-facing database migration/SQL forward-deployed role (support/professional services), not infrastructure-focused. Must be based in France, which is not among the enabled locations, and fluent French is required. The 5+ years requirement is within band.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 15
+      },
+      "at": "2026-12-30T17:52:25+00:00",
+      "jd_hash": "829dea52b3cd16e61148039ca26a62e1d00bce2aa7f3509c3abe559fc5308cf1",
+      "mode": "ai",
+      "next_review_at": "2027-01-06T17:52:25.985042+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Customer-facing database migration/SQL forward-deployed role (support/professional services), not infrastructure-focused. Must be based in France, which is not among the enabled locations, and fluent French is required. The 5+ years requirement is within band.",
+      "signature": "98e6c02cd5168910a9a717604adce0bd4eed6331263c5ba1b379a0afdfebae52"
+    },
     "ClickHouse::86f88674-eb78-4abc-93f4-c8be453d15ae": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -3750,6 +3767,40 @@
       "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
       "reason": "The role is an AI/ML platform job that involves real infrastructure work: Kubernetes, GPU, multi-cloud deployment and agentic orchestration. However, it explicitly requires 15+ years of overall experience, which is above the 11-year maximum, and drop_out_of_band is true. The location ('9 Locations', remote) is unclear, and the salary details are US-only.",
       "signature": "cedf4caf7e8a1dbc1da93eac3802aa5dd598f6ab95c5806a4b0c7cf9196221e2"
+    },
+    "CrowdStrike::R31581": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "outside",
+        "ai_note": "This is a security sales engineering role (demos, POVs, sales support), not infrastructure automation. It is also restricted to Seoul, South Korea, which is outside the enabled regions. No overall years of experience are stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 3
+      },
+      "at": "2026-12-30T17:52:25+00:00",
+      "jd_hash": "6ea769c1af812eef3154bf5572c8e7f71c523a04d4d8c74b45172816e306aaf7",
+      "mode": "ai",
+      "next_review_at": "2027-01-06T17:52:25.985186+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "This is a security sales engineering role (demos, POVs, sales support), not infrastructure automation. It is also restricted to Seoul, South Korea, which is outside the enabled regions. No overall years of experience are stated.",
+      "signature": "8a4a6d340b3b5900e72b31e5c67b2e94a2a5f404a060b88aa9d8ec8fd68d36b3"
+    },
+    "CrowdStrike::R31597": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "within_band",
+        "ai_location_fit": "outside",
+        "ai_note": "Forward Deployed Sales Engineering manager role (presales, customer-facing security sales), not infrastructure automation; located in Colombia remote, outside India/UAE/Europe.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 5
+      },
+      "at": "2026-12-30T17:52:25+00:00",
+      "jd_hash": "211e6d2aa1a7463641ae3fff5633f2093b7ba136859970959e704971ff47d98f",
+      "mode": "ai",
+      "next_review_at": "2027-01-06T17:52:25.985133+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "Forward Deployed Sales Engineering manager role (presales, customer-facing security sales), not infrastructure automation; located in Colombia remote, outside India/UAE/Europe.",
+      "signature": "918b4584820c36a10cc73e04c33be2e80b5bcde180178dc54829cd89ec885940"
     },
     "Databricks::8341313002": {
       "ai_assessment": {
@@ -14004,9 +14055,13 @@
     "Wells Fargo::R-570006": "2026-12-27T19:57:19+00:00",
     "Wells Fargo::R-572230": "2026-11-04T06:50:58+00:00",
     "Wells Fargo::R-573836": "2026-12-27T19:57:19+00:00",
+    "Wells Fargo::R-579996": "2026-12-30T17:52:29+00:00",
     "Wells Fargo::R-583777": "2026-10-30T07:22:23+00:00",
     "Wells Fargo::R-585857": "2026-11-06T07:15:46+00:00",
+    "Wells Fargo::R-588466": "2026-12-30T17:52:29+00:00",
     "Wells Fargo::R-588758": "2026-12-27T19:57:19+00:00",
+    "Wells Fargo::R-591464": "2026-12-30T17:52:29+00:00",
+    "Wells Fargo::R-592200": "2026-12-30T17:52:29+00:00",
     "Zeta::4348c6d2-1d2e-487e-ba16-ea48881de935": "2026-12-27T19:57:19+00:00",
     "Zeta::4dfd3df1-9520-4e20-9b9b-3a1fa80ad323": "2026-12-27T19:57:19+00:00",
     "Zeta::5594986004": "2026-07-06T14:03:13+00:00",
