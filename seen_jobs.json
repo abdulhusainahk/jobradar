@@ -11815,23 +11815,6 @@
       "reason": "Kubernetes-native PostgreSQL platform automation role (CNPG, Ansible) is relevant and 5+ years fits, but it is hybrid at Target HQ in Brooklyn Park, MN, USA, and work cannot be performed outside the US. That is outside the enabled regions (India, UAE, Europe).",
       "signature": "ffb2576c0f7f5aa734ffb31522d2e60b59bf7837bf1b85fe0fe9d71b90780524"
     },
-    "Target::R0000475423": {
-      "ai_assessment": {
-        "ai_decision": "reject",
-        "ai_experience_fit": "within_band",
-        "ai_location_fit": "outside",
-        "ai_note": "The role is US-only (Brooklyn Park, MN and Sunnyvale, CA), with USD pay and remote work restricted to the primary work-location country. None of the enabled regions (India, UAE, Europe) apply. It is also mainly AI application and SDK software engineering rather than infrastructure automation. The 8+ year requirement is within band.",
-        "ai_relevance": "uncertain",
-        "ai_score": 15
-      },
-      "at": "2026-12-27T07:08:03+00:00",
-      "jd_hash": "8c5e84b95af3c405cba5b258ec3bc6016b6bbbcd111dc4796a84f8148ec638b5",
-      "mode": "ai",
-      "next_review_at": "2027-01-03T07:08:03.088235+00:00",
-      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
-      "reason": "The role is US-only (Brooklyn Park, MN and Sunnyvale, CA), with USD pay and remote work restricted to the primary work-location country. None of the enabled regions (India, UAE, Europe) apply. It is also mainly AI application and SDK software engineering rather than infrastructure automation. The 8+ year requirement is within band.",
-      "signature": "0f08b76bc5c2e99c2a7a54cbc9a242be0fb956c8002e1e50791effb32a16ddbf"
-    },
     "Target::R0000475426": {
       "ai_assessment": {
         "ai_decision": "reject",
@@ -14038,6 +14021,7 @@
     "Target::R0000453849": "2026-09-30T21:13:48+00:00",
     "Target::R0000454084": "2026-12-27T19:57:19+00:00",
     "Target::R0000474951": "2026-09-23T17:26:51+00:00",
+    "Target::R0000475423": "2026-12-31T00:02:20+00:00",
     "Target::R0000476066": "2026-10-07T22:23:06+00:00",
     "Together AI::4555544007": "2026-10-30T07:22:23+00:00",
     "Together AI::4840844007": "2026-10-30T07:22:23+00:00",
