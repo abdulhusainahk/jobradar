@@ -1521,6 +1521,23 @@
       "reason": "London is an allowed location, but this forward deployed role centres on building production AI applications (RAG, agents, React/TypeScript/Python software development) as an SDE embedded with customers. That is not infrastructure, Kubernetes or platform deployment. Overall years of experience are not stated.",
       "signature": "af5b3ec127844ece04343b2e5d7437ec37d40390b780da8822991d6b838469c2"
     },
+    "Amazon::10640223": {
+      "ai_assessment": {
+        "ai_decision": "reject",
+        "ai_experience_fit": "uncertain",
+        "ai_location_fit": "allowed",
+        "ai_note": "London is an allowed location, but this is a customer-facing AWS ProServe consulting role focused on security advisory, with 3-4 days per week on client sites. It requires UK nationality and UK security clearance, a hard eligibility barrier for an India-based candidate. It is consulting rather than product infrastructure automation, and no overall years of experience are stated.",
+        "ai_relevance": "irrelevant",
+        "ai_score": 20
+      },
+      "at": "2026-12-31T23:47:23+00:00",
+      "jd_hash": "9252459b3efa96a1e64df20c99e5600e4c43a90969cd3cee95d3a0cde07986fa",
+      "mode": "ai",
+      "next_review_at": "2027-01-07T23:47:23.584136+00:00",
+      "policy_version": "96f2d895f470494ea48022235b2d3825b390a7ca4cd6fec9577ef84318de5bbb",
+      "reason": "London is an allowed location, but this is a customer-facing AWS ProServe consulting role focused on security advisory, with 3-4 days per week on client sites. It requires UK nationality and UK security clearance, a hard eligibility barrier for an India-based candidate. It is consulting rather than product infrastructure automation, and no overall years of experience are stated.",
+      "signature": "31c6d8979b6a796bd2aa2bac00273f56e0337897f61e849e04bd83a051d42e1b"
+    },
     "Amazon::3147063": {
       "ai_assessment": {
         "ai_decision": "reject",
